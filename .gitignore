@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.ckpt
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+build/
+figures/*.pdf
+figures/*.png
+.DS_Store
+Thumbs.db

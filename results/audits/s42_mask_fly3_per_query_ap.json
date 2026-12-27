@@ -1,0 +1,1851 @@
+{
+  "description": "Anonymous per-query AP ledger certifying Seed-42 DSA-Mask FLY3 all-130, train-absent-115 (Table VI: 13.24 / 12.78), and strict zero-satellite-overlap-112 mAP.",
+  "arms": {
+    "s42_mask_e40": {
+      "num_queries_all": 130,
+      "num_queries_absent": 115,
+      "num_queries_strict": 112,
+      "mAP_all_percent": 13.91513,
+      "R1_all_percent": 10.769231,
+      "mAP_absent_percent": 13.237353,
+      "mAP_strict_112_percent": 13.494143,
+      "checkpoint_sha256": "194a7b3b7e3c9f6324f76aedccac8cae1e1f8122fff2c63b713dcbde78f91771",
+      "source_rankings_sha256": "145525b3ce241aaaed3f01032c37b33dce3266102927e8b2edb1e92aa3834261",
+      "per_query": [
+        {
+          "query_idx": 0,
+          "ap_percent": 4.842714,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 1,
+          "ap_percent": 4.051823,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 2,
+          "ap_percent": 1.679764,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 3,
+          "ap_percent": 38.672439,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 4,
+          "ap_percent": 7.142857,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 5,
+          "ap_percent": 4.914829,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 6,
+          "ap_percent": 2.437554,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 7,
+          "ap_percent": 3.057238,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 8,
+          "ap_percent": 1.286765,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 9,
+          "ap_percent": 88.75,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 10,
+          "ap_percent": 9.490189,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 11,
+          "ap_percent": 9.140551,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 12,
+          "ap_percent": 3.00459,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 13,
+          "ap_percent": 4.448563,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 14,
+          "ap_percent": 4.872061,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 15,
+          "ap_percent": 53.535354,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 16,
+          "ap_percent": 4.147128,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 17,
+          "ap_percent": 1.443803,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 18,
+          "ap_percent": 35.457516,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 19,
+          "ap_percent": 4.554555,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 20,
+          "ap_percent": 12.581181,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 21,
+          "ap_percent": 5.866178,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 22,
+          "ap_percent": 2.864934,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 23,
+          "ap_percent": 1.660008,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 24,
+          "ap_percent": 1.79329,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 25,
+          "ap_percent": 3.396372,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 26,
+          "ap_percent": 4.786036,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 27,
+          "ap_percent": 22.484002,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 28,
+          "ap_percent": 2.377195,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 29,
+          "ap_percent": 1.356436,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 30,
+          "ap_percent": 1.289705,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 31,
+          "ap_percent": 6.666667,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 32,
+          "ap_percent": 10.734007,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 33,
+          "ap_percent": 0.682497,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 34,
+          "ap_percent": 7.838974,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 35,
+          "ap_percent": 3.712253,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 36,
+          "ap_percent": 2.175141,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 37,
+          "ap_percent": 8.656085,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 38,
+          "ap_percent": 2.982456,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 39,
+          "ap_percent": 3.83197,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 40,
+          "ap_percent": 3.4462,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 41,
+          "ap_percent": 4.234076,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 42,
+          "ap_percent": 22.596491,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 43,
+          "ap_percent": 2.984566,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 44,
+          "ap_percent": 16.041667,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 45,
+          "ap_percent": 50.0,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 46,
+          "ap_percent": 100.0,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 47,
+          "ap_percent": 25.0,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 48,
+          "ap_percent": 4.304029,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 49,
+          "ap_percent": 0.568343,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 50,
+          "ap_percent": 11.752451,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 51,
+          "ap_percent": 2.009369,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 52,
+          "ap_percent": 8.228438,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 53,
+          "ap_percent": 5.902333,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 54,
+          "ap_percent": 6.024564,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 55,
+          "ap_percent": 14.810924,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 56,
+          "ap_percent": 27.440476,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 57,
+          "ap_percent": 10.474942,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 58,
+          "ap_percent": 2.362179,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 59,
+          "ap_percent": 11.436052,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 60,
+          "ap_percent": 15.18759,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 61,
+          "ap_percent": 29.318182,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 62,
+          "ap_percent": 23.120301,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 63,
+          "ap_percent": 4.097594,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 64,
+          "ap_percent": 3.68134,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 65,
+          "ap_percent": 4.714912,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 66,
+          "ap_percent": 15.0,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 67,
+          "ap_percent": 4.635587,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 68,
+          "ap_percent": 5.882353,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 69,
+          "ap_percent": 2.127193,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 70,
+          "ap_percent": 1.221001,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 71,
+          "ap_percent": 13.162252,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 72,
+          "ap_percent": 12.752525,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 73,
+          "ap_percent": 59.189096,
+          "r1_hit": true,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 74,
+          "ap_percent": 0.79286,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 75,
+          "ap_percent": 2.418463,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 76,
+          "ap_percent": 57.154195,
+          "r1_hit": true,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 77,
+          "ap_percent": 10.992063,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 78,
+          "ap_percent": 10.4833,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 79,
+          "ap_percent": 10.3366,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 80,
+          "ap_percent": 1.68779,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 81,
+          "ap_percent": 4.992186,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 82,
+          "ap_percent": 3.935786,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 83,
+          "ap_percent": 12.222222,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 84,
+          "ap_percent": 72.222222,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 85,
+          "ap_percent": 2.595585,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 86,
+          "ap_percent": 2.358691,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 87,
+          "ap_percent": 25.868454,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 88,
+          "ap_percent": 3.044501,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 89,
+          "ap_percent": 52.5,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 90,
+          "ap_percent": 23.300439,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 91,
+          "ap_percent": 14.142857,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 92,
+          "ap_percent": 37.5,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 93,
+          "ap_percent": 1.25,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 94,
+          "ap_percent": 5.804396,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 95,
+          "ap_percent": 2.964427,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 96,
+          "ap_percent": 100.0,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 97,
+          "ap_percent": 4.500484,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 98,
+          "ap_percent": 1.880716,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 99,
+          "ap_percent": 1.785714,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 100,
+          "ap_percent": 3.085868,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 101,
+          "ap_percent": 8.02763,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 102,
+          "ap_percent": 2.145002,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 103,
+          "ap_percent": 2.033655,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 104,
+          "ap_percent": 2.473133,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 105,
+          "ap_percent": 2.708169,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 106,
+          "ap_percent": 2.857143,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 107,
+          "ap_percent": 2.433501,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 108,
+          "ap_percent": 3.573108,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 109,
+          "ap_percent": 55.555556,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 110,
+          "ap_percent": 70.0,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 111,
+          "ap_percent": 5.624362,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 112,
+          "ap_percent": 0.628931,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 113,
+          "ap_percent": 52.631579,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 114,
+          "ap_percent": 2.281189,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 115,
+          "ap_percent": 1.282814,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 116,
+          "ap_percent": 18.550975,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 117,
+          "ap_percent": 7.809118,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 118,
+          "ap_percent": 28.772567,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 119,
+          "ap_percent": 3.663004,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 120,
+          "ap_percent": 0.547425,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 121,
+          "ap_percent": 8.259195,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 122,
+          "ap_percent": 1.236817,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 123,
+          "ap_percent": 19.181554,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 124,
+          "ap_percent": 56.666667,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 125,
+          "ap_percent": 2.366902,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 126,
+          "ap_percent": 48.206199,
+          "r1_hit": true,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 127,
+          "ap_percent": 5.464079,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 128,
+          "ap_percent": 3.232792,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 129,
+          "ap_percent": 2.561322,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        }
+      ]
+    },
+    "s42_mask_e35": {
+      "num_queries_all": 130,
+      "num_queries_absent": 115,
+      "num_queries_strict": 112,
+      "mAP_all_percent": 13.514844,
+      "R1_all_percent": 9.230769,
+      "mAP_absent_percent": 12.776775,
+      "mAP_strict_112_percent": 13.027011,
+      "checkpoint_sha256": "52e0ca9d6ef4867e5bd9a3aa9a83e8250f2283f911808b17aeb74ea61168796e",
+      "source_rankings_sha256": "0e1168abf45cf9e8458b48bb5e17e297cd3d1ae759e2e01ab135e5709daf5402",
+      "per_query": [
+        {
+          "query_idx": 0,
+          "ap_percent": 4.831666,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 1,
+          "ap_percent": 4.175843,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 2,
+          "ap_percent": 1.608391,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 3,
+          "ap_percent": 37.738095,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 4,
+          "ap_percent": 7.142857,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 5,
+          "ap_percent": 4.731353,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 6,
+          "ap_percent": 2.435425,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 7,
+          "ap_percent": 3.200848,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 8,
+          "ap_percent": 1.38986,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 9,
+          "ap_percent": 88.75,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 10,
+          "ap_percent": 11.854058,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 11,
+          "ap_percent": 8.59183,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 12,
+          "ap_percent": 3.017642,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 13,
+          "ap_percent": 4.769076,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 14,
+          "ap_percent": 4.318182,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 15,
+          "ap_percent": 32.222222,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 16,
+          "ap_percent": 4.063477,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 17,
+          "ap_percent": 1.426088,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 18,
+          "ap_percent": 34.068627,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 19,
+          "ap_percent": 4.726891,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 20,
+          "ap_percent": 12.184815,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 21,
+          "ap_percent": 6.176598,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 22,
+          "ap_percent": 2.807771,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 23,
+          "ap_percent": 1.484932,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 24,
+          "ap_percent": 1.820726,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 25,
+          "ap_percent": 3.304196,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 26,
+          "ap_percent": 5.204216,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 27,
+          "ap_percent": 18.116136,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 28,
+          "ap_percent": 2.27082,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 29,
+          "ap_percent": 1.323792,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 30,
+          "ap_percent": 1.329754,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 31,
+          "ap_percent": 7.142857,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 32,
+          "ap_percent": 9.808081,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 33,
+          "ap_percent": 0.673224,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 34,
+          "ap_percent": 7.967142,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 35,
+          "ap_percent": 3.86675,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 36,
+          "ap_percent": 2.058173,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 37,
+          "ap_percent": 8.654233,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 38,
+          "ap_percent": 2.844551,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 39,
+          "ap_percent": 3.772743,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 40,
+          "ap_percent": 3.482556,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 41,
+          "ap_percent": 4.395152,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 42,
+          "ap_percent": 20.410256,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 43,
+          "ap_percent": 2.835093,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 44,
+          "ap_percent": 16.844124,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 45,
+          "ap_percent": 50.0,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 46,
+          "ap_percent": 100.0,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 47,
+          "ap_percent": 25.0,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 48,
+          "ap_percent": 4.027113,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 49,
+          "ap_percent": 0.588983,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 50,
+          "ap_percent": 13.037008,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 51,
+          "ap_percent": 2.014633,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 52,
+          "ap_percent": 8.623737,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 53,
+          "ap_percent": 5.772414,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 54,
+          "ap_percent": 5.862276,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 55,
+          "ap_percent": 15.456349,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 56,
+          "ap_percent": 27.440476,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 57,
+          "ap_percent": 10.939422,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 58,
+          "ap_percent": 2.233399,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 59,
+          "ap_percent": 13.473606,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 60,
+          "ap_percent": 15.925926,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 61,
+          "ap_percent": 29.318182,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 62,
+          "ap_percent": 20.735931,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 63,
+          "ap_percent": 4.236111,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 64,
+          "ap_percent": 3.716784,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 65,
+          "ap_percent": 4.583333,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 66,
+          "ap_percent": 14.679487,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 67,
+          "ap_percent": 4.855216,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 68,
+          "ap_percent": 6.25,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 69,
+          "ap_percent": 2.350427,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 70,
+          "ap_percent": 1.090899,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 71,
+          "ap_percent": 13.204225,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 72,
+          "ap_percent": 12.236048,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 73,
+          "ap_percent": 59.189096,
+          "r1_hit": true,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 74,
+          "ap_percent": 0.790765,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 75,
+          "ap_percent": 2.358366,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 76,
+          "ap_percent": 58.408593,
+          "r1_hit": true,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 77,
+          "ap_percent": 10.992063,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 78,
+          "ap_percent": 10.292961,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 79,
+          "ap_percent": 10.183601,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 80,
+          "ap_percent": 1.730949,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 81,
+          "ap_percent": 4.829721,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 82,
+          "ap_percent": 4.725271,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 83,
+          "ap_percent": 11.805556,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 84,
+          "ap_percent": 72.222222,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 85,
+          "ap_percent": 2.603677,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 86,
+          "ap_percent": 2.254428,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 87,
+          "ap_percent": 25.396202,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 88,
+          "ap_percent": 3.15051,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 89,
+          "ap_percent": 52.631579,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 90,
+          "ap_percent": 22.670251,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 91,
+          "ap_percent": 14.083804,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 92,
+          "ap_percent": 33.397436,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 93,
+          "ap_percent": 1.219512,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 94,
+          "ap_percent": 5.670046,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 95,
+          "ap_percent": 2.913851,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 96,
+          "ap_percent": 100.0,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 97,
+          "ap_percent": 4.813835,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 98,
+          "ap_percent": 1.915473,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 99,
+          "ap_percent": 1.923077,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 100,
+          "ap_percent": 3.136364,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 101,
+          "ap_percent": 8.284796,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 102,
+          "ap_percent": 2.255727,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 103,
+          "ap_percent": 1.948419,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 104,
+          "ap_percent": 2.470933,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 105,
+          "ap_percent": 2.752571,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 106,
+          "ap_percent": 2.702703,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 107,
+          "ap_percent": 2.391551,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 108,
+          "ap_percent": 3.623143,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 109,
+          "ap_percent": 55.555556,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 110,
+          "ap_percent": 45.0,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 111,
+          "ap_percent": 5.78643,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 112,
+          "ap_percent": 0.621118,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 113,
+          "ap_percent": 52.777778,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 114,
+          "ap_percent": 2.290174,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 115,
+          "ap_percent": 1.361146,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 116,
+          "ap_percent": 18.686873,
+          "r1_hit": true,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 117,
+          "ap_percent": 7.918767,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 118,
+          "ap_percent": 27.610151,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 119,
+          "ap_percent": 3.441734,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 120,
+          "ap_percent": 0.548191,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 121,
+          "ap_percent": 8.399539,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 122,
+          "ap_percent": 1.218883,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 123,
+          "ap_percent": 19.661933,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 124,
+          "ap_percent": 58.452381,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 125,
+          "ap_percent": 2.335269,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 126,
+          "ap_percent": 48.60684,
+          "r1_hit": true,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        },
+        {
+          "query_idx": 127,
+          "ap_percent": 5.862183,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 128,
+          "ap_percent": 3.036316,
+          "r1_hit": false,
+          "fly2_train_seen": false,
+          "strict_zero_sat_overlap": true
+        },
+        {
+          "query_idx": 129,
+          "ap_percent": 2.526357,
+          "r1_hit": false,
+          "fly2_train_seen": true,
+          "strict_zero_sat_overlap": false
+        }
+      ]
+    }
+  }
+}

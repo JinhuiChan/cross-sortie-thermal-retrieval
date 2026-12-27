@@ -1,0 +1,3688 @@
+{
+  "dataset": "FastSearch/gs-fly3-ir",
+  "revision": "matches_csv_sha256:b4599dc4ef2b7432b7526f33c8c7cf3e7f9494e2f2da3c3701440e5a5806850f",
+  "manifest_sha256": "2253caf57166112ce180394dc8c53b063d73d9e42e3f381bc83a3d16e09b10dc",
+  "query_count": 130,
+  "gallery_count": 493,
+  "labeled_query_gallery_pairs": 493,
+  "unique_query_image_sha256": 130,
+  "unique_gallery_image_sha256": 493,
+  "shared_query_gallery_sha256": [],
+  "scope": "Extended pinned checkpoint scoring via frozen evaluate_external.py pipeline",
+  "evaluator_sha256": "b7b2c6cab905c3326b21d27f49d744431832c1348b4b906a5db1a686814209fe",
+  "prefit_manifest_sha256": "876f6c1d92848ba4b30ba07f010b7a1cf4f35f2707ba3055b1076e5a9bdb2319",
+  "device": "npu:0",
+  "torch_version": "2.6.0+cpu",
+  "gallery_ids": [
+    "drone/000000.jpg",
+    "drone/000001.jpg",
+    "drone/000002.jpg",
+    "drone/000003.jpg",
+    "drone/000004.jpg",
+    "drone/000005.jpg",
+    "drone/000006.jpg",
+    "drone/000007.jpg",
+    "drone/000008.jpg",
+    "drone/000009.jpg",
+    "drone/000010.jpg",
+    "drone/000011.jpg",
+    "drone/000012.jpg",
+    "drone/000013.jpg",
+    "drone/000014.jpg",
+    "drone/000015.jpg",
+    "drone/000016.jpg",
+    "drone/000017.jpg",
+    "drone/000018.jpg",
+    "drone/000019.jpg",
+    "drone/000020.jpg",
+    "drone/000021.jpg",
+    "drone/000022.jpg",
+    "drone/000023.jpg",
+    "drone/000024.jpg",
+    "drone/000025.jpg",
+    "drone/000026.jpg",
+    "drone/000027.jpg",
+    "drone/000028.jpg",
+    "drone/000029.jpg",
+    "drone/000030.jpg",
+    "drone/000031.jpg",
+    "drone/000032.jpg",
+    "drone/000033.jpg",
+    "drone/000034.jpg",
+    "drone/000035.jpg",
+    "drone/000036.jpg",
+    "drone/000037.jpg",
+    "drone/000038.jpg",
+    "drone/000039.jpg",
+    "drone/000040.jpg",
+    "drone/000041.jpg",
+    "drone/000042.jpg",
+    "drone/000043.jpg",
+    "drone/000044.jpg",
+    "drone/000045.jpg",
+    "drone/000046.jpg",
+    "drone/000047.jpg",
+    "drone/000048.jpg",
+    "drone/000049.jpg",
+    "drone/000050.jpg",
+    "drone/000051.jpg",
+    "drone/000052.jpg",
+    "drone/000053.jpg",
+    "drone/000054.jpg",
+    "drone/000055.jpg",
+    "drone/000056.jpg",
+    "drone/000057.jpg",
+    "drone/000058.jpg",
+    "drone/000059.jpg",
+    "drone/000060.jpg",
+    "drone/000061.jpg",
+    "drone/000062.jpg",
+    "drone/000063.jpg",
+    "drone/000064.jpg",
+    "drone/000065.jpg",
+    "drone/000066.jpg",
+    "drone/000067.jpg",
+    "drone/000068.jpg",
+    "drone/000069.jpg",
+    "drone/000070.jpg",
+    "drone/000071.jpg",
+    "drone/000072.jpg",
+    "drone/000073.jpg",
+    "drone/000074.jpg",
+    "drone/000075.jpg",
+    "drone/000076.jpg",
+    "drone/000077.jpg",
+    "drone/000078.jpg",
+    "drone/000079.jpg",
+    "drone/000080.jpg",
+    "drone/000081.jpg",
+    "drone/000082.jpg",
+    "drone/000083.jpg",
+    "drone/000084.jpg",
+    "drone/000085.jpg",
+    "drone/000086.jpg",
+    "drone/000087.jpg",
+    "drone/000088.jpg",
+    "drone/000089.jpg",
+    "drone/000090.jpg",
+    "drone/000091.jpg",
+    "drone/000092.jpg",
+    "drone/000093.jpg",
+    "drone/000094.jpg",
+    "drone/000095.jpg",
+    "drone/000096.jpg",
+    "drone/000097.jpg",
+    "drone/000098.jpg",
+    "drone/000099.jpg",
+    "drone/000100.jpg",
+    "drone/000101.jpg",
+    "drone/000102.jpg",
+    "drone/000103.jpg",
+    "drone/000104.jpg",
+    "drone/000105.jpg",
+    "drone/000106.jpg",
+    "drone/000107.jpg",
+    "drone/000108.jpg",
+    "drone/000109.jpg",
+    "drone/000110.jpg",
+    "drone/000111.jpg",
+    "drone/000112.jpg",
+    "drone/000113.jpg",
+    "drone/000114.jpg",
+    "drone/000115.jpg",
+    "drone/000116.jpg",
+    "drone/000117.jpg",
+    "drone/000118.jpg",
+    "drone/000119.jpg",
+    "drone/000120.jpg",
+    "drone/000121.jpg",
+    "drone/000122.jpg",
+    "drone/000123.jpg",
+    "drone/000124.jpg",
+    "drone/000125.jpg",
+    "drone/000126.jpg",
+    "drone/000127.jpg",
+    "drone/000128.jpg",
+    "drone/000129.jpg",
+    "drone/000130.jpg",
+    "drone/000131.jpg",
+    "drone/000132.jpg",
+    "drone/000133.jpg",
+    "drone/000134.jpg",
+    "drone/000135.jpg",
+    "drone/000136.jpg",
+    "drone/000137.jpg",
+    "drone/000138.jpg",
+    "drone/000139.jpg",
+    "drone/000140.jpg",
+    "drone/000141.jpg",
+    "drone/000142.jpg",
+    "drone/000143.jpg",
+    "drone/000144.jpg",
+    "drone/000145.jpg",
+    "drone/000146.jpg",
+    "drone/000147.jpg",
+    "drone/000148.jpg",
+    "drone/000149.jpg",
+    "drone/000150.jpg",
+    "drone/000151.jpg",
+    "drone/000152.jpg",
+    "drone/000153.jpg",
+    "drone/000154.jpg",
+    "drone/000155.jpg",
+    "drone/000156.jpg",
+    "drone/000157.jpg",
+    "drone/000158.jpg",
+    "drone/000159.jpg",
+    "drone/000160.jpg",
+    "drone/000161.jpg",
+    "drone/000162.jpg",
+    "drone/000163.jpg",
+    "drone/000164.jpg",
+    "drone/000165.jpg",
+    "drone/000166.jpg",
+    "drone/000167.jpg",
+    "drone/000168.jpg",
+    "drone/000169.jpg",
+    "drone/000170.jpg",
+    "drone/000171.jpg",
+    "drone/000172.jpg",
+    "drone/000173.jpg",
+    "drone/000174.jpg",
+    "drone/000175.jpg",
+    "drone/000176.jpg",
+    "drone/000177.jpg",
+    "drone/000178.jpg",
+    "drone/000179.jpg",
+    "drone/000180.jpg",
+    "drone/000181.jpg",
+    "drone/000182.jpg",
+    "drone/000183.jpg",
+    "drone/000184.jpg",
+    "drone/000185.jpg",
+    "drone/000186.jpg",
+    "drone/000187.jpg",
+    "drone/000188.jpg",
+    "drone/000189.jpg",
+    "drone/000190.jpg",
+    "drone/000191.jpg",
+    "drone/000192.jpg",
+    "drone/000193.jpg",
+    "drone/000194.jpg",
+    "drone/000195.jpg",
+    "drone/000196.jpg",
+    "drone/000197.jpg",
+    "drone/000198.jpg",
+    "drone/000199.jpg",
+    "drone/000200.jpg",
+    "drone/000201.jpg",
+    "drone/000202.jpg",
+    "drone/000203.jpg",
+    "drone/000204.jpg",
+    "drone/000205.jpg",
+    "drone/000206.jpg",
+    "drone/000207.jpg",
+    "drone/000208.jpg",
+    "drone/000209.jpg",
+    "drone/000210.jpg",
+    "drone/000211.jpg",
+    "drone/000212.jpg",
+    "drone/000213.jpg",
+    "drone/000214.jpg",
+    "drone/000215.jpg",
+    "drone/000216.jpg",
+    "drone/000217.jpg",
+    "drone/000218.jpg",
+    "drone/000219.jpg",
+    "drone/000220.jpg",
+    "drone/000221.jpg",
+    "drone/000222.jpg",
+    "drone/000223.jpg",
+    "drone/000224.jpg",
+    "drone/000225.jpg",
+    "drone/000226.jpg",
+    "drone/000227.jpg",
+    "drone/000228.jpg",
+    "drone/000229.jpg",
+    "drone/000230.jpg",
+    "drone/000231.jpg",
+    "drone/000232.jpg",
+    "drone/000233.jpg",
+    "drone/000234.jpg",
+    "drone/000235.jpg",
+    "drone/000236.jpg",
+    "drone/000237.jpg",
+    "drone/000238.jpg",
+    "drone/000239.jpg",
+    "drone/000240.jpg",
+    "drone/000241.jpg",
+    "drone/000242.jpg",
+    "drone/000243.jpg",
+    "drone/000244.jpg",
+    "drone/000245.jpg",
+    "drone/000246.jpg",
+    "drone/000247.jpg",
+    "drone/000248.jpg",
+    "drone/000249.jpg",
+    "drone/000250.jpg",
+    "drone/000251.jpg",
+    "drone/000252.jpg",
+    "drone/000253.jpg",
+    "drone/000254.jpg",
+    "drone/000255.jpg",
+    "drone/000256.jpg",
+    "drone/000257.jpg",
+    "drone/000258.jpg",
+    "drone/000259.jpg",
+    "drone/000260.jpg",
+    "drone/000261.jpg",
+    "drone/000262.jpg",
+    "drone/000263.jpg",
+    "drone/000264.jpg",
+    "drone/000265.jpg",
+    "drone/000266.jpg",
+    "drone/000267.jpg",
+    "drone/000268.jpg",
+    "drone/000269.jpg",
+    "drone/000270.jpg",
+    "drone/000271.jpg",
+    "drone/000272.jpg",
+    "drone/000273.jpg",
+    "drone/000274.jpg",
+    "drone/000275.jpg",
+    "drone/000276.jpg",
+    "drone/000277.jpg",
+    "drone/000278.jpg",
+    "drone/000279.jpg",
+    "drone/000280.jpg",
+    "drone/000281.jpg",
+    "drone/000282.jpg",
+    "drone/000283.jpg",
+    "drone/000284.jpg",
+    "drone/000285.jpg",
+    "drone/000286.jpg",
+    "drone/000287.jpg",
+    "drone/000288.jpg",
+    "drone/000289.jpg",
+    "drone/000290.jpg",
+    "drone/000291.jpg",
+    "drone/000292.jpg",
+    "drone/000293.jpg",
+    "drone/000294.jpg",
+    "drone/000295.jpg",
+    "drone/000296.jpg",
+    "drone/000297.jpg",
+    "drone/000298.jpg",
+    "drone/000299.jpg",
+    "drone/000300.jpg",
+    "drone/000301.jpg",
+    "drone/000302.jpg",
+    "drone/000303.jpg",
+    "drone/000304.jpg",
+    "drone/000305.jpg",
+    "drone/000306.jpg",
+    "drone/000307.jpg",
+    "drone/000308.jpg",
+    "drone/000309.jpg",
+    "drone/000310.jpg",
+    "drone/000311.jpg",
+    "drone/000312.jpg",
+    "drone/000313.jpg",
+    "drone/000314.jpg",
+    "drone/000315.jpg",
+    "drone/000316.jpg",
+    "drone/000317.jpg",
+    "drone/000318.jpg",
+    "drone/000319.jpg",
+    "drone/000320.jpg",
+    "drone/000321.jpg",
+    "drone/000322.jpg",
+    "drone/000323.jpg",
+    "drone/000324.jpg",
+    "drone/000325.jpg",
+    "drone/000326.jpg",
+    "drone/000327.jpg",
+    "drone/000328.jpg",
+    "drone/000329.jpg",
+    "drone/000330.jpg",
+    "drone/000331.jpg",
+    "drone/000332.jpg",
+    "drone/000333.jpg",
+    "drone/000334.jpg",
+    "drone/000335.jpg",
+    "drone/000336.jpg",
+    "drone/000337.jpg",
+    "drone/000338.jpg",
+    "drone/000339.jpg",
+    "drone/000340.jpg",
+    "drone/000341.jpg",
+    "drone/000342.jpg",
+    "drone/000343.jpg",
+    "drone/000344.jpg",
+    "drone/000345.jpg",
+    "drone/000346.jpg",
+    "drone/000347.jpg",
+    "drone/000348.jpg",
+    "drone/000349.jpg",
+    "drone/000350.jpg",
+    "drone/000351.jpg",
+    "drone/000352.jpg",
+    "drone/000353.jpg",
+    "drone/000354.jpg",
+    "drone/000355.jpg",
+    "drone/000356.jpg",
+    "drone/000357.jpg",
+    "drone/000358.jpg",
+    "drone/000359.jpg",
+    "drone/000360.jpg",
+    "drone/000361.jpg",
+    "drone/000362.jpg",
+    "drone/000363.jpg",
+    "drone/000364.jpg",
+    "drone/000365.jpg",
+    "drone/000366.jpg",
+    "drone/000367.jpg",
+    "drone/000368.jpg",
+    "drone/000369.jpg",
+    "drone/000370.jpg",
+    "drone/000371.jpg",
+    "drone/000372.jpg",
+    "drone/000373.jpg",
+    "drone/000374.jpg",
+    "drone/000375.jpg",
+    "drone/000376.jpg",
+    "drone/000377.jpg",
+    "drone/000378.jpg",
+    "drone/000379.jpg",
+    "drone/000380.jpg",
+    "drone/000381.jpg",
+    "drone/000382.jpg",
+    "drone/000383.jpg",
+    "drone/000384.jpg",
+    "drone/000385.jpg",
+    "drone/000386.jpg",
+    "drone/000387.jpg",
+    "drone/000388.jpg",
+    "drone/000389.jpg",
+    "drone/000390.jpg",
+    "drone/000391.jpg",
+    "drone/000392.jpg",
+    "drone/000393.jpg",
+    "drone/000394.jpg",
+    "drone/000395.jpg",
+    "drone/000396.jpg",
+    "drone/000397.jpg",
+    "drone/000398.jpg",
+    "drone/000399.jpg",
+    "drone/000400.jpg",
+    "drone/000401.jpg",
+    "drone/000402.jpg",
+    "drone/000403.jpg",
+    "drone/000404.jpg",
+    "drone/000405.jpg",
+    "drone/000406.jpg",
+    "drone/000407.jpg",
+    "drone/000408.jpg",
+    "drone/000409.jpg",
+    "drone/000410.jpg",
+    "drone/000411.jpg",
+    "drone/000412.jpg",
+    "drone/000413.jpg",
+    "drone/000414.jpg",
+    "drone/000415.jpg",
+    "drone/000416.jpg",
+    "drone/000417.jpg",
+    "drone/000418.jpg",
+    "drone/000419.jpg",
+    "drone/000420.jpg",
+    "drone/000421.jpg",
+    "drone/000422.jpg",
+    "drone/000423.jpg",
+    "drone/000424.jpg",
+    "drone/000425.jpg",
+    "drone/000426.jpg",
+    "drone/000427.jpg",
+    "drone/000428.jpg",
+    "drone/000429.jpg",
+    "drone/000430.jpg",
+    "drone/000431.jpg",
+    "drone/000432.jpg",
+    "drone/000433.jpg",
+    "drone/000434.jpg",
+    "drone/000435.jpg",
+    "drone/000436.jpg",
+    "drone/000437.jpg",
+    "drone/000438.jpg",
+    "drone/000439.jpg",
+    "drone/000440.jpg",
+    "drone/000441.jpg",
+    "drone/000442.jpg",
+    "drone/000443.jpg",
+    "drone/000444.jpg",
+    "drone/000445.jpg",
+    "drone/000446.jpg",
+    "drone/000447.jpg",
+    "drone/000448.jpg",
+    "drone/000449.jpg",
+    "drone/000450.jpg",
+    "drone/000451.jpg",
+    "drone/000452.jpg",
+    "drone/000453.jpg",
+    "drone/000454.jpg",
+    "drone/000455.jpg",
+    "drone/000456.jpg",
+    "drone/000457.jpg",
+    "drone/000458.jpg",
+    "drone/000459.jpg",
+    "drone/000460.jpg",
+    "drone/000461.jpg",
+    "drone/000462.jpg",
+    "drone/000463.jpg",
+    "drone/000464.jpg",
+    "drone/000465.jpg",
+    "drone/000466.jpg",
+    "drone/000467.jpg",
+    "drone/000468.jpg",
+    "drone/000469.jpg",
+    "drone/000470.jpg",
+    "drone/000471.jpg",
+    "drone/000472.jpg",
+    "drone/000473.jpg",
+    "drone/000474.jpg",
+    "drone/000475.jpg",
+    "drone/000476.jpg",
+    "drone/000477.jpg",
+    "drone/000478.jpg",
+    "drone/000479.jpg",
+    "drone/000480.jpg",
+    "drone/000481.jpg",
+    "drone/000482.jpg",
+    "drone/000483.jpg",
+    "drone/000484.jpg",
+    "drone/000485.jpg",
+    "drone/000486.jpg",
+    "drone/000487.jpg",
+    "drone/000488.jpg",
+    "drone/000489.jpg",
+    "drone/000490.jpg",
+    "drone/000491.jpg",
+    "drone/000492.jpg"
+  ],
+  "queries": [
+    {
+      "query_id": "satellite/000018.jpg",
+      "positive_gallery_indices": [
+        159,
+        287,
+        288,
+        416
+      ]
+    },
+    {
+      "query_id": "satellite/000026.jpg",
+      "positive_gallery_indices": [
+        179,
+        180,
+        308,
+        309
+      ]
+    },
+    {
+      "query_id": "satellite/000056.jpg",
+      "positive_gallery_indices": [
+        150,
+        278,
+        279,
+        407,
+        408
+      ]
+    },
+    {
+      "query_id": "satellite/000087.jpg",
+      "positive_gallery_indices": [
+        156,
+        157,
+        285,
+        414
+      ]
+    },
+    {
+      "query_id": "satellite/000137.jpg",
+      "positive_gallery_indices": [
+        189
+      ]
+    },
+    {
+      "query_id": "satellite/000144.jpg",
+      "positive_gallery_indices": [
+        129,
+        258,
+        387
+      ]
+    },
+    {
+      "query_id": "satellite/000164.jpg",
+      "positive_gallery_indices": [
+        188,
+        317,
+        318
+      ]
+    },
+    {
+      "query_id": "satellite/000182.jpg",
+      "positive_gallery_indices": [
+        122,
+        123,
+        251,
+        252,
+        381
+      ]
+    },
+    {
+      "query_id": "satellite/000188.jpg",
+      "positive_gallery_indices": [
+        225,
+        355
+      ]
+    },
+    {
+      "query_id": "satellite/000206.jpg",
+      "positive_gallery_indices": [
+        169,
+        170,
+        298,
+        299
+      ]
+    },
+    {
+      "query_id": "satellite/000215.jpg",
+      "positive_gallery_indices": [
+        442,
+        443,
+        444
+      ]
+    },
+    {
+      "query_id": "satellite/000224.jpg",
+      "positive_gallery_indices": [
+        228,
+        358,
+        359
+      ]
+    },
+    {
+      "query_id": "satellite/000235.jpg",
+      "positive_gallery_indices": [
+        114,
+        115,
+        244,
+        245,
+        374
+      ]
+    },
+    {
+      "query_id": "satellite/000304.jpg",
+      "positive_gallery_indices": [
+        466,
+        467
+      ]
+    },
+    {
+      "query_id": "satellite/000334.jpg",
+      "positive_gallery_indices": [
+        221,
+        222,
+        352
+      ]
+    },
+    {
+      "query_id": "satellite/000359.jpg",
+      "positive_gallery_indices": [
+        196,
+        324,
+        325
+      ]
+    },
+    {
+      "query_id": "satellite/000379.jpg",
+      "positive_gallery_indices": [
+        144,
+        145,
+        273,
+        402,
+        403
+      ]
+    },
+    {
+      "query_id": "satellite/000416.jpg",
+      "positive_gallery_indices": [
+        151,
+        280,
+        409
+      ]
+    },
+    {
+      "query_id": "satellite/000424.jpg",
+      "positive_gallery_indices": [
+        21,
+        22,
+        55,
+        56,
+        90,
+        91
+      ]
+    },
+    {
+      "query_id": "satellite/000437.jpg",
+      "positive_gallery_indices": [
+        46,
+        81
+      ]
+    },
+    {
+      "query_id": "satellite/000438.jpg",
+      "positive_gallery_indices": [
+        190,
+        191,
+        192,
+        319,
+        320,
+        321
+      ]
+    },
+    {
+      "query_id": "satellite/000448.jpg",
+      "positive_gallery_indices": [
+        135,
+        264,
+        393,
+        394
+      ]
+    },
+    {
+      "query_id": "satellite/000451.jpg",
+      "positive_gallery_indices": [
+        470,
+        471,
+        472
+      ]
+    },
+    {
+      "query_id": "satellite/000473.jpg",
+      "positive_gallery_indices": [
+        239,
+        369
+      ]
+    },
+    {
+      "query_id": "satellite/000474.jpg",
+      "positive_gallery_indices": [
+        181,
+        182,
+        310,
+        311,
+        440,
+        441
+      ]
+    },
+    {
+      "query_id": "satellite/000515.jpg",
+      "positive_gallery_indices": [
+        183,
+        184,
+        312,
+        313,
+        314
+      ]
+    },
+    {
+      "query_id": "satellite/000540.jpg",
+      "positive_gallery_indices": [
+        447,
+        448
+      ]
+    },
+    {
+      "query_id": "satellite/000581.jpg",
+      "positive_gallery_indices": [
+        15,
+        16,
+        49,
+        50,
+        84,
+        85
+      ]
+    },
+    {
+      "query_id": "satellite/000582.jpg",
+      "positive_gallery_indices": [
+        201,
+        202,
+        330,
+        331,
+        487,
+        488
+      ]
+    },
+    {
+      "query_id": "satellite/000586.jpg",
+      "positive_gallery_indices": [
+        118,
+        119,
+        247,
+        248,
+        377,
+        378
+      ]
+    },
+    {
+      "query_id": "satellite/000614.jpg",
+      "positive_gallery_indices": [
+        204,
+        205,
+        334,
+        492
+      ]
+    },
+    {
+      "query_id": "satellite/000621.jpg",
+      "positive_gallery_indices": [
+        460
+      ]
+    },
+    {
+      "query_id": "satellite/000653.jpg",
+      "positive_gallery_indices": [
+        215,
+        344,
+        345
+      ]
+    },
+    {
+      "query_id": "satellite/000659.jpg",
+      "positive_gallery_indices": [
+        483,
+        484
+      ]
+    },
+    {
+      "query_id": "satellite/000664.jpg",
+      "positive_gallery_indices": [
+        164,
+        165,
+        166,
+        293,
+        294,
+        422,
+        423
+      ]
+    },
+    {
+      "query_id": "satellite/000666.jpg",
+      "positive_gallery_indices": [
+        126,
+        256,
+        385
+      ]
+    },
+    {
+      "query_id": "satellite/000667.jpg",
+      "positive_gallery_indices": [
+        148,
+        149,
+        277,
+        406
+      ]
+    },
+    {
+      "query_id": "satellite/000678.jpg",
+      "positive_gallery_indices": [
+        154,
+        282,
+        283,
+        411,
+        412
+      ]
+    },
+    {
+      "query_id": "satellite/000685.jpg",
+      "positive_gallery_indices": [
+        185,
+        315
+      ]
+    },
+    {
+      "query_id": "satellite/000693.jpg",
+      "positive_gallery_indices": [
+        140,
+        269,
+        398
+      ]
+    },
+    {
+      "query_id": "satellite/000714.jpg",
+      "positive_gallery_indices": [
+        14,
+        48,
+        83
+      ]
+    },
+    {
+      "query_id": "satellite/000745.jpg",
+      "positive_gallery_indices": [
+        141,
+        142,
+        143,
+        270,
+        271,
+        272,
+        399,
+        400,
+        401
+      ]
+    },
+    {
+      "query_id": "satellite/000799.jpg",
+      "positive_gallery_indices": [
+        219,
+        220,
+        349,
+        350,
+        351
+      ]
+    },
+    {
+      "query_id": "satellite/000810.jpg",
+      "positive_gallery_indices": [
+        475,
+        476,
+        477
+      ]
+    },
+    {
+      "query_id": "satellite/000812.jpg",
+      "positive_gallery_indices": [
+        177,
+        178,
+        306,
+        307
+      ]
+    },
+    {
+      "query_id": "satellite/000872.jpg",
+      "positive_gallery_indices": [
+        108
+      ]
+    },
+    {
+      "query_id": "satellite/000907.jpg",
+      "positive_gallery_indices": [
+        208,
+        337,
+        338
+      ]
+    },
+    {
+      "query_id": "satellite/000908.jpg",
+      "positive_gallery_indices": [
+        428
+      ]
+    },
+    {
+      "query_id": "satellite/000923.jpg",
+      "positive_gallery_indices": [
+        52,
+        87
+      ]
+    },
+    {
+      "query_id": "satellite/000935.jpg",
+      "positive_gallery_indices": [
+        116,
+        375
+      ]
+    },
+    {
+      "query_id": "satellite/000956.jpg",
+      "positive_gallery_indices": [
+        131,
+        260,
+        261,
+        390
+      ]
+    },
+    {
+      "query_id": "satellite/000993.jpg",
+      "positive_gallery_indices": [
+        26,
+        60,
+        61,
+        95,
+        96,
+        231
+      ]
+    },
+    {
+      "query_id": "satellite/000997.jpg",
+      "positive_gallery_indices": [
+        33,
+        67,
+        68,
+        102,
+        103
+      ]
+    },
+    {
+      "query_id": "satellite/001013.jpg",
+      "positive_gallery_indices": [
+        6,
+        7,
+        40,
+        41,
+        75,
+        76,
+        110,
+        111
+      ]
+    },
+    {
+      "query_id": "satellite/001032.jpg",
+      "positive_gallery_indices": [
+        152,
+        153,
+        281,
+        410
+      ]
+    },
+    {
+      "query_id": "satellite/001041.jpg",
+      "positive_gallery_indices": [
+        139,
+        268,
+        397
+      ]
+    },
+    {
+      "query_id": "satellite/001042.jpg",
+      "positive_gallery_indices": [
+        171,
+        172,
+        300,
+        301,
+        429
+      ]
+    },
+    {
+      "query_id": "satellite/001127.jpg",
+      "positive_gallery_indices": [
+        240,
+        241,
+        370,
+        371
+      ]
+    },
+    {
+      "query_id": "satellite/001146.jpg",
+      "positive_gallery_indices": [
+        462,
+        463,
+        464,
+        465
+      ]
+    },
+    {
+      "query_id": "satellite/001242.jpg",
+      "positive_gallery_indices": [
+        223,
+        224,
+        353,
+        354
+      ]
+    },
+    {
+      "query_id": "satellite/001260.jpg",
+      "positive_gallery_indices": [
+        17,
+        51,
+        86
+      ]
+    },
+    {
+      "query_id": "satellite/001263.jpg",
+      "positive_gallery_indices": [
+        211,
+        212,
+        341,
+        342
+      ]
+    },
+    {
+      "query_id": "satellite/001277.jpg",
+      "positive_gallery_indices": [
+        125,
+        255,
+        384
+      ]
+    },
+    {
+      "query_id": "satellite/001279.jpg",
+      "positive_gallery_indices": [
+        32,
+        66,
+        101
+      ]
+    },
+    {
+      "query_id": "satellite/001319.jpg",
+      "positive_gallery_indices": [
+        8,
+        9,
+        42,
+        43,
+        77,
+        78,
+        112
+      ]
+    },
+    {
+      "query_id": "satellite/001349.jpg",
+      "positive_gallery_indices": [
+        468,
+        469
+      ]
+    },
+    {
+      "query_id": "satellite/001363.jpg",
+      "positive_gallery_indices": [
+        158,
+        286,
+        415
+      ]
+    },
+    {
+      "query_id": "satellite/001374.jpg",
+      "positive_gallery_indices": [
+        117,
+        246,
+        376
+      ]
+    },
+    {
+      "query_id": "satellite/001397.jpg",
+      "positive_gallery_indices": [
+        449
+      ]
+    },
+    {
+      "query_id": "satellite/001417.jpg",
+      "positive_gallery_indices": [
+        206,
+        335
+      ]
+    },
+    {
+      "query_id": "satellite/001428.jpg",
+      "positive_gallery_indices": [
+        238,
+        368
+      ]
+    },
+    {
+      "query_id": "satellite/001549.jpg",
+      "positive_gallery_indices": [
+        456,
+        457
+      ]
+    },
+    {
+      "query_id": "satellite/001554.jpg",
+      "positive_gallery_indices": [
+        155,
+        284,
+        413
+      ]
+    },
+    {
+      "query_id": "satellite/001583.jpg",
+      "positive_gallery_indices": [
+        23,
+        24,
+        57,
+        58,
+        92,
+        93
+      ]
+    },
+    {
+      "query_id": "satellite/001588.jpg",
+      "positive_gallery_indices": [
+        454,
+        455
+      ]
+    },
+    {
+      "query_id": "satellite/001594.jpg",
+      "positive_gallery_indices": [
+        235,
+        365
+      ]
+    },
+    {
+      "query_id": "satellite/001603.jpg",
+      "positive_gallery_indices": [
+        18,
+        19,
+        20,
+        53,
+        54,
+        88,
+        89
+      ]
+    },
+    {
+      "query_id": "satellite/001620.jpg",
+      "positive_gallery_indices": [
+        213,
+        214,
+        343
+      ]
+    },
+    {
+      "query_id": "satellite/001651.jpg",
+      "positive_gallery_indices": [
+        132,
+        133,
+        262,
+        391
+      ]
+    },
+    {
+      "query_id": "satellite/001689.jpg",
+      "positive_gallery_indices": [
+        217,
+        218,
+        346,
+        347,
+        348
+      ]
+    },
+    {
+      "query_id": "satellite/001692.jpg",
+      "positive_gallery_indices": [
+        236,
+        237,
+        366,
+        367
+      ]
+    },
+    {
+      "query_id": "satellite/001695.jpg",
+      "positive_gallery_indices": [
+        162,
+        163,
+        291,
+        292,
+        419,
+        420,
+        421
+      ]
+    },
+    {
+      "query_id": "satellite/001718.jpg",
+      "positive_gallery_indices": [
+        458,
+        459,
+        461
+      ]
+    },
+    {
+      "query_id": "satellite/001738.jpg",
+      "positive_gallery_indices": [
+        234,
+        364
+      ]
+    },
+    {
+      "query_id": "satellite/001740.jpg",
+      "positive_gallery_indices": [
+        138,
+        267,
+        396
+      ]
+    },
+    {
+      "query_id": "satellite/001745.jpg",
+      "positive_gallery_indices": [
+        27,
+        62,
+        97,
+        229,
+        230,
+        360,
+        361
+      ]
+    },
+    {
+      "query_id": "satellite/001785.jpg",
+      "positive_gallery_indices": [
+        226,
+        227,
+        356,
+        357
+      ]
+    },
+    {
+      "query_id": "satellite/001849.jpg",
+      "positive_gallery_indices": [
+        0,
+        1,
+        34,
+        35,
+        69,
+        70,
+        104,
+        105
+      ]
+    },
+    {
+      "query_id": "satellite/001866.jpg",
+      "positive_gallery_indices": [
+        134,
+        263,
+        392
+      ]
+    },
+    {
+      "query_id": "satellite/001872.jpg",
+      "positive_gallery_indices": [
+        445,
+        446
+      ]
+    },
+    {
+      "query_id": "satellite/001881.jpg",
+      "positive_gallery_indices": [
+        186,
+        187,
+        316
+      ]
+    },
+    {
+      "query_id": "satellite/001934.jpg",
+      "positive_gallery_indices": [
+        136,
+        137,
+        265,
+        266,
+        395
+      ]
+    },
+    {
+      "query_id": "satellite/001967.jpg",
+      "positive_gallery_indices": [
+        175,
+        176,
+        304,
+        305
+      ]
+    },
+    {
+      "query_id": "satellite/001973.jpg",
+      "positive_gallery_indices": [
+        450
+      ]
+    },
+    {
+      "query_id": "satellite/001975.jpg",
+      "positive_gallery_indices": [
+        130,
+        259,
+        388,
+        389
+      ]
+    },
+    {
+      "query_id": "satellite/002015.jpg",
+      "positive_gallery_indices": [
+        478,
+        479
+      ]
+    },
+    {
+      "query_id": "satellite/002029.jpg",
+      "positive_gallery_indices": [
+        11,
+        45,
+        80
+      ]
+    },
+    {
+      "query_id": "satellite/002046.jpg",
+      "positive_gallery_indices": [
+        127,
+        128,
+        257,
+        386
+      ]
+    },
+    {
+      "query_id": "satellite/002057.jpg",
+      "positive_gallery_indices": [
+        124,
+        253,
+        254,
+        382,
+        383
+      ]
+    },
+    {
+      "query_id": "satellite/002141.jpg",
+      "positive_gallery_indices": [
+        113
+      ]
+    },
+    {
+      "query_id": "satellite/002181.jpg",
+      "positive_gallery_indices": [
+        451,
+        452
+      ]
+    },
+    {
+      "query_id": "satellite/002192.jpg",
+      "positive_gallery_indices": [
+        4,
+        5,
+        38,
+        39,
+        73,
+        74,
+        109
+      ]
+    },
+    {
+      "query_id": "satellite/002198.jpg",
+      "positive_gallery_indices": [
+        207,
+        336
+      ]
+    },
+    {
+      "query_id": "satellite/002226.jpg",
+      "positive_gallery_indices": [
+        28,
+        29,
+        63,
+        64,
+        98,
+        99
+      ]
+    },
+    {
+      "query_id": "satellite/002236.jpg",
+      "positive_gallery_indices": [
+        30,
+        31,
+        65,
+        100
+      ]
+    },
+    {
+      "query_id": "satellite/002270.jpg",
+      "positive_gallery_indices": [
+        203,
+        332,
+        333,
+        489,
+        490,
+        491
+      ]
+    },
+    {
+      "query_id": "satellite/002346.jpg",
+      "positive_gallery_indices": [
+        216
+      ]
+    },
+    {
+      "query_id": "satellite/002353.jpg",
+      "positive_gallery_indices": [
+        147,
+        276,
+        405
+      ]
+    },
+    {
+      "query_id": "satellite/002392.jpg",
+      "positive_gallery_indices": [
+        120,
+        121,
+        249,
+        250,
+        379,
+        380
+      ]
+    },
+    {
+      "query_id": "satellite/002396.jpg",
+      "positive_gallery_indices": [
+        426,
+        427
+      ]
+    },
+    {
+      "query_id": "satellite/002401.jpg",
+      "positive_gallery_indices": [
+        435,
+        436
+      ]
+    },
+    {
+      "query_id": "satellite/002449.jpg",
+      "positive_gallery_indices": [
+        167,
+        168,
+        295,
+        296,
+        297,
+        424,
+        425
+      ]
+    },
+    {
+      "query_id": "satellite/002457.jpg",
+      "positive_gallery_indices": [
+        453
+      ]
+    },
+    {
+      "query_id": "satellite/002496.jpg",
+      "positive_gallery_indices": [
+        433,
+        434
+      ]
+    },
+    {
+      "query_id": "satellite/002548.jpg",
+      "positive_gallery_indices": [
+        480,
+        481,
+        482
+      ]
+    },
+    {
+      "query_id": "satellite/002550.jpg",
+      "positive_gallery_indices": [
+        473,
+        474
+      ]
+    },
+    {
+      "query_id": "satellite/002552.jpg",
+      "positive_gallery_indices": [
+        160,
+        161,
+        289,
+        290,
+        417,
+        418
+      ]
+    },
+    {
+      "query_id": "satellite/002571.jpg",
+      "positive_gallery_indices": [
+        146,
+        274,
+        275,
+        404
+      ]
+    },
+    {
+      "query_id": "satellite/002608.jpg",
+      "positive_gallery_indices": [
+        10,
+        44,
+        79,
+        242,
+        243,
+        372,
+        373
+      ]
+    },
+    {
+      "query_id": "satellite/002621.jpg",
+      "positive_gallery_indices": [
+        197,
+        326
+      ]
+    },
+    {
+      "query_id": "satellite/002626.jpg",
+      "positive_gallery_indices": [
+        485,
+        486
+      ]
+    },
+    {
+      "query_id": "satellite/002641.jpg",
+      "positive_gallery_indices": [
+        12,
+        13,
+        47,
+        82
+      ]
+    },
+    {
+      "query_id": "satellite/002685.jpg",
+      "positive_gallery_indices": [
+        232,
+        233,
+        362,
+        363
+      ]
+    },
+    {
+      "query_id": "satellite/002687.jpg",
+      "positive_gallery_indices": [
+        173,
+        174,
+        302,
+        303,
+        430,
+        431,
+        432
+      ]
+    },
+    {
+      "query_id": "satellite/002707.jpg",
+      "positive_gallery_indices": [
+        209,
+        210,
+        339,
+        340
+      ]
+    },
+    {
+      "query_id": "satellite/002717.jpg",
+      "positive_gallery_indices": [
+        198,
+        199,
+        200,
+        327,
+        328,
+        329
+      ]
+    },
+    {
+      "query_id": "satellite/002750.jpg",
+      "positive_gallery_indices": [
+        2,
+        3,
+        36,
+        37,
+        71,
+        72,
+        106,
+        107
+      ]
+    },
+    {
+      "query_id": "satellite/002755.jpg",
+      "positive_gallery_indices": [
+        437,
+        438,
+        439
+      ]
+    },
+    {
+      "query_id": "satellite/002789.jpg",
+      "positive_gallery_indices": [
+        193,
+        194,
+        195,
+        322,
+        323
+      ]
+    },
+    {
+      "query_id": "satellite/002822.jpg",
+      "positive_gallery_indices": [
+        25,
+        59,
+        94
+      ]
+    }
+  ],
+  "arms": {
+    "s43_strong_dac_e5": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "8adf79628142c8b61d99ab047a0829d1db4f62d7cce508480a6aa5a82117072f",
+      "policy": "trajectory",
+      "epoch": 5,
+      "metric_percent": {
+        "mAP": 11.884765103926101,
+        "R@1": 6.923076923076923,
+        "R@5": 22.307692307692307,
+        "R@10": 33.07692307692308
+      },
+      "hit_counts": {
+        "R@1": 9,
+        "R@5": 29,
+        "R@10": 43
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_strong_dac_e5_rankings.json",
+      "rankings_sha256": "6321526ce86b934e0edd305755a40666adb4ee3e197c215fa7d3ccc38dd2eda9"
+    },
+    "s43_strong_dac_e10": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "8b234c3194d18bca48475051653ad92e8fc723eae5c114efb4cc94ab7800e753",
+      "policy": "trajectory",
+      "epoch": 10,
+      "metric_percent": {
+        "mAP": 13.934618188611692,
+        "R@1": 6.923076923076923,
+        "R@5": 22.307692307692307,
+        "R@10": 35.38461538461539
+      },
+      "hit_counts": {
+        "R@1": 9,
+        "R@5": 29,
+        "R@10": 46
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_strong_dac_e10_rankings.json",
+      "rankings_sha256": "e628bf2068747c5cf205714b82243eaff39ee2173440a645870daeb84100df77"
+    },
+    "s43_strong_dac_e15": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "e5e90d70f955eb7a4a5b9ea0c063dfe20ade1e62b3587c5c97ab375a98bbed34",
+      "policy": "trajectory",
+      "epoch": 15,
+      "metric_percent": {
+        "mAP": 12.867148723093063,
+        "R@1": 7.6923076923076925,
+        "R@5": 22.307692307692307,
+        "R@10": 33.07692307692308
+      },
+      "hit_counts": {
+        "R@1": 10,
+        "R@5": 29,
+        "R@10": 43
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_strong_dac_e15_rankings.json",
+      "rankings_sha256": "fbc50f5eeefacfc9910bacc5d448187ec4676cedfce4755a30bfa09a090ecb9c"
+    },
+    "s43_strong_dac_e20": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "7cd551818b19f2ebfb9ddc446ca09f4be00c0dc4340092275ab0035c67307343",
+      "policy": "trajectory",
+      "epoch": 20,
+      "metric_percent": {
+        "mAP": 12.96865658155143,
+        "R@1": 8.461538461538462,
+        "R@5": 23.076923076923077,
+        "R@10": 33.07692307692308
+      },
+      "hit_counts": {
+        "R@1": 11,
+        "R@5": 30,
+        "R@10": 43
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_strong_dac_e20_rankings.json",
+      "rankings_sha256": "49b4e30b27ccaf483ceb6af90d564cb178c1cde3475c9aba50d3160866790ab6"
+    },
+    "s43_strong_dac_e25": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "5a86af23d02357fd99915af0ee3fac2bb8670e3420ec2f68ebb1c47d742ddfb9",
+      "policy": "trajectory",
+      "epoch": 25,
+      "metric_percent": {
+        "mAP": 13.117425297746916,
+        "R@1": 10.0,
+        "R@5": 24.615384615384617,
+        "R@10": 33.84615384615385
+      },
+      "hit_counts": {
+        "R@1": 13,
+        "R@5": 32,
+        "R@10": 44
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_strong_dac_e25_rankings.json",
+      "rankings_sha256": "41cfed306b7338c32b4fb9901411677ca40ebae9aca32cb2895b90e7177fbc5c"
+    },
+    "s43_strong_dac_e30": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "96e0bf14e899ea771ed4bbce6bd91b57a144f500aa5aba64765a3e78f5b4b48f",
+      "policy": "trajectory",
+      "epoch": 30,
+      "metric_percent": {
+        "mAP": 12.686155966396024,
+        "R@1": 8.461538461538462,
+        "R@5": 20.0,
+        "R@10": 33.07692307692308
+      },
+      "hit_counts": {
+        "R@1": 11,
+        "R@5": 26,
+        "R@10": 43
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_strong_dac_e30_rankings.json",
+      "rankings_sha256": "3015f80f227cb7fe8f1aeaa5297d13d2efd82e00f58a0888c08bdd8b4d042d28"
+    },
+    "s43_strong_dac_e35": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "e9fed7228ad162ff5350fb7db1b13f322be98fd20e5a5dd4874b4759ad900cbe",
+      "policy": "trajectory",
+      "epoch": 35,
+      "metric_percent": {
+        "mAP": 13.003099314342007,
+        "R@1": 9.23076923076923,
+        "R@5": 23.076923076923077,
+        "R@10": 34.61538461538461
+      },
+      "hit_counts": {
+        "R@1": 12,
+        "R@5": 30,
+        "R@10": 45
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_strong_dac_e35_rankings.json",
+      "rankings_sha256": "8d5cd7a7fcfea8c3b02a47ed2f004482803bc3b8c3cd41cd1cf0b5e864d50d96"
+    },
+    "s43_strong_dac_e40": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "74bad89107b4344d85944ab18989040732112579c50a444db4aa4336ceea3f03",
+      "policy": "trajectory",
+      "epoch": 40,
+      "metric_percent": {
+        "mAP": 12.84005952830462,
+        "R@1": 8.461538461538462,
+        "R@5": 23.076923076923077,
+        "R@10": 35.38461538461539
+      },
+      "hit_counts": {
+        "R@1": 11,
+        "R@5": 30,
+        "R@10": 46
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_strong_dac_e40_rankings.json",
+      "rankings_sha256": "fea51064cb0d8381b9e5ec987476a215c02541fa9290d905b70784077a96897d"
+    },
+    "s43_ordinary_e5": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "560c73180070468d53dfa908c606ac3b3ddf930e62cf00dc8595f54c6b5f784c",
+      "policy": "trajectory",
+      "epoch": 5,
+      "metric_percent": {
+        "mAP": 11.653764833999455,
+        "R@1": 8.461538461538462,
+        "R@5": 17.692307692307693,
+        "R@10": 27.692307692307693
+      },
+      "hit_counts": {
+        "R@1": 11,
+        "R@5": 23,
+        "R@10": 36
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_ordinary_e5_rankings.json",
+      "rankings_sha256": "d1d14e5d059e5a8ae78b8e658208f4aa339c53fdcfd390193712ee3380757303"
+    },
+    "s43_ordinary_e10": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "664f8f8543c5b7ec3d77d5b4c070874f6d6055d720e6e4319550810e80efff95",
+      "policy": "trajectory",
+      "epoch": 10,
+      "metric_percent": {
+        "mAP": 14.125321632275512,
+        "R@1": 10.0,
+        "R@5": 22.307692307692307,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 13,
+        "R@5": 29,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_ordinary_e10_rankings.json",
+      "rankings_sha256": "03f1eb9cafc5af7089670716e72f8bd726ea0ab82ef1b16d691b5bc9fd691362"
+    },
+    "s43_ordinary_e15": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "87b044d8c2dcdb39347425d01a3259641004ba688883c69ac0e3172ca79efd3d",
+      "policy": "trajectory",
+      "epoch": 15,
+      "metric_percent": {
+        "mAP": 12.593958214550877,
+        "R@1": 6.153846153846154,
+        "R@5": 24.615384615384617,
+        "R@10": 32.30769230769231
+      },
+      "hit_counts": {
+        "R@1": 8,
+        "R@5": 32,
+        "R@10": 42
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_ordinary_e15_rankings.json",
+      "rankings_sha256": "757287c1c7e3d125f892d9a200d7379b773494d4a74a0333738a7968e596d9e9"
+    },
+    "s43_ordinary_e20": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "73186b0894806dac3cacd32d789ae0e1f5d3744e98fd280a889e2be854fa96fb",
+      "policy": "trajectory",
+      "epoch": 20,
+      "metric_percent": {
+        "mAP": 12.414869193427153,
+        "R@1": 6.153846153846154,
+        "R@5": 23.846153846153847,
+        "R@10": 30.76923076923077
+      },
+      "hit_counts": {
+        "R@1": 8,
+        "R@5": 31,
+        "R@10": 40
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_ordinary_e20_rankings.json",
+      "rankings_sha256": "3162cf856d8154296ad7e55eb08311cd077c932271a2978506649b57465c5f54"
+    },
+    "s43_ordinary_e25": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "8ee681d7f9176764d1c906ca95af2d025e4951e5d4b1df55c6eef4274a1ab27e",
+      "policy": "trajectory",
+      "epoch": 25,
+      "metric_percent": {
+        "mAP": 12.89021062040678,
+        "R@1": 6.153846153846154,
+        "R@5": 26.153846153846153,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 8,
+        "R@5": 34,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_ordinary_e25_rankings.json",
+      "rankings_sha256": "5a726bfe1196cdf59aab26f63a662cc3c46ffbd220a281e998ee1b9b5032387b"
+    },
+    "s43_ordinary_e30": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "46e845c7658362250f1b8304d2271ef31779f5e7afae24972ac62899f712bf3f",
+      "policy": "trajectory",
+      "epoch": 30,
+      "metric_percent": {
+        "mAP": 12.818992306357929,
+        "R@1": 6.153846153846154,
+        "R@5": 23.076923076923077,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 8,
+        "R@5": 30,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_ordinary_e30_rankings.json",
+      "rankings_sha256": "ebd5f1a33dbbd246d790f46004a1be791e93106e8bc3ebfe0d779e6753a57d0c"
+    },
+    "s43_ordinary_e35": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "9d88bf686eefbb6d2264acfe13c7b4c67754ab08961971f7cc4f60e9c47c1248",
+      "policy": "trajectory",
+      "epoch": 35,
+      "metric_percent": {
+        "mAP": 12.962867955912,
+        "R@1": 6.153846153846154,
+        "R@5": 26.923076923076923,
+        "R@10": 36.15384615384615
+      },
+      "hit_counts": {
+        "R@1": 8,
+        "R@5": 35,
+        "R@10": 47
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_ordinary_e35_rankings.json",
+      "rankings_sha256": "a172044107dcf128467542b606d86bdf63033d56f4ddccff1a4226035fc4cff4"
+    },
+    "s43_ordinary_e40": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "4bc3c5928ce07b9a0acbfd61d64b740b7ff34f04fa125d7c0847edd65cbdd798",
+      "policy": "trajectory",
+      "epoch": 40,
+      "metric_percent": {
+        "mAP": 12.948809909164009,
+        "R@1": 6.153846153846154,
+        "R@5": 26.153846153846153,
+        "R@10": 36.15384615384615
+      },
+      "hit_counts": {
+        "R@1": 8,
+        "R@5": 34,
+        "R@10": 47
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_ordinary_e40_rankings.json",
+      "rankings_sha256": "f2b5cef0f12291503e1ae336ef615285d9f7547952f2544fe77a8e3c30b4d9d0"
+    },
+    "s43_exposure_e5": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "6a7d9acd51246a23779411c8c18b2973f9f1bf1c4d32e1e166dbfecbbd376883",
+      "policy": "trajectory",
+      "epoch": 5,
+      "metric_percent": {
+        "mAP": 13.583825008746677,
+        "R@1": 9.23076923076923,
+        "R@5": 26.923076923076923,
+        "R@10": 36.15384615384615
+      },
+      "hit_counts": {
+        "R@1": 12,
+        "R@5": 35,
+        "R@10": 47
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_exposure_e5_rankings.json",
+      "rankings_sha256": "0e10314daad1da97700f771033a7ef839058f68a528f79d0234eb46252f98fa2"
+    },
+    "s43_exposure_e10": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "0dfc76bd87f642f6e62a6860f730d2016a8b107f810df6c1d8fc15974a17b19d",
+      "policy": "trajectory",
+      "epoch": 10,
+      "metric_percent": {
+        "mAP": 14.651485880910538,
+        "R@1": 6.153846153846154,
+        "R@5": 27.692307692307693,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 8,
+        "R@5": 36,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_exposure_e10_rankings.json",
+      "rankings_sha256": "223bb48e04a6236af3b5c2e3f46268472f027ae5582fe9b6dad02de53f02576f"
+    },
+    "s43_exposure_e15": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "63fcc58dc77f2bd04fd4782bd9b4801e2e17a2058fa519eaeb065b9f8552aaa7",
+      "policy": "trajectory",
+      "epoch": 15,
+      "metric_percent": {
+        "mAP": 13.60494237254621,
+        "R@1": 7.6923076923076925,
+        "R@5": 23.846153846153847,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 10,
+        "R@5": 31,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_exposure_e15_rankings.json",
+      "rankings_sha256": "5b82e0c71009de6e0a4a37dee144db206fd9a3a4183129b5004091cd6a58d722"
+    },
+    "s43_exposure_e20": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "44f24afe342c576e6e511f8fbe5a88ec988b8f26f78c2acc184e88b5ba00759a",
+      "policy": "trajectory",
+      "epoch": 20,
+      "metric_percent": {
+        "mAP": 15.263025565285576,
+        "R@1": 11.538461538461538,
+        "R@5": 24.615384615384617,
+        "R@10": 40.0
+      },
+      "hit_counts": {
+        "R@1": 15,
+        "R@5": 32,
+        "R@10": 52
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_exposure_e20_rankings.json",
+      "rankings_sha256": "1378d26369e0d0637ec40052a4f729ef1466716a723f7824d9a3e8bd56c79f96"
+    },
+    "s43_exposure_e25": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "6d9653b77e1f57ef77d3da946ff06f7f79d259b9571e60c8014a5eac8e17f62b",
+      "policy": "trajectory",
+      "epoch": 25,
+      "metric_percent": {
+        "mAP": 15.786871468305346,
+        "R@1": 12.307692307692308,
+        "R@5": 26.923076923076923,
+        "R@10": 45.38461538461539
+      },
+      "hit_counts": {
+        "R@1": 16,
+        "R@5": 35,
+        "R@10": 59
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_exposure_e25_rankings.json",
+      "rankings_sha256": "7cd671e533c8f0cd2324ee91c6e2e437e226825f277dcd81ba190b8ede7c84c0"
+    },
+    "s43_exposure_e30": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "457afbf03f315b52ed733f71af43b920dffba6fd05c2bc35f1ff2c3c2e47e6bc",
+      "policy": "trajectory",
+      "epoch": 30,
+      "metric_percent": {
+        "mAP": 14.78403401792075,
+        "R@1": 7.6923076923076925,
+        "R@5": 27.692307692307693,
+        "R@10": 42.30769230769231
+      },
+      "hit_counts": {
+        "R@1": 10,
+        "R@5": 36,
+        "R@10": 55
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_exposure_e30_rankings.json",
+      "rankings_sha256": "62c0634a84c4065ae7ef2f3f7bff828c7aee8e7ac9e0542a4654b47a18536718"
+    },
+    "s43_exposure_e35": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "b691611ca46e7e711016ec7e981bbb6c63d24c95820e048de32e63f82643f4ef",
+      "policy": "trajectory",
+      "epoch": 35,
+      "metric_percent": {
+        "mAP": 15.472754868691368,
+        "R@1": 10.76923076923077,
+        "R@5": 28.46153846153846,
+        "R@10": 40.0
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 37,
+        "R@10": 52
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_exposure_e35_rankings.json",
+      "rankings_sha256": "d7888b9e7ff4f12ccdaf5e02ab11d119cc554610c6346d97b792107edc3fe5b5"
+    },
+    "s43_exposure_e40": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "026cc10d4713ef519406548cadc61959e7d7e8e935cbe05efe4f354bfa8cd002",
+      "policy": "trajectory",
+      "epoch": 40,
+      "metric_percent": {
+        "mAP": 15.478307029748835,
+        "R@1": 10.76923076923077,
+        "R@5": 27.692307692307693,
+        "R@10": 39.23076923076923
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 36,
+        "R@10": 51
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_exposure_e40_rankings.json",
+      "rankings_sha256": "c51558ba592194020d927e15a46d6f25ad2f94a02e85d68ac467329a87e35c88"
+    },
+    "s43_mask_e5": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "bd9845837d10ff8a6900597ff777475ffbe86bf6b565ab2f440218e8af23437d",
+      "policy": "trajectory",
+      "epoch": 5,
+      "metric_percent": {
+        "mAP": 13.726417252267128,
+        "R@1": 9.23076923076923,
+        "R@5": 25.384615384615383,
+        "R@10": 35.38461538461539
+      },
+      "hit_counts": {
+        "R@1": 12,
+        "R@5": 33,
+        "R@10": 46
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_mask_e5_rankings.json",
+      "rankings_sha256": "4ad39544ba4a823966cae89ccbf08799b49a45f755edd35c3334c61e66ba2ab9"
+    },
+    "s43_mask_e10": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "50774dc94836dd84734e8e39e2e91b100904db83b7a9236cc8803d4e2b45b304",
+      "policy": "trajectory",
+      "epoch": 10,
+      "metric_percent": {
+        "mAP": 14.532729676349309,
+        "R@1": 6.923076923076923,
+        "R@5": 26.153846153846153,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 9,
+        "R@5": 34,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_mask_e10_rankings.json",
+      "rankings_sha256": "62ff5a64ac70dea01eb26e7ece60e9c0f7ed5fc2e3f839319df80abf55b1f969"
+    },
+    "s43_mask_e15": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "19f54db36eb81c94d8e13d99397940116c401a4efc027d0000f7de9bf0de3e27",
+      "policy": "trajectory",
+      "epoch": 15,
+      "metric_percent": {
+        "mAP": 13.812620279454183,
+        "R@1": 7.6923076923076925,
+        "R@5": 26.153846153846153,
+        "R@10": 39.23076923076923
+      },
+      "hit_counts": {
+        "R@1": 10,
+        "R@5": 34,
+        "R@10": 51
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_mask_e15_rankings.json",
+      "rankings_sha256": "293d5d84da28556eb181b50a47ce45d1b467e960e8e130e8e9e5b468ae5939b2"
+    },
+    "s43_mask_e20": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "755560ed2500b356d2a482e995644fa192ae5da91ef26bcee81b0b7108a554af",
+      "policy": "trajectory",
+      "epoch": 20,
+      "metric_percent": {
+        "mAP": 14.98256176805312,
+        "R@1": 10.76923076923077,
+        "R@5": 23.076923076923077,
+        "R@10": 38.46153846153846
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 30,
+        "R@10": 50
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_mask_e20_rankings.json",
+      "rankings_sha256": "4cc87516e08b4865e334d2fbc573b3da8d6c77d36229d393e39df9941b91ef74"
+    },
+    "s43_mask_e25": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "1b605420aac1f28b8d57b8d0f388603b10b21c579852db797a3c104a699a8aa9",
+      "policy": "trajectory",
+      "epoch": 25,
+      "metric_percent": {
+        "mAP": 16.33137589836153,
+        "R@1": 13.846153846153847,
+        "R@5": 26.923076923076923,
+        "R@10": 46.15384615384615
+      },
+      "hit_counts": {
+        "R@1": 18,
+        "R@5": 35,
+        "R@10": 60
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_mask_e25_rankings.json",
+      "rankings_sha256": "9f415e73f5818e2a20beb762c2c370f2f5935b7794046ee7c743c0bddbf5ecc7"
+    },
+    "s43_mask_e30": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "87653e37b3c298dc4bd363281cc286955bee665d5fb2114c2e4a4fd3e548842c",
+      "policy": "trajectory",
+      "epoch": 30,
+      "metric_percent": {
+        "mAP": 15.116203544515072,
+        "R@1": 10.76923076923077,
+        "R@5": 26.923076923076923,
+        "R@10": 40.76923076923077
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 35,
+        "R@10": 53
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_mask_e30_rankings.json",
+      "rankings_sha256": "c056873ea072059614cff8066392c7325e3fb5b90347bd8eaf985692a424d8bb"
+    },
+    "s43_mask_e35": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "ae84257ce1f0eb43d2ff1ad355e8a87f07cac28195d5bc846e40430969c0c29e",
+      "policy": "trajectory",
+      "epoch": 35,
+      "metric_percent": {
+        "mAP": 15.62907644951858,
+        "R@1": 11.538461538461538,
+        "R@5": 26.153846153846153,
+        "R@10": 39.23076923076923
+      },
+      "hit_counts": {
+        "R@1": 15,
+        "R@5": 34,
+        "R@10": 51
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_mask_e35_rankings.json",
+      "rankings_sha256": "20658af23e5e7b9fb413bcd1a3dfae106ba0372f323f9e1b91e9f8cd49f658b7"
+    },
+    "s43_mask_e40": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "7363b1427d27da21f4c8a654ad59243151f639f3bbc729a7af3c14430429312d",
+      "policy": "trajectory",
+      "epoch": 40,
+      "metric_percent": {
+        "mAP": 15.467649725556267,
+        "R@1": 11.538461538461538,
+        "R@5": 26.923076923076923,
+        "R@10": 40.0
+      },
+      "hit_counts": {
+        "R@1": 15,
+        "R@5": 35,
+        "R@10": 52
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_mask_e40_rankings.json",
+      "rankings_sha256": "cf5ba51a35c41bea03abf5a2ca397ef463ba06d1f9da9344e20571e604234d6c"
+    },
+    "s43_random_mask_e5": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "57507a7fe70a5b065624232ccfe886e507b564a3c0eba2f421481541b0cf8473",
+      "policy": "trajectory",
+      "epoch": 5,
+      "metric_percent": {
+        "mAP": 13.495321057917902,
+        "R@1": 7.6923076923076925,
+        "R@5": 25.384615384615383,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 10,
+        "R@5": 33,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_random_mask_e5_rankings.json",
+      "rankings_sha256": "9c473a3177e0eb595ec8e834f94df9fdea3cfff7c4d6ab93996cc759ac1bd223"
+    },
+    "s43_random_mask_e10": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "244de95687490a48575f4836c4bd736c7b1304a01317aa7607247b08e1fce3c3",
+      "policy": "trajectory",
+      "epoch": 10,
+      "metric_percent": {
+        "mAP": 14.204127834767831,
+        "R@1": 5.384615384615385,
+        "R@5": 25.384615384615383,
+        "R@10": 38.46153846153846
+      },
+      "hit_counts": {
+        "R@1": 7,
+        "R@5": 33,
+        "R@10": 50
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_random_mask_e10_rankings.json",
+      "rankings_sha256": "757f889ba58e09879514e11d1f01f14bfdc5342b3bcb6618f860c796759d1d1c"
+    },
+    "s43_random_mask_e15": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "cb69bd91a99e85d1b60f7a06465ae48c616c7a2926ee28ac4b04eccb29198543",
+      "policy": "trajectory",
+      "epoch": 15,
+      "metric_percent": {
+        "mAP": 13.850681360946012,
+        "R@1": 8.461538461538462,
+        "R@5": 24.615384615384617,
+        "R@10": 38.46153846153846
+      },
+      "hit_counts": {
+        "R@1": 11,
+        "R@5": 32,
+        "R@10": 50
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_random_mask_e15_rankings.json",
+      "rankings_sha256": "86079ca80ad6e4ed4c970ef08d9fbf0630237a802eec77be7fd4327fa239ced0"
+    },
+    "s43_random_mask_e20": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "e13791fc7a41d651269edb2ab4be4a56cd5da19d24f2646019fad7a35bcddb12",
+      "policy": "trajectory",
+      "epoch": 20,
+      "metric_percent": {
+        "mAP": 15.388077135966174,
+        "R@1": 10.76923076923077,
+        "R@5": 24.615384615384617,
+        "R@10": 39.23076923076923
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 32,
+        "R@10": 51
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_random_mask_e20_rankings.json",
+      "rankings_sha256": "06888d9ed9b40ab31bdcaf764db0db98f23a33349975613ccdf14be4b63f7385"
+    },
+    "s43_random_mask_e25": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "f30dac681f291e9835ec325761c4c3a4a5ae5257722af45e808aca29fd0dd8cd",
+      "policy": "trajectory",
+      "epoch": 25,
+      "metric_percent": {
+        "mAP": 15.81712710138323,
+        "R@1": 11.538461538461538,
+        "R@5": 26.923076923076923,
+        "R@10": 45.38461538461539
+      },
+      "hit_counts": {
+        "R@1": 15,
+        "R@5": 35,
+        "R@10": 59
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_random_mask_e25_rankings.json",
+      "rankings_sha256": "1f8248cb197d537b612b42a5b9b4bbf1ef829b72925517cf8c32d754e6360243"
+    },
+    "s43_random_mask_e30": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "cd56e7f7b806e9eac4a9704a87cacda9a0f35398479f611378e41adacac0542f",
+      "policy": "trajectory",
+      "epoch": 30,
+      "metric_percent": {
+        "mAP": 15.400972017966463,
+        "R@1": 10.0,
+        "R@5": 27.692307692307693,
+        "R@10": 40.76923076923077
+      },
+      "hit_counts": {
+        "R@1": 13,
+        "R@5": 36,
+        "R@10": 53
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_random_mask_e30_rankings.json",
+      "rankings_sha256": "8db1a467d167ac626817e7a0c97b48aa597ced4cf2c1e78ff4f695731708e9f7"
+    },
+    "s43_random_mask_e35": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "e82a59e68a1a0d7b0a6c6fa37c2d46b68c0051a06bbfb260af34c19518157985",
+      "policy": "trajectory",
+      "epoch": 35,
+      "metric_percent": {
+        "mAP": 15.60117467896863,
+        "R@1": 11.538461538461538,
+        "R@5": 28.46153846153846,
+        "R@10": 42.30769230769231
+      },
+      "hit_counts": {
+        "R@1": 15,
+        "R@5": 37,
+        "R@10": 55
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_random_mask_e35_rankings.json",
+      "rankings_sha256": "adf9c6f846228275785323d945a71bd3d81674797273f24af9ba87a0a9a7598e"
+    },
+    "s43_random_mask_e40": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "bd25a17cea9582ece12c997eaee97deb8ca79e83ba2c347f2841b14427784b95",
+      "policy": "trajectory",
+      "epoch": 40,
+      "metric_percent": {
+        "mAP": 15.445930843590869,
+        "R@1": 11.538461538461538,
+        "R@5": 27.692307692307693,
+        "R@10": 43.07692307692308
+      },
+      "hit_counts": {
+        "R@1": 15,
+        "R@5": 36,
+        "R@10": 56
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_random_mask_e40_rankings.json",
+      "rankings_sha256": "617f8d23ec7bbb41cfd3800fc964a4dd0a0d7790e2cba955e9109c07aaf7ac40"
+    },
+    "s43_subset22_exposure_e5": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "7c6ea2c28b14a3ecb5ccd1c11d3f0eb6388c569cf176d7b961fc87b11947cadd",
+      "policy": "trajectory",
+      "epoch": 5,
+      "metric_percent": {
+        "mAP": 14.156225278841559,
+        "R@1": 10.76923076923077,
+        "R@5": 26.153846153846153,
+        "R@10": 33.84615384615385
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 34,
+        "R@10": 44
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_exposure_e5_rankings.json",
+      "rankings_sha256": "47043f3c5a60bcc412b4f289f424996cde6870043dffaae7414afcae5565f168"
+    },
+    "s43_subset22_exposure_e10": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "4ef5f1026999bfe2948740fdba28e82fc7602186b13647e2659daa158cf71fe7",
+      "policy": "trajectory",
+      "epoch": 10,
+      "metric_percent": {
+        "mAP": 13.765375208697419,
+        "R@1": 9.23076923076923,
+        "R@5": 23.076923076923077,
+        "R@10": 35.38461538461539
+      },
+      "hit_counts": {
+        "R@1": 12,
+        "R@5": 30,
+        "R@10": 46
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_exposure_e10_rankings.json",
+      "rankings_sha256": "76c39a14057320857496dc2229bc7e2a79fe13e685cf2571a1b19ddb7249ab2d"
+    },
+    "s43_subset22_exposure_e15": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "f77442b0f6098cc0bb23dbd5591ba825793f60b0c834aa166bb7e874937f3d9c",
+      "policy": "trajectory",
+      "epoch": 15,
+      "metric_percent": {
+        "mAP": 13.67310587193821,
+        "R@1": 9.23076923076923,
+        "R@5": 22.307692307692307,
+        "R@10": 34.61538461538461
+      },
+      "hit_counts": {
+        "R@1": 12,
+        "R@5": 29,
+        "R@10": 45
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_exposure_e15_rankings.json",
+      "rankings_sha256": "f4cb73a1175f2450c619c08f3ceeb4df321060b8bb3b5d08a85ae34cef13e3f3"
+    },
+    "s43_subset22_exposure_e20": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "ab2c7c40fa43245019cffa2b6de34d44f261b39f205406d4e24c740c30b63752",
+      "policy": "trajectory",
+      "epoch": 20,
+      "metric_percent": {
+        "mAP": 14.056755886879552,
+        "R@1": 10.76923076923077,
+        "R@5": 23.076923076923077,
+        "R@10": 36.92307692307692
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 30,
+        "R@10": 48
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_exposure_e20_rankings.json",
+      "rankings_sha256": "402a98bfb1b259aa9e6c2c99c1c43a00d5d09cc17b5333982ae71744754d0b59"
+    },
+    "s43_subset22_exposure_e25": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "2dd25a6e689aba35f7e13f9625f7b2f1324a0bc9fe125fac40a079cfd81e3960",
+      "policy": "trajectory",
+      "epoch": 25,
+      "metric_percent": {
+        "mAP": 14.592775023916014,
+        "R@1": 10.76923076923077,
+        "R@5": 27.692307692307693,
+        "R@10": 41.53846153846154
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 36,
+        "R@10": 54
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_exposure_e25_rankings.json",
+      "rankings_sha256": "3ccad4d80daeb2c2f1bc7af7abbd983725f9b578d7ad7acaf80ac88279121bfa"
+    },
+    "s43_subset22_exposure_e30": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "f64f9b1cc66301e9c40f887211c96a65526b3580f1e46e393b43c8a3345a0cb9",
+      "policy": "trajectory",
+      "epoch": 30,
+      "metric_percent": {
+        "mAP": 14.657446369131218,
+        "R@1": 10.76923076923077,
+        "R@5": 27.692307692307693,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 36,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_exposure_e30_rankings.json",
+      "rankings_sha256": "010817432abfdb8792fde195c653fc621478bc87df95f5060abc3b86db8e00e6"
+    },
+    "s43_subset22_exposure_e35": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "2722778b106bf7b762d938ff4102cfae969c952002831f4d70cc7f20684e674d",
+      "policy": "trajectory",
+      "epoch": 35,
+      "metric_percent": {
+        "mAP": 14.99682811469436,
+        "R@1": 12.307692307692308,
+        "R@5": 29.23076923076923,
+        "R@10": 37.69230769230769
+      },
+      "hit_counts": {
+        "R@1": 16,
+        "R@5": 38,
+        "R@10": 49
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_exposure_e35_rankings.json",
+      "rankings_sha256": "b2d6ef36eb935e1eaa3e93101d03c010330cb91b03c867d1be50d8b4102ef97b"
+    },
+    "s43_subset22_exposure_e40": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "285b2ea119e403e0e163f8a1b78df8b96012c7aadbb7cbcc900f5e345aa4a9de",
+      "policy": "trajectory",
+      "epoch": 40,
+      "metric_percent": {
+        "mAP": 15.224119034922525,
+        "R@1": 13.076923076923077,
+        "R@5": 28.46153846153846,
+        "R@10": 36.92307692307692
+      },
+      "hit_counts": {
+        "R@1": 17,
+        "R@5": 37,
+        "R@10": 48
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_exposure_e40_rankings.json",
+      "rankings_sha256": "bea23e7c50229991051f4e8e737a4acc2b55d949665bd27fb2163eff4f075539"
+    },
+    "s43_subset22_alt_native_e5": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "6f174b03f94acaea5e997a68e43b56f6d524e1fa6bc62d5cdab0abf19303728d",
+      "policy": "trajectory",
+      "epoch": 5,
+      "metric_percent": {
+        "mAP": 11.948691231603155,
+        "R@1": 8.461538461538462,
+        "R@5": 19.23076923076923,
+        "R@10": 30.76923076923077
+      },
+      "hit_counts": {
+        "R@1": 11,
+        "R@5": 25,
+        "R@10": 40
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_alt_native_e5_rankings.json",
+      "rankings_sha256": "67cfc4a08d08012fcbe6e42f4ac5252acf364a6573581284b6574ccff8f9ad22"
+    },
+    "s43_subset22_alt_native_e10": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "af73714e5b9dd714623fe48a9d7ae52210f736ef79aeebc9cc63500d958ec6ef",
+      "policy": "trajectory",
+      "epoch": 10,
+      "metric_percent": {
+        "mAP": 14.03175707967769,
+        "R@1": 8.461538461538462,
+        "R@5": 25.384615384615383,
+        "R@10": 34.61538461538461
+      },
+      "hit_counts": {
+        "R@1": 11,
+        "R@5": 33,
+        "R@10": 45
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_alt_native_e10_rankings.json",
+      "rankings_sha256": "b20ffaf7c4d48849be7cb2c10e8f9020b148b42904c3c98ca09b6af4876548b5"
+    },
+    "s43_subset22_alt_native_e15": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "164d73f0032e4f1bbd1bd1129830cce5c82d485a7ce8187f2e837895e9a0d2ae",
+      "policy": "trajectory",
+      "epoch": 15,
+      "metric_percent": {
+        "mAP": 11.832390728409804,
+        "R@1": 6.923076923076923,
+        "R@5": 19.23076923076923,
+        "R@10": 32.30769230769231
+      },
+      "hit_counts": {
+        "R@1": 9,
+        "R@5": 25,
+        "R@10": 42
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_alt_native_e15_rankings.json",
+      "rankings_sha256": "2bcd8350e7b457dadd3bb95bc9b9f47bf951c6bd754c91ffa394a94c5d9f4f08"
+    },
+    "s43_subset22_alt_native_e20": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "369bed2c3d57818b0402a8df1663acf519b8a51f8679866d21ee509669f8649e",
+      "policy": "trajectory",
+      "epoch": 20,
+      "metric_percent": {
+        "mAP": 12.794703990002645,
+        "R@1": 6.923076923076923,
+        "R@5": 22.307692307692307,
+        "R@10": 30.0
+      },
+      "hit_counts": {
+        "R@1": 9,
+        "R@5": 29,
+        "R@10": 39
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_alt_native_e20_rankings.json",
+      "rankings_sha256": "a9ca06c3b7ac4a162519ede5569aca181b49bc4f6efe7978cf2724ba9c0b445d"
+    },
+    "s43_subset22_alt_native_e25": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "a591f0a2c39bc1ecb9282b7b8adaf1e9b19a5e1ab4f111a0aa808c88b541e621",
+      "policy": "trajectory",
+      "epoch": 25,
+      "metric_percent": {
+        "mAP": 12.586496147430976,
+        "R@1": 4.615384615384615,
+        "R@5": 28.46153846153846,
+        "R@10": 36.92307692307692
+      },
+      "hit_counts": {
+        "R@1": 6,
+        "R@5": 37,
+        "R@10": 48
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_alt_native_e25_rankings.json",
+      "rankings_sha256": "6d9f66db9059badf1a0f55f4dbdd249c65fcf6dfac89407b44dd68b814beb6a6"
+    },
+    "s43_subset22_alt_native_e30": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "1272b8e3a96feddf132ea26e87524a987e8fd4eb9ffad3d0c9238bf37729df0c",
+      "policy": "trajectory",
+      "epoch": 30,
+      "metric_percent": {
+        "mAP": 12.462305619375934,
+        "R@1": 6.153846153846154,
+        "R@5": 24.615384615384617,
+        "R@10": 34.61538461538461
+      },
+      "hit_counts": {
+        "R@1": 8,
+        "R@5": 32,
+        "R@10": 45
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_alt_native_e30_rankings.json",
+      "rankings_sha256": "e022d2b04ee92ea1a8e609f374f83816ce28cedb7d165f4e4121e77c5a5ef2ee"
+    },
+    "s43_subset22_alt_native_e35": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "fd289a0ed43988ad3895e93a4ed7e2b7f487918a7d5cd01dab1b554b940501c4",
+      "policy": "trajectory",
+      "epoch": 35,
+      "metric_percent": {
+        "mAP": 12.764317929492048,
+        "R@1": 7.6923076923076925,
+        "R@5": 26.153846153846153,
+        "R@10": 36.15384615384615
+      },
+      "hit_counts": {
+        "R@1": 10,
+        "R@5": 34,
+        "R@10": 47
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_alt_native_e35_rankings.json",
+      "rankings_sha256": "1cee79f4626b033a8c5ffddf6d2136e8f8133bcbd08af19bf72d801d7b226b1c"
+    },
+    "s43_subset22_alt_native_e40": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "24cbdc1409086f4feb3589218262ee4ad4d8ec049ac2c668ff6e48990148fb8a",
+      "policy": "trajectory",
+      "epoch": 40,
+      "metric_percent": {
+        "mAP": 12.86116989298994,
+        "R@1": 8.461538461538462,
+        "R@5": 26.923076923076923,
+        "R@10": 36.15384615384615
+      },
+      "hit_counts": {
+        "R@1": 11,
+        "R@5": 35,
+        "R@10": 47
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s43_subset22_alt_native_e40_rankings.json",
+      "rankings_sha256": "f2163a5f8be661ca6cb3266cf0556b465fc29634a264d658a956014c2b5a15c4"
+    },
+    "s42_mask_e35": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "52e0ca9d6ef4867e5bd9a3aa9a83e8250f2283f911808b17aeb74ea61168796e",
+      "policy": "fly2_selected",
+      "epoch": 35,
+      "metric_percent": {
+        "mAP": 13.514844471887882,
+        "R@1": 9.23076923076923,
+        "R@5": 21.53846153846154,
+        "R@10": 33.84615384615385
+      },
+      "hit_counts": {
+        "R@1": 12,
+        "R@5": 28,
+        "R@10": 44
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s42_mask_e35_rankings.json",
+      "rankings_sha256": "0e1168abf45cf9e8458b48bb5e17e297cd3d1ae759e2e01ab135e5709daf5402"
+    },
+    "s42_mask_e40": {
+      "checkpoint": "<PROJECT_ROOT>",
+      "checkpoint_sha256": "194a7b3b7e3c9f6324f76aedccac8cae1e1f8122fff2c63b713dcbde78f91771",
+      "policy": "fixed_e40",
+      "epoch": 40,
+      "metric_percent": {
+        "mAP": 13.915130079686824,
+        "R@1": 10.76923076923077,
+        "R@5": 21.53846153846154,
+        "R@10": 33.84615384615385
+      },
+      "hit_counts": {
+        "R@1": 14,
+        "R@5": 28,
+        "R@10": 44
+      },
+      "repeated_query_check": {
+        "per_row_relative_L2": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_relative_L2": 0.0,
+        "maxabs": 0.0,
+        "relative_L2_limit": 0.001,
+        "maxabs_limit": 0.01
+      },
+      "rankings": "s42_mask_e40_rankings.json",
+      "rankings_sha256": "145525b3ce241aaaed3f01032c37b33dce3266102927e8b2edb1e92aa3834261"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "tag": "tgrs_thermal_opt",
+    "title": "Foundation Models for Remote Sensing and Earth Observation: A survey",
+    "authors": [
+      "Aoran Xiao",
+      "Weihao Xuan",
+      "Junjue Wang",
+      "Jiaxing Huang",
+      "Dacheng Tao",
+      "Shijian Lu",
+      "Naoto Yokoya"
+    ],
+    "year": 2025,
+    "venue": "IEEE Geoscience and Remote Sensing Magazine",
+    "volume": "13",
+    "first_page": "297",
+    "last_page": "324",
+    "doi": "https://doi.org/10.1109/mgrs.2025.3576766",
+    "cited_by_count": 316
+  },
+  {
+    "tag": "tgrs_thermal_opt",
+    "title": "Vision Foundation Models in Remote Sensing: A survey",
+    "authors": [
+      "Siqi Lu",
+      "Junlin Guo",
+      "James R. Zimmer-Dauphinee",
+      "Jordan M. Nieusma",
+      "Xiao Wang",
+      "Parker VanValkenburgh",
+      "Steven A. Wernke",
+      "Yuankai Huo"
+    ],
+    "year": 2025,
+    "venue": "IEEE Geoscience and Remote Sensing Magazine",
+    "volume": "13",
+    "first_page": "190",
+    "last_page": "215",
+    "doi": "https://doi.org/10.1109/mgrs.2025.3541952",
+    "cited_by_count": 303
+  },
+  {
+    "tag": "tgrs_crossview",
+    "title": "Style Alignment-Based Dynamic Observation Method for UAV-View Geo-Localization",
+    "authors": [
+      "Jie Shao",
+      "Longhao Jiang"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "volume": "61",
+    "first_page": "1",
+    "last_page": "14",
+    "doi": "https://doi.org/10.1109/tgrs.2023.3337383",
+    "cited_by_count": 28
+  }
+]

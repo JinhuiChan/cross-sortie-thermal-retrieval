@@ -1,0 +1,62 @@
+{
+  "s43_sample4geo_e40": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s43_sample4geo_20261222T182428Z_vDRHm2/artifacts/weights_e40.pth",
+    "sha256": "8b97c28577dc39a7130b6026c470c79a2bb6e53a15adbf69634297ada3a8586c",
+    "policy": "fixed_e40",
+    "epoch": 40
+  },
+  "s43_sample4geo_best": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s43_sample4geo_20261222T182428Z_vDRHm2/artifacts/weights_best.pth",
+    "sha256": "45591a9ebb567ec004874dbd466fc3095ca5c7d6ab0b451ee47bb13640d8bc4d",
+    "policy": "fly2_selected",
+    "epoch": 25
+  },
+  "s43_sample4geo_hn_e40": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s43_sample4geo_hn_20261222T191120Z_D7srYO/artifacts/weights_e40.pth",
+    "sha256": "0294f992e4b9fa7e34c6ce1884406f5a23fd134bfa5e9295ddd771d447e1611d",
+    "policy": "fixed_e40",
+    "epoch": 40
+  },
+  "s43_sample4geo_hn_best": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s43_sample4geo_hn_20261222T191120Z_D7srYO/artifacts/weights_best.pth",
+    "sha256": "919ad8c0da924a35d3d8f2aa8e6d634941e2bdd6e3cec5e5349f2f7ded1ec2d9",
+    "policy": "fly2_selected",
+    "epoch": 25
+  },
+  "s43_sample4geo_fda_e40": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s43_sample4geo_fda_20261222T201313Z_eQOscx/artifacts/weights_e40.pth",
+    "sha256": "dd06b52f17093c413dcaa8081f10f758e46d4a9eea0bc565a0e24e2810c1a13e",
+    "policy": "fixed_e40",
+    "epoch": 40
+  },
+  "s43_sample4geo_fda_best": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s43_sample4geo_fda_20261222T201313Z_eQOscx/artifacts/weights_best.pth",
+    "sha256": "d56ea789c3675ee8ef924e1c803c006c6d45f276fbb31c588ec4440631ca3a36",
+    "policy": "fly2_selected",
+    "epoch": 20
+  },
+  "s43_sample4geo_exposure_e40": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s43_sample4geo_exposure_20261222T211009Z_mTpwVw/artifacts/weights_e40.pth",
+    "sha256": "e0d9f584e9b6d75c1c37a0c8d82f651ee7cffa58ad09248aca18cfad02a99cdd",
+    "policy": "fixed_e40",
+    "epoch": 40
+  },
+  "s43_sample4geo_exposure_best": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s43_sample4geo_exposure_20261222T211009Z_mTpwVw/artifacts/weights_best.pth",
+    "sha256": "743a4fd9d90af4aa0c2c3ff142b38ce74b254e2610d759fb12bc7cb8cc409b4b",
+    "policy": "fly2_selected",
+    "epoch": 30
+  },
+  "s44_sample4geo_e40": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s44_sample4geo_20261222T220831Z_2hhL74/artifacts/weights_e40.pth",
+    "sha256": "24f9dd607da9fe87ccef0dd61906030465fa5f21697f93a86d976b5052240264",
+    "policy": "fixed_e40",
+    "epoch": 40
+  },
+  "s44_sample4geo_best": {
+    "path": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/s44_sample4geo_20261222T220831Z_2hhL74/artifacts/weights_best.pth",
+    "sha256": "4383d78eb63478792f0f06fd5e7d0be5f4fecb1697496571271b5b89cbf911b1",
+    "policy": "fly2_selected",
+    "epoch": 25
+  }
+}

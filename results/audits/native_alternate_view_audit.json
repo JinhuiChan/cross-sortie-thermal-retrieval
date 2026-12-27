@@ -1,0 +1,291 @@
+{
+  "anchor_native_view_counts": {
+    "1": 22,
+    "2": 19,
+    "3": 2,
+    "18": 1
+  },
+  "anchors": {
+    "satellite/000024.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 18,
+      "unused_fixed_native_views": []
+    },
+    "satellite/000251.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 19,
+      "unused_fixed_native_views": []
+    },
+    "satellite/000435.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 16,
+      "unused_fixed_native_views": []
+    },
+    "satellite/000644.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 22,
+      "unused_fixed_native_views": []
+    },
+    "satellite/000745.jpg": {
+      "distinct_native_training_views": 3,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 21,
+      "unused_fixed_native_views": []
+    },
+    "satellite/000956.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 16,
+      "unused_fixed_native_views": []
+    },
+    "satellite/000988.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 25,
+      "unused_fixed_native_views": []
+    },
+    "satellite/001537.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 24,
+      "unused_fixed_native_views": []
+    },
+    "satellite/001769.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 18,
+      "unused_fixed_native_views": []
+    },
+    "satellite/002225.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 30,
+      "unused_fixed_native_views": []
+    },
+    "satellite/002532.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 18,
+      "unused_fixed_native_views": []
+    },
+    "satellite/002569.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 21,
+      "unused_fixed_native_views": []
+    },
+    "satellite/002896.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 18,
+      "unused_fixed_native_views": []
+    },
+    "satellite/003026.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 18,
+      "unused_fixed_native_views": []
+    },
+    "satellite/003803.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 23,
+      "unused_fixed_native_views": []
+    },
+    "satellite/003835.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 17,
+      "unused_fixed_native_views": []
+    },
+    "satellite/003892.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 15,
+      "unused_fixed_native_views": []
+    },
+    "satellite/004070.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 17,
+      "unused_fixed_native_views": []
+    },
+    "satellite/004254.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 16,
+      "unused_fixed_native_views": []
+    },
+    "satellite/004594.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 25,
+      "unused_fixed_native_views": []
+    },
+    "satellite/004753.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 27,
+      "unused_fixed_native_views": []
+    },
+    "satellite/004799.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 16,
+      "unused_fixed_native_views": []
+    },
+    "satellite/005076.jpg": {
+      "distinct_native_training_views": 18,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 22,
+      "unused_fixed_native_views": [
+        "drone/000016.jpg",
+        "drone/000052.jpg",
+        "drone/000084.jpg",
+        "drone/000086.jpg"
+      ]
+    },
+    "satellite/005281.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 20,
+      "unused_fixed_native_views": []
+    },
+    "satellite/005305.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 19,
+      "unused_fixed_native_views": []
+    },
+    "satellite/005334.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 19,
+      "unused_fixed_native_views": []
+    },
+    "satellite/005468.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 24,
+      "unused_fixed_native_views": []
+    },
+    "satellite/005601.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 25,
+      "unused_fixed_native_views": []
+    },
+    "satellite/005645.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 24,
+      "unused_fixed_native_views": []
+    },
+    "satellite/005833.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 21,
+      "unused_fixed_native_views": []
+    },
+    "satellite/005936.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 20,
+      "unused_fixed_native_views": []
+    },
+    "satellite/006092.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 20,
+      "unused_fixed_native_views": []
+    },
+    "satellite/006216.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 21,
+      "unused_fixed_native_views": []
+    },
+    "satellite/006377.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 17,
+      "unused_fixed_native_views": []
+    },
+    "satellite/006639.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 18,
+      "unused_fixed_native_views": []
+    },
+    "satellite/006765.jpg": {
+      "distinct_native_training_views": 3,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 16,
+      "unused_fixed_native_views": []
+    },
+    "satellite/007034.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 18,
+      "unused_fixed_native_views": []
+    },
+    "satellite/007063.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 17,
+      "unused_fixed_native_views": []
+    },
+    "satellite/007251.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 21,
+      "unused_fixed_native_views": []
+    },
+    "satellite/007571.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 18,
+      "unused_fixed_native_views": []
+    },
+    "satellite/007577.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 24,
+      "unused_fixed_native_views": []
+    },
+    "satellite/007594.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 20,
+      "unused_fixed_native_views": []
+    },
+    "satellite/008092.jpg": {
+      "distinct_native_training_views": 2,
+      "eventwise_alternative_available": true,
+      "original_exposure_events": 21,
+      "unused_fixed_native_views": []
+    },
+    "satellite/008471.jpg": {
+      "distinct_native_training_views": 1,
+      "eventwise_alternative_available": false,
+      "original_exposure_events": 19,
+      "unused_fixed_native_views": []
+    }
+  },
+  "distinct_anchors": 44,
+  "eligible_anchors": 22,
+  "eligible_exposure_events": 432,
+  "fixed_unused_alternative_anchors": 1,
+  "fixed_unused_alternative_events": 22,
+  "scheduled_exposure_events": 884,
+  "seed": 43,
+  "source_sha256": {
+    "scope": "9a43481c226c2abb75855580db2fb713628454e60ad827a909f10c6f97abf0f3",
+    "train_split": "4b20017de99cdc92b52ad071528d7e21d209dead95c40cb4bdc502a9a8685b29"
+  },
+  "training_rows": 781
+}

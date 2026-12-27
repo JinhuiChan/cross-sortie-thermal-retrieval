@@ -1,0 +1,152 @@
+{
+  "schema": "dual_provenance_release_manifest_v1",
+  "description": "Distinguishes sanitized public release SHA-256 checksums from pre-sanitization server provenance hashes (Table XII of the manuscript). All numerical values are invariant under path redaction.",
+  "files": {
+    "results/audits/fly3_manifest_audit.json": {
+      "release_sha256": "55fee3f4f87630e98958efe548ccfd24c85f469b9e604bb4d0c1addfdda45e97",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/audits/irvl328_manifest_audit.json": {
+      "release_sha256": "25ee7bd81742b626f3a043922c5e3548f6e479c15ad13216082bcb815b7f9447",
+      "original_provenance_sha256": "0c0f59c84500fde733fddbc2e4805e9225a5962596bb80072d251de81b2d2d17",
+      "sanitized_paths": true
+    },
+    "results/audits/native_alternate_view_audit.json": {
+      "release_sha256": "69644cccf5308bb2d5b3792a9042cf353d9e85941834d40f8b4c28a25453ca88",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/audits/near_duplicate_audit.json": {
+      "release_sha256": "ab5692316cbbb64157d35f01c354468a8ff5292d55279bdf2b32ab219046da33",
+      "original_provenance_sha256": "0c05fb5eb6b56eb2e67346ae749ec7ede700e0889b1a4cc875649afb4a5ae26a",
+      "sanitized_paths": true
+    },
+    "results/audits/qualitative_cases_meta.json": {
+      "release_sha256": "a8dfbb70a1156cdaf333487891fd8d661a455043761d9c6f97bfc65b3b2b9be3",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/audits/s42_mask_fly3_per_query_ap.json": {
+      "release_sha256": "53fae84384f1c285a6fd1d33b8e774ccd79b5fa0249c3e157a19739329dd7bf3",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/audits/sample4geo_checkpoints.json": {
+      "release_sha256": "6ede298321e19c3ff8919a1ab5785adddc11cfbc00b5e1d04623397da16356e8",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/audits/seed44_checkpoints.json": {
+      "release_sha256": "19dca43fcddb636f8cbd5be713cd592a52ae493d396e7aeef583a9da18142e20",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/audits/tgrs_revision_audits_20261224.json": {
+      "release_sha256": "2ce2adeb4df0504467675dba3d8f3aa70613d4ebb87ea1e7f6077db12618b8a1",
+      "original_provenance_sha256": "2ce2adeb4df0504467675dba3d8f3aa70613d4ebb87ea1e7f6077db12618b8a1",
+      "sanitized_paths": false
+    },
+    "results/metrics/cross_paradigm_loo_analysis.json": {
+      "release_sha256": "5bb16d5f65795a0fc133c9de7e11ad8346a0bbc2572e1bfcdcc3aca7711a721e",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/factorial_2x2_analysis.json": {
+      "release_sha256": "d4bbfc18671f5dd182662d6b650dad9a3928c61737792347a03c15337f94b7f4",
+      "original_provenance_sha256": "d4bbfc18671f5dd182662d6b650dad9a3928c61737792347a03c15337f94b7f4",
+      "sanitized_paths": false
+    },
+    "results/metrics/fly2_seed43_trajectories.json": {
+      "release_sha256": "a6f4c42240765e5ebcc0c571288a77b47eaed6873688c1c8999e1d9ad98c0c55",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/fly3_seed43_analysis.json": {
+      "release_sha256": "3e89eab7c0f4e0778ecefba3fcc7c736bef3f7490e035a5de39cd03a87675e22",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/fly3_stageA_summary.json": {
+      "release_sha256": "dd2fc26e4caa5ec8ddf847b4abaec636f5e778fcea1f655c3414dafd183905b9",
+      "original_provenance_sha256": "7334c1dfbafdf14ac15c19effa9262a6a338790d76a0314a7b81db1e9caebeea",
+      "sanitized_paths": true
+    },
+    "results/metrics/interp_and_fusion_results.json": {
+      "release_sha256": "66b62058abaca57133f19a0ad273fdb08ad09c28b688e5142a46db0332b86062",
+      "original_provenance_sha256": "7e28f8e259b75e8ed1cbd82c471aa77135157804ecf39fc58976c1e97cf06c2f",
+      "sanitized_paths": true
+    },
+    "results/metrics/irvl328_seed43_analysis.json": {
+      "release_sha256": "7f88220657705331366b861590491e0cf2da4affa8a036c40654ca83b5116ebd",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/irvl328_stageA_summary.json": {
+      "release_sha256": "55bbc38e04dbb659e511c6bacbbea1a72102b4b072a2e5cdcdc61ab67ca3de15",
+      "original_provenance_sha256": "24800f52e2a278436a6084133522ea21ba1185a596f9eb67e445a9e62001987b",
+      "sanitized_paths": true
+    },
+    "results/metrics/paired_query_robustness.json": {
+      "release_sha256": "65e9480e4cc42ede172ac05724982d1415b9309caf9cdb3eda84e0062eca2b68",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/random_mask_query_sensitivity.json": {
+      "release_sha256": "d71a15a8e3f180149d2edba3456cb49c37060e46ec040afc8c7e5016ca4fdd48",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/s43_csc_only_4tier_summary.json": {
+      "release_sha256": "e74c77bfb633d64950be51391fc4a8caa84e998f0e6ef716796c1e20be467d1d",
+      "original_provenance_sha256": "94a05923ce3d1274d3fc1b416aa09ae6f1ce18dd49c4a33efbeb7e2b2cdeacc5",
+      "sanitized_paths": true
+    },
+    "results/metrics/s43_dsa_only_4tier_summary.json": {
+      "release_sha256": "564e6d00dbe2f78f54791bb75f7515bbce1a412f6b52781be2d8f439a82e924c",
+      "original_provenance_sha256": "a7b38dd54310762fffb051c4b231fa19eea8ccc0851f2f0045a4d259139a0c61",
+      "sanitized_paths": true
+    },
+    "results/metrics/sample4geo_full_4tier_analysis.json": {
+      "release_sha256": "f8f998641cb2e82a96325c5704f97899197f74642ad24e9aa5376a946c6d7160",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/seed42_summary.json": {
+      "release_sha256": "9a763c6dd585e214c620427441a3e7761d301713997bf8a8981760260ae18e83",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/seed43_summary.json": {
+      "release_sha256": "205e2703648c7fd36b0385ac91a20a9fa38fb35f66a9ff919c8710664fe0f051",
+      "original_provenance_sha256": "d48d6fa98d1ad3052036e8d35e283e372799329a3b963991362c9589d39337c7",
+      "sanitized_paths": true,
+      "note": "Path-sanitized public release of Table XII original summary (prefix d48d6fa98d1ad305); numerical fields are identical."
+    },
+    "results/metrics/seed44_full_4tier_analysis.json": {
+      "release_sha256": "d0e0a766d52824c8fb8b6bad4a087b38e28de674bcc4e1be1bf73830373a52a3",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/metrics/subset22_full_4tier_analysis.json": {
+      "release_sha256": "bda08edc3e5dffa00f338c605945f3c44c2f24ab5ad04058bd760d434b936be8",
+      "original_provenance_sha256": "c20d2c3e19a11d3f571ffef8e6a33e530ee5adb74603f53bf1e0ac471a6ef901",
+      "sanitized_paths": true
+    },
+    "results/references/openalex_verified_refs.json": {
+      "release_sha256": "8ffafade3449872da03c049cac3627e66c686fc769ec41adb415af210a5d0e21",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/references/tgrs_recent_refs.json": {
+      "release_sha256": "1c4b3ba54fbe4fc77b2fb4103cd9528d911181ba0b13e39ed1f06a35d8be4b35",
+      "original_provenance_sha256": null,
+      "sanitized_paths": true
+    },
+    "results/references/verified_thermal_refs.json": {
+      "release_sha256": "1a28f537630199fcb0270f9fd76b0823f97ed520db45ee7fc8e8ea6f54b1062d",
+      "original_provenance_sha256": "0baafa78407f198113840b90e8d19dfc1a2c089966d88a7b0f66c484aba0ff4c",
+      "sanitized_paths": true
+    }
+  }
+}

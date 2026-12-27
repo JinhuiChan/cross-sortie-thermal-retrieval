@@ -1,0 +1,741 @@
+{
+  "zheng2020university": {
+    "title": "University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization",
+    "authors": [
+      "Zhedong Zheng",
+      "Yunchao Wei",
+      "Yi Yang"
+    ],
+    "year": 2020,
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "volume": null,
+    "issue": null,
+    "first_page": "1395",
+    "last_page": "1403",
+    "doi": "https://doi.org/10.1145/3394171.3413896",
+    "cited_by_count": 652
+  },
+  "wang2021lpn": {
+    "title": "Each Part Matters: Local Patterns Facilitate Cross-View Geo-Localization",
+    "authors": [
+      "Tingyu Wang",
+      "Zhedong Zheng",
+      "Chenggang Clarence Yan",
+      "Jiyong Zhang",
+      "Yaoqi Sun",
+      "Bolun Zheng",
+      "Yi Yang"
+    ],
+    "year": 2021,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "volume": "32",
+    "issue": "2",
+    "first_page": "867",
+    "last_page": "879",
+    "doi": "https://doi.org/10.1109/tcsvt.2021.3061265",
+    "cited_by_count": 448
+  },
+  "dai2022fsra": {
+    "title": "A Transformer-Based Feature Segmentation and Region Alignment Method for UAV-View Geo-Localization",
+    "authors": [
+      "Ming Dai",
+      "Jianhong Hu",
+      "Jiedong Zhuang",
+      "Enhui Zheng"
+    ],
+    "year": 2021,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "volume": "32",
+    "issue": "7",
+    "first_page": "4376",
+    "last_page": "4389",
+    "doi": "https://doi.org/10.1109/tcsvt.2021.3135013",
+    "cited_by_count": 343
+  },
+  "zhu2023sues200": {
+    "title": "SUES-200: A Multi-Height Multi-Scene Cross-View Image Benchmark Across Drone and Satellite",
+    "authors": [
+      "Runzhe Zhu",
+      "Ling Yin",
+      "Mingze Yang",
+      "Fei Wu",
+      "Yuncheng Yang",
+      "Wenbo Hu"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "volume": "33",
+    "issue": "9",
+    "first_page": "4825",
+    "last_page": "4839",
+    "doi": "https://doi.org/10.1109/tcsvt.2023.3249204",
+    "cited_by_count": 278
+  },
+  "dai2023denseuav": {
+    "title": "Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments",
+    "authors": [
+      "Ming Dai",
+      "Enhui Zheng",
+      "Zhenhua Feng",
+      "Lei Qi",
+      "Jiedong Zhuang",
+      "Wankou Yang"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Image Processing",
+    "volume": "33",
+    "issue": null,
+    "first_page": "493",
+    "last_page": "508",
+    "doi": "https://doi.org/10.1109/tip.2023.3346279",
+    "cited_by_count": 186
+  },
+  "deuser2023sample4geo": {
+    "title": "Sample4Geo: Hard Negative Sampling For Cross-View Geo-Localisation",
+    "authors": [
+      "Fabian Deuser",
+      "Konrad Habel",
+      "Norbert Oswald"
+    ],
+    "year": 2023,
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "volume": null,
+    "issue": null,
+    "first_page": "16801",
+    "last_page": "16810",
+    "doi": "https://doi.org/10.1109/iccv51070.2023.01545",
+    "cited_by_count": 394
+  },
+  "shen2024mccg": {
+    "title": "MCCG: A ConvNeXt-Based Multiple-Classifier Method for Cross-View Geo-Localization",
+    "authors": [
+      "Tianrui Shen",
+      "Yingmei Wei",
+      "Lai Kang",
+      "Shanshan Wan",
+      "Yee‐Hong Yang"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "volume": "34",
+    "issue": "3",
+    "first_page": "1456",
+    "last_page": "1468",
+    "doi": "https://doi.org/10.1109/tcsvt.2023.3296074",
+    "cited_by_count": 187
+  },
+  "xia2024dac": {
+    "title": "Enhancing Cross-View Geo-Localization With Domain Alignment and Scene Consistency",
+    "authors": [
+      "Panwang Xia",
+      "Yi Wan",
+      "Zhi Zheng",
+      "Yongjun Zhang",
+      "Jiwei Deng"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "volume": "34",
+    "issue": "12",
+    "first_page": "13271",
+    "last_page": "13281",
+    "doi": "https://doi.org/10.1109/tcsvt.2024.3443510",
+    "cited_by_count": 118
+  },
+  "lin2022rknet": {
+    "title": "Joint Representation Learning and Keypoint Detection for Cross-View Geo-Localization",
+    "authors": [
+      "Jinliang Lin",
+      "Zhedong Zheng",
+      "Zhun Zhong",
+      "Zhiming Luo",
+      "Shaozi Li",
+      "Yi Yang",
+      "Nicu Sebe"
+    ],
+    "year": 2022,
+    "venue": "IEEE Transactions on Image Processing",
+    "volume": "31",
+    "issue": null,
+    "first_page": "3780",
+    "last_page": "3792",
+    "doi": "https://doi.org/10.1109/tip.2022.3175601",
+    "cited_by_count": 216
+  },
+  "chen2023sdpl": {
+    "title": "SDPL: Shifting-Dense Partition Learning for UAV-View Geo-Localization",
+    "authors": [
+      "Quan Chen",
+      "Tingyu Wang",
+      "Zihao Yang",
+      "Haoran Li",
+      "Rongfeng Lu",
+      "Yaoqi Sun",
+      "Bolun Zheng",
+      "Chenggang Clarence Yan"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "volume": "34",
+    "issue": "11",
+    "first_page": "11810",
+    "last_page": "11824",
+    "doi": "https://doi.org/10.1109/tcsvt.2024.3424196",
+    "cited_by_count": 124
+  },
+  "zhu2022transgeo": {
+    "title": "TransGeo: Transformer Is All You Need for Cross-view Image Geo-localization",
+    "authors": [
+      "Sijie Zhu",
+      "Mubarak A. Shah",
+      "Chen Chen"
+    ],
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": null,
+    "issue": null,
+    "first_page": "1152",
+    "last_page": "1161",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.00123",
+    "cited_by_count": 497
+  },
+  "zhu2021vigor": {
+    "title": "VIGOR: Cross-View Image Geo-localization beyond One-to-one Retrieval",
+    "authors": [
+      "Sijie Zhu",
+      "Taojiannan Yang",
+      "Chen Chen"
+    ],
+    "year": 2021,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": null,
+    "issue": null,
+    "first_page": "5316",
+    "last_page": "5325",
+    "doi": "https://doi.org/10.1109/cvpr46437.2021.00364",
+    "cited_by_count": 492
+  },
+  "zhang2023geodtr": {
+    "title": "Cross-View Geo-Localization via Learning Disentangled Geometric Layout Correspondence",
+    "authors": [
+      "Xiaohan Zhang",
+      "Xingyu Li",
+      "Waqas Sultani",
+      "Yi Xin Zhou",
+      "Safwan Wshah"
+    ],
+    "year": 2023,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "volume": "37",
+    "issue": "3",
+    "first_page": "3480",
+    "last_page": "3488",
+    "doi": "https://doi.org/10.1609/aaai.v37i3.25457",
+    "cited_by_count": 204
+  },
+  "workman2015cvusa": {
+    "title": "Wide-Area Image Geolocalization with Aerial Reference Imagery",
+    "authors": [
+      "Scott Workman",
+      "Richard Souvenir",
+      "Nathan Jacobs"
+    ],
+    "year": 2015,
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "volume": null,
+    "issue": null,
+    "first_page": "3961",
+    "last_page": "3969",
+    "doi": "https://doi.org/10.1109/iccv.2015.451",
+    "cited_by_count": 620
+  },
+  "yang2021l2ltr": {
+    "title": "Cross-view Geo-localization with Layer-to-Layer Transformer",
+    "authors": [
+      "Hongji Yang",
+      "Xiufan Lu",
+      "Yingying Zhu"
+    ],
+    "year": 2021,
+    "venue": "neural information processing systems",
+    "volume": "34",
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "doi": null,
+    "cited_by_count": 288
+  },
+  "shi2019safr": {
+    "title": "Spatial-Aware Feature Aggregation for Image based Cross-View Geo-Localization",
+    "authors": [
+      "Yujiao Shi",
+      "Liu Liu",
+      "Xin Yu",
+      "Hongdong Li"
+    ],
+    "year": 2019,
+    "venue": "neural information processing systems",
+    "volume": "32",
+    "issue": null,
+    "first_page": "10090",
+    "last_page": "10100",
+    "doi": null,
+    "cited_by_count": 388
+  },
+  "xiao2023stgl": {
+    "title": "Long-Range UAV Thermal Geo-Localization with Satellite Imagery",
+    "authors": [
+      "Jiuhong Xiao",
+      "Daniel Tortei",
+      "Eloy Roura",
+      "Giuseppe Loianno"
+    ],
+    "year": 2023,
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "volume": null,
+    "issue": null,
+    "first_page": "5820",
+    "last_page": "5827",
+    "doi": "https://doi.org/10.1109/iros55552.2023.10342068",
+    "cited_by_count": 33
+  },
+  "xiao2024sthn": {
+    "title": "STHN: Deep Homography Estimation for UAV Thermal Geo-Localization With Satellite Imagery",
+    "authors": [
+      "Jiuhong Xiao",
+      "Ning Zhang",
+      "Daniel Tortei",
+      "Giuseppe Loianno"
+    ],
+    "year": 2024,
+    "venue": "IEEE Robotics and Automation Letters",
+    "volume": "9",
+    "issue": "10",
+    "first_page": "8754",
+    "last_page": "8761",
+    "doi": "https://doi.org/10.1109/lra.2024.3448129",
+    "cited_by_count": 30
+  },
+  "ye2019crossmodal": {
+    "title": "HOPC: A NOVEL SIMILARITY METRIC BASED ON GEOMETRIC STRUCTURAL PROPERTIES FOR MULTI-MODAL REMOTE SENSING IMAGE MATCHING",
+    "authors": [
+      "Yuanxin Ye",
+      "Li Shen"
+    ],
+    "year": 2016,
+    "venue": "ISPRS annals of the photogrammetry, remote sensing and spatial information sciences",
+    "volume": "III-1",
+    "issue": null,
+    "first_page": "9",
+    "last_page": "16",
+    "doi": "https://doi.org/10.5194/isprsannals-iii-1-9-2016",
+    "cited_by_count": 163
+  },
+  "chen2022saropt": {
+    "title": "A Deep Cross-Modality Hashing Network for SAR and Optical Remote Sensing Images Retrieval",
+    "authors": [
+      "Wei Xiong",
+      "Zhenyu Xiong",
+      "Yang Zhang",
+      "Yaqi Cui",
+      "Xiangqi Gu"
+    ],
+    "year": 2020,
+    "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+    "volume": "13",
+    "issue": null,
+    "first_page": "5284",
+    "last_page": "5296",
+    "doi": "https://doi.org/10.1109/jstars.2020.3021390",
+    "cited_by_count": 66
+  },
+  "yang2020fda": {
+    "title": "FDA: Fourier Domain Adaptation for Semantic Segmentation",
+    "authors": [
+      "Yanchao Yang",
+      "Stefano Soatto"
+    ],
+    "year": 2020,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": "2020",
+    "issue": null,
+    "first_page": "4084",
+    "last_page": "4094",
+    "doi": "https://doi.org/10.1109/cvpr42600.2020.00414",
+    "cited_by_count": 1644
+  },
+  "xu2021fact": {
+    "title": "A Fourier-based Framework for Domain Generalization",
+    "authors": [
+      "Qinwei Xu",
+      "Ruipeng Zhang",
+      "Ya Zhang",
+      "Yanfeng Wang",
+      "Qi Chuan Tian"
+    ],
+    "year": 2021,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": null,
+    "issue": null,
+    "first_page": "14378",
+    "last_page": "14387",
+    "doi": "https://doi.org/10.1109/cvpr46437.2021.01415",
+    "cited_by_count": 913
+  },
+  "zhou2021mixstyle": {
+    "title": "Domain Generalization with MixStyle",
+    "authors": [
+      "Kaiyang Zhou",
+      "Yongxin Yang",
+      "Yu Qiao",
+      "Tao Xiang"
+    ],
+    "year": 2021,
+    "venue": "International Conference on Learning Representations",
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "doi": "https://doi.org/10.48550/arxiv.2104.02008",
+    "cited_by_count": 1166
+  },
+  "huang2021fsdr": {
+    "title": "FSDR: Frequency Space Domain Randomization for Domain Generalization",
+    "authors": [
+      "Jiaxing Huang",
+      "Dayan Guan",
+      "Aoran Xiao",
+      "Shijian Lu"
+    ],
+    "year": 2021,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": null,
+    "issue": null,
+    "first_page": "6887",
+    "last_page": "6898",
+    "doi": "https://doi.org/10.1109/cvpr46437.2021.00682",
+    "cited_by_count": 432
+  },
+  "liu2022convnext": {
+    "title": "A ConvNet for the 2020s",
+    "authors": [
+      "Zhuang Liu",
+      "Hanzi Mao",
+      "Chao-Yuan Wu",
+      "Christoph Feichtenhofer",
+      "Trevor Darrell",
+      "Saining Xie"
+    ],
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": null,
+    "issue": null,
+    "first_page": "11966",
+    "last_page": "11976",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.01167",
+    "cited_by_count": 15547
+  },
+  "loshchilov2019adamw": {
+    "title": "Decoupled Weight Decay Regularization",
+    "authors": [
+      "Ilya Loshchilov",
+      "Frank Hutter"
+    ],
+    "year": 2017,
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "doi": "https://doi.org/10.48550/arxiv.1711.05101",
+    "cited_by_count": 36271
+  },
+  "oord2018infonce": {
+    "title": "Representation Learning with Contrastive Predictive Coding",
+    "authors": [
+      "Aäron van den Oord",
+      "Li, Yazhe",
+      "Oriol Vinyals"
+    ],
+    "year": 2018,
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "doi": "https://doi.org/10.48550/arxiv.1807.03748",
+    "cited_by_count": 18732
+  },
+  "radford2021clip": {
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "authors": [
+      "Alec Radford",
+      "Jong Wook Kim",
+      "Chris Hallacy",
+      "Ramesh, Aditya",
+      "Gabriel Goh",
+      "Sandhini Agarwal",
+      "Girish Sastry",
+      "Amanda Askell",
+      "Pamela Mishkin",
+      "Jack Clark",
+      "Gretchen Marie Krueger",
+      "Ilya Sutskever"
+    ],
+    "year": 2021,
+    "venue": "International Conference on Machine Learning",
+    "volume": null,
+    "issue": null,
+    "first_page": "8748",
+    "last_page": "8763",
+    "doi": "https://doi.org/10.48550/arxiv.2103.00020",
+    "cited_by_count": 69249
+  },
+  "szegedy2016labelsmooth": {
+    "title": "Rethinking the Inception Architecture for Computer Vision",
+    "authors": [
+      "Christian Szegedy",
+      "Vincent Vanhoucke",
+      "Sergey Ioffe",
+      "Jon Shlens",
+      "Zbigniew Wojna"
+    ],
+    "year": 2016,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": null,
+    "issue": null,
+    "first_page": "2818",
+    "last_page": "2826",
+    "doi": "https://doi.org/10.1109/cvpr.2016.308",
+    "cited_by_count": 39237
+  },
+  "deng2009imagenet": {
+    "title": "ImageNet: A large-scale hierarchical image database",
+    "authors": [
+      "Jia Deng",
+      "Wei Dong",
+      "Richard Socher",
+      "Li-Jia Li",
+      "Kai Li",
+      "Li Fei-Fei"
+    ],
+    "year": 2009,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": null,
+    "issue": null,
+    "first_page": "248",
+    "last_page": "255",
+    "doi": "https://doi.org/10.1109/cvpr.2009.5206848",
+    "cited_by_count": 90368
+  },
+  "gulrajani2021domainbed": {
+    "title": "In Search of Lost Domain Generalization",
+    "authors": [
+      "Ishaan Gulrajani",
+      "David López-Paz"
+    ],
+    "year": 2021,
+    "venue": "International Conference on Learning Representations",
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "doi": "https://doi.org/10.48550/arxiv.2007.01434",
+    "cited_by_count": 1742
+  },
+  "geirhos2020shortcut": {
+    "title": "Shortcut learning in deep neural networks",
+    "authors": [
+      "Robert Geirhos",
+      "Jörn-Henrik Jacobsen",
+      "Claudio Michaelis",
+      "Richard S. Zemel",
+      "Wieland Brendel",
+      "Matthias Bethge",
+      "Felix A. Wichmann"
+    ],
+    "year": 2020,
+    "venue": "Nature Machine Intelligence",
+    "volume": "2",
+    "issue": "11",
+    "first_page": "665",
+    "last_page": "673",
+    "doi": "https://doi.org/10.1038/s42256-020-00257-z",
+    "cited_by_count": 5704
+  },
+  "wortsman2022soups": {
+    "title": "Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time",
+    "authors": [
+      "Mitchell Wortsman",
+      "Gabriel Ilharco",
+      "Samir Yitzhak Gadre",
+      "Roelofs, Rebecca",
+      "Raphael Gontijo-Lopes",
+      "Ari S. Morcos",
+      "Hongseok Namkoong",
+      "Ali Farhadi",
+      "Yair Carmon",
+      "Simon Kornblith",
+      "Ludwig Schmidt"
+    ],
+    "year": 2022,
+    "venue": "International Conference on Machine Learning",
+    "volume": null,
+    "issue": null,
+    "first_page": "23965",
+    "last_page": "23998",
+    "doi": "https://doi.org/10.48550/arxiv.2203.05482",
+    "cited_by_count": 2423
+  },
+  "izmailov2018swa": {
+    "title": "Averaging Weights Leads to Wider Optima and Better Generalization",
+    "authors": [
+      "Pavel Izmailov",
+      "D. A. Podoprikhin",
+      "Timur Garipov",
+      "Dmitry Vetrov",
+      "Andrew Gordon Wilson"
+    ],
+    "year": 2018,
+    "venue": "Uncertainty in Artificial Intelligence",
+    "volume": null,
+    "issue": null,
+    "first_page": "875",
+    "last_page": "884",
+    "doi": "https://doi.org/10.48550/arxiv.1803.05407",
+    "cited_by_count": 2554
+  },
+  "cha2021swad": {
+    "title": "SWAD: Domain Generalization by Seeking Flat Minima",
+    "authors": [
+      "Junbum Cha",
+      "Sanghyuk Chun",
+      "Kyungjae Lee",
+      "Han-Cheol Cho",
+      "Seunghyun Park",
+      "Yunsung Lee",
+      "Sungrae Park"
+    ],
+    "year": 2021,
+    "venue": "neural information processing systems",
+    "volume": "34",
+    "issue": null,
+    "first_page": "22405",
+    "last_page": "22418",
+    "doi": "https://doi.org/10.48550/arxiv.2102.08604",
+    "cited_by_count": 647
+  },
+  "wortsman2022wiseft": {
+    "title": "Robust fine-tuning of zero-shot models",
+    "authors": [
+      "Mitchell Wortsman",
+      "Gabriel Ilharco",
+      "Jong Wook Kim",
+      "Mike Li",
+      "Simon Kornblith",
+      "Rebecca Roelofs",
+      "Raphael Gontijo Lopes",
+      "Hannaneh Hajishirzi",
+      "Ali Farhadi",
+      "Hongseok Namkoong",
+      "Ludwig Schmidt"
+    ],
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "volume": null,
+    "issue": null,
+    "first_page": "7949",
+    "last_page": "7961",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.00780",
+    "cited_by_count": 1360
+  },
+  "miller2021accuracyline": {
+    "title": "Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization",
+    "authors": [
+      "John J. Miller",
+      "Rohan Taori",
+      "Aditi Raghunathan",
+      "Shiori Sagawa",
+      "Pang Wei Koh",
+      "Vaishaal Shankar",
+      "Percy Liang",
+      "Yair Carmon",
+      "Ludwig Schmidt"
+    ],
+    "year": 2021,
+    "venue": "International Conference on Machine Learning",
+    "volume": null,
+    "issue": null,
+    "first_page": "7721",
+    "last_page": "7735",
+    "doi": "https://doi.org/10.48550/arxiv.2107.04649",
+    "cited_by_count": 381
+  },
+  "arpit2022ensemble": {
+    "title": "Ensemble of Averages: Improving Model Selection and Boosting Performance in Domain Generalization",
+    "authors": [
+      "Devansh Arpit",
+      "Huan Wang",
+      "Yingbo Zhou",
+      "Caiming Xiong"
+    ],
+    "year": 2022,
+    "venue": "neural information processing systems",
+    "volume": "35",
+    "issue": null,
+    "first_page": "8265",
+    "last_page": "8277",
+    "doi": "https://doi.org/10.52202/068431-0601",
+    "cited_by_count": 283
+  },
+  "koh2021wilds": {
+    "title": "WILDS: A Benchmark of in-the-Wild Distribution Shifts",
+    "authors": [
+      "Pang Wei Koh",
+      "Shiori Sagawa",
+      "Henrik Marklund",
+      "Sang Michael Xie",
+      "Marvin Zhang",
+      "Akshay Balsubramani",
+      "Weihua Hu",
+      "Michihiro Yasunaga",
+      "Richard L. Phillips",
+      "Irena Gao",
+      "Tong Lee",
+      "Étienne David",
+      "Ian Stavness",
+      "Wei Guo",
+      "Berton A. Earnshaw",
+      "Imran S. Haque",
+      "Sara Beery",
+      "Jure Leskovec",
+      "Anshul Bharat Kundaje",
+      "Emma Pierson",
+      "Sergey Levine",
+      "Chelsea Finn",
+      "Percy Liang"
+    ],
+    "year": 2021,
+    "venue": "International Conference on Machine Learning",
+    "volume": null,
+    "issue": null,
+    "first_page": "5637",
+    "last_page": "5664",
+    "doi": "https://doi.org/10.48550/arxiv.2012.07421",
+    "cited_by_count": 2123
+  },
+  "sakai2018lab": {
+    "title": "Laboratory Experiments in Information Retrieval: Sample Sizes, Effect Sizes, and Statistical Power",
+    "authors": [
+      "Tetsuya Sakai"
+    ],
+    "year": 2018,
+    "venue": "The Kluwer international series on information retrieval",
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "doi": "https://doi.org/10.1007/978-981-13-1199-4",
+    "cited_by_count": 98
+  }
+}

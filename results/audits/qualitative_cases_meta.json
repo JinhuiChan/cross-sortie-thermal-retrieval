@@ -1,0 +1,426 @@
+[
+  {
+    "case": "case1_fly3_transfer",
+    "tier": "FLY3",
+    "query_id": "satellite/000206.jpg",
+    "query_arc": "case1_fly3_transfer/query.jpg",
+    "gt_arc": "case1_fly3_transfer/gt_pos.jpg",
+    "num_positives": 4,
+    "arms": {
+      "dac": {
+        "ap": 35.34,
+        "r1": false,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "drone/000428.jpg",
+            "is_pos": false,
+            "arc": "case1_fly3_transfer/dac_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "drone/000429.jpg",
+            "is_pos": false,
+            "arc": "case1_fly3_transfer/dac_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "drone/000170.jpg",
+            "is_pos": true,
+            "arc": "case1_fly3_transfer/dac_top3.jpg"
+          }
+        ]
+      },
+      "fda": {
+        "ap": 46.59,
+        "r1": false,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "drone/000428.jpg",
+            "is_pos": false,
+            "arc": "case1_fly3_transfer/fda_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "drone/000170.jpg",
+            "is_pos": true,
+            "arc": "case1_fly3_transfer/fda_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "drone/000299.jpg",
+            "is_pos": true,
+            "arc": "case1_fly3_transfer/fda_top3.jpg"
+          }
+        ]
+      },
+      "exp": {
+        "ap": 73.61,
+        "r1": true,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "drone/000170.jpg",
+            "is_pos": true,
+            "arc": "case1_fly3_transfer/exp_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "drone/000299.jpg",
+            "is_pos": true,
+            "arc": "case1_fly3_transfer/exp_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "drone/000428.jpg",
+            "is_pos": false,
+            "arc": "case1_fly3_transfer/exp_top3.jpg"
+          }
+        ]
+      },
+      "sub": {
+        "ap": 88.75,
+        "r1": true,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "drone/000170.jpg",
+            "is_pos": true,
+            "arc": "case1_fly3_transfer/sub_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "drone/000299.jpg",
+            "is_pos": true,
+            "arc": "case1_fly3_transfer/sub_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "drone/000428.jpg",
+            "is_pos": false,
+            "arc": "case1_fly3_transfer/sub_top3.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case": "case2_irvl_fda_sub",
+    "tier": "IR-VL328",
+    "query_id": "0248",
+    "query_arc": "case2_irvl_fda_sub/query.png",
+    "gt_arc": "case2_irvl_fda_sub/gt_pos.jpg",
+    "num_positives": 55,
+    "arms": {
+      "dac": {
+        "ap": 4.85,
+        "r1": false,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0181/182.jpg",
+            "is_pos": false,
+            "arc": "case2_irvl_fda_sub/dac_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0181/image_25.jpg",
+            "is_pos": false,
+            "arc": "case2_irvl_fda_sub/dac_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0181/image_26.jpg",
+            "is_pos": false,
+            "arc": "case2_irvl_fda_sub/dac_top3.jpg"
+          }
+        ]
+      },
+      "fda": {
+        "ap": 20.29,
+        "r1": true,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0248/249.jpg",
+            "is_pos": true,
+            "arc": "case2_irvl_fda_sub/fda_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0248/image_45.jpg",
+            "is_pos": true,
+            "arc": "case2_irvl_fda_sub/fda_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0181/182.jpg",
+            "is_pos": false,
+            "arc": "case2_irvl_fda_sub/fda_top3.jpg"
+          }
+        ]
+      },
+      "exp": {
+        "ap": 41.86,
+        "r1": true,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0248/249.jpg",
+            "is_pos": true,
+            "arc": "case2_irvl_fda_sub/exp_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0248/image_28.jpg",
+            "is_pos": true,
+            "arc": "case2_irvl_fda_sub/exp_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0248/image_10.jpg",
+            "is_pos": true,
+            "arc": "case2_irvl_fda_sub/exp_top3.jpg"
+          }
+        ]
+      },
+      "sub": {
+        "ap": 34.68,
+        "r1": true,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0248/image_45.jpg",
+            "is_pos": true,
+            "arc": "case2_irvl_fda_sub/sub_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0248/image_29.jpg",
+            "is_pos": true,
+            "arc": "case2_irvl_fda_sub/sub_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0248/249.jpg",
+            "is_pos": true,
+            "arc": "case2_irvl_fda_sub/sub_top3.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case": "case3_irvl_dose",
+    "tier": "IR-VL328",
+    "query_id": "0255",
+    "query_arc": "case3_irvl_dose/query.png",
+    "gt_arc": "case3_irvl_dose/gt_pos.jpg",
+    "num_positives": 55,
+    "arms": {
+      "dac": {
+        "ap": 59.88,
+        "r1": true,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0255/256.jpg",
+            "is_pos": true,
+            "arc": "case3_irvl_dose/dac_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0255/image_45.jpg",
+            "is_pos": true,
+            "arc": "case3_irvl_dose/dac_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0256/257.jpg",
+            "is_pos": false,
+            "arc": "case3_irvl_dose/dac_top3.jpg"
+          }
+        ]
+      },
+      "fda": {
+        "ap": 43.76,
+        "r1": true,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0255/256.jpg",
+            "is_pos": true,
+            "arc": "case3_irvl_dose/fda_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0256/257.jpg",
+            "is_pos": false,
+            "arc": "case3_irvl_dose/fda_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0255/image_28.jpg",
+            "is_pos": true,
+            "arc": "case3_irvl_dose/fda_top3.jpg"
+          }
+        ]
+      },
+      "exp": {
+        "ap": 29.0,
+        "r1": false,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0256/257.jpg",
+            "is_pos": false,
+            "arc": "case3_irvl_dose/exp_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0255/256.jpg",
+            "is_pos": true,
+            "arc": "case3_irvl_dose/exp_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0255/image_28.jpg",
+            "is_pos": true,
+            "arc": "case3_irvl_dose/exp_top3.jpg"
+          }
+        ]
+      },
+      "sub": {
+        "ap": 42.41,
+        "r1": true,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0255/256.jpg",
+            "is_pos": true,
+            "arc": "case3_irvl_dose/sub_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0256/257.jpg",
+            "is_pos": false,
+            "arc": "case3_irvl_dose/sub_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0255/image_28.jpg",
+            "is_pos": true,
+            "arc": "case3_irvl_dose/sub_top3.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case": "case4_irvl_failure",
+    "tier": "IR-VL328",
+    "query_id": "0213",
+    "query_arc": "case4_irvl_failure/query.png",
+    "gt_arc": "case4_irvl_failure/gt_pos.jpg",
+    "num_positives": 55,
+    "arms": {
+      "dac": {
+        "ap": 0.23,
+        "r1": false,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0177/image_01.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/dac_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0204/205.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/dac_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0177/image_02.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/dac_top3.jpg"
+          }
+        ]
+      },
+      "fda": {
+        "ap": 0.21,
+        "r1": false,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0055/56.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/fda_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0288/289.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/fda_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0055/image_14.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/fda_top3.jpg"
+          }
+        ]
+      },
+      "exp": {
+        "ap": 0.21,
+        "r1": false,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0055/image_14.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/exp_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0041/image_37.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/exp_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0055/56.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/exp_top3.jpg"
+          }
+        ]
+      },
+      "sub": {
+        "ap": 0.23,
+        "r1": false,
+        "top3": [
+          {
+            "rank": 1,
+            "gallery_id": "0094/image_23.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/sub_top1.jpg"
+          },
+          {
+            "rank": 2,
+            "gallery_id": "0055/56.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/sub_top2.jpg"
+          },
+          {
+            "rank": 3,
+            "gallery_id": "0055/image_14.jpg",
+            "is_pos": false,
+            "arc": "case4_irvl_failure/sub_top3.jpg"
+          }
+        ]
+      }
+    }
+  }
+]

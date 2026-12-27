@@ -1,0 +1,22 @@
+{
+  "comparisons": {
+    "gallery": {
+      "candidate_pairs": 0,
+      "external_images": 18480,
+      "external_images_with_candidates": 0,
+      "fastsearch_images": 2824,
+      "matches": []
+    },
+    "queries": {
+      "candidate_pairs": 0,
+      "external_images": 128,
+      "external_images_with_candidates": 0,
+      "fastsearch_images": 18050,
+      "matches": []
+    }
+  },
+  "hamming_threshold": 4,
+  "manifest_sha256": "e7abfb69c582ecb285b5ffdf9244ce8fff6b111d0b2b20834b47a2f348c9bad6",
+  "method": "63 low-frequency grayscale DCT bits; median threshold after removing DC",
+  "opencv": "4.10.0"
+}

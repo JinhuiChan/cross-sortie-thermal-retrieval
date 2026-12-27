@@ -1,0 +1,4763 @@
+{
+  "contrasts": {
+    "random_mask_minus_exposure": {
+      "FLY1": {
+        "all": {
+          "AP_improved_tied_worsened": [
+            16,
+            19,
+            19
+          ],
+          "delta_mAP_pp": -1.0190587246942153,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            -1.3527516566066848,
+            -0.09489002138655891
+          ],
+          "queries": 54,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.121422006630944,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.07984426201784,
+              "query": "satellite/001748.jpg",
+              "reference_AP": 0.09939625909636503,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3276512838197417,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.996834090219386,
+              "query": "satellite/008934.jpg",
+              "reference_AP": 0.3496209273383434,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.022727272727272728,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0339980831361302,
+              "query": "satellite/005352.jpg",
+              "reference_AP": 0.025,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5151927933177933,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.1416969880048464,
+              "query": "satellite/002730.jpg",
+              "reference_AP": 0.460385101010101,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.05454500129019277,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0444065940394176,
+              "query": "satellite/009286.jpg",
+              "reference_AP": 0.0513012177841776,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.0491063366135928,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.043721112338774,
+              "query": "satellite/007383.jpg",
+              "reference_AP": 0.046225858408918845,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.015264494590309985,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.037807839704164,
+              "query": "satellite/001421.jpg",
+              "reference_AP": 0.015518050881979382,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.014245548266166821,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.039548382101,
+              "query": "satellite/000098.jpg",
+              "reference_AP": 0.013576617087512972,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02102023082632807,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0271350669233748,
+              "query": "satellite/002312.jpg",
+              "reference_AP": 0.0269303566918157,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.7867139207576281,
+              "query": "satellite/003454.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.012994634473507714,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0340660618498883,
+              "query": "satellite/000063.jpg",
+              "reference_AP": 0.015231333027943198,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04360186227984894,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.024457405442968,
+              "query": "satellite/004254.jpg",
+              "reference_AP": 0.05093114872995203,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.12681159420289856,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.7407934847492172,
+              "query": "satellite/005359.jpg",
+              "reference_AP": 0.28448275862068967,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.19165337586390216,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0342022814535359,
+              "query": "satellite/008585.jpg",
+              "reference_AP": 0.19381787802840433,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02046997341114988,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0415348663700286,
+              "query": "satellite/003661.jpg",
+              "reference_AP": 0.018748205569910997,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.041909500118455345,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0224328680568144,
+              "query": "satellite/001395.jpg",
+              "reference_AP": 0.05031179138321995,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03793756880642127,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0526579875548756,
+              "query": "satellite/006592.jpg",
+              "reference_AP": 0.030320546737213405,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005708890860311278,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0377664106023277,
+              "query": "satellite/000513.jpg",
+              "reference_AP": 0.005984404575953871,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/003795.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03938484621155289,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0339809261882311,
+              "query": "satellite/002644.jpg",
+              "reference_AP": 0.041666666666666664,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04380952380952381,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0430653573579607,
+              "query": "satellite/001523.jpg",
+              "reference_AP": 0.04127659574468085,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5011904761904762,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.085456059122408,
+              "query": "satellite/008445.jpg",
+              "reference_AP": 0.47619047619047616,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.11268059855521155,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/000149.jpg",
+              "reference_AP": 0.11268059855521155,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.16666666666666666,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0832098776309433,
+              "query": "satellite/008584.jpg",
+              "reference_AP": 0.14285714285714285,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/008962.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02702702702702703,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/009186.jpg",
+              "reference_AP": 0.02702702702702703,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/006378.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/008751.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/006262.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/004408.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/007051.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/004068.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/004988.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/008954.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.3527516566066848,
+              "query": "satellite/003343.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.11886792452830189,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.116893874547617,
+              "query": "satellite/005396.jpg",
+              "reference_AP": 0.07720588235294118,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.038461538461538464,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/000147.jpg",
+              "reference_AP": 0.038461538461538464,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/001318.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/008020.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/008599.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.6428571428571428,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.1191487814943755,
+              "query": "satellite/001337.jpg",
+              "reference_AP": 0.6,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.026992753623188405,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0397999788067707,
+              "query": "satellite/003131.jpg",
+              "reference_AP": 0.026190476190476188,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.01683644595359366,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0369515049799003,
+              "query": "satellite/001983.jpg",
+              "reference_AP": 0.017543859649122806,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.09489002138655891,
+              "query": "satellite/008995.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/009238.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.0022727272727272726,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0376480614154004,
+              "query": "satellite/001018.jpg",
+              "reference_AP": 0.0026109660574412533,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.41666666666666663,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.8810535433991374,
+              "query": "satellite/003984.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0510146095866189,
+              "query": "satellite/009239.jpg",
+              "reference_AP": 0.2361111111111111,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/001412.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.04112903225806452,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.9822403967162404,
+              "query": "satellite/004468.jpg",
+              "reference_AP": 0.07083333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.20192307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.104807776587333,
+              "query": "satellite/006196.jpg",
+              "reference_AP": 0.16666666666666669,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005917159763313609,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0348244021013089,
+              "query": "satellite/003463.jpg",
+              "reference_AP": 0.007751937984496124,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.07142857142857142,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.9843778920065049,
+              "query": "satellite/006536.jpg",
+              "reference_AP": 0.1,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.0382862478016532,
+              "query": "satellite/003125.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 12,
+              "gained": 1,
+              "lost": 1,
+              "reference": 12
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 2,
+              "reference": 33
+            },
+            "R@5": {
+              "candidate": 28,
+              "gained": 1,
+              "lost": 1,
+              "reference": 28
+            }
+          }
+        },
+        "native_train_absent": {
+          "AP_improved_tied_worsened": [
+            12,
+            13,
+            18
+          ],
+          "delta_mAP_pp": -1.8111898156568629,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            -1.9848078881908178,
+            -0.6638371922201216
+          ],
+          "queries": 43,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.3276512838197417,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8020047076520223,
+              "query": "satellite/008934.jpg",
+              "reference_AP": 0.3496209273383434,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.022727272727272728,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8489021272850565,
+              "query": "satellite/005352.jpg",
+              "reference_AP": 0.025,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5151927933177933,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.9848078881908178,
+              "query": "satellite/002730.jpg",
+              "reference_AP": 0.460385101010101,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.05454500129019277,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.862036676758253,
+              "query": "satellite/009286.jpg",
+              "reference_AP": 0.0513012177841776,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.015264494590309985,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8537096772399564,
+              "query": "satellite/001421.jpg",
+              "reference_AP": 0.015518050881979382,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.014245548266166821,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8559060759788213,
+              "query": "satellite/000098.jpg",
+              "reference_AP": 0.013576617087512972,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.5368530652359946,
+              "query": "satellite/003454.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.012994634473507714,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8489879099476563,
+              "query": "satellite/000063.jpg",
+              "reference_AP": 0.015231333027943198,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04360186227984894,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8368627006722573,
+              "query": "satellite/004254.jpg",
+              "reference_AP": 0.05093114872995203,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.12681159420289856,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.478905848368238,
+              "query": "satellite/005359.jpg",
+              "reference_AP": 0.28448275862068967,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.19165337586390216,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.849159806114164,
+              "query": "satellite/008585.jpg",
+              "reference_AP": 0.19381787802840433,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02046997341114988,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.858412829937357,
+              "query": "satellite/003661.jpg",
+              "reference_AP": 0.018748205569910997,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.041909500118455345,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8343079273040155,
+              "query": "satellite/001395.jpg",
+              "reference_AP": 0.05031179138321995,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03793756880642127,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8724491495277593,
+              "query": "satellite/006592.jpg",
+              "reference_AP": 0.030320546737213405,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005708890860311278,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8536573976590678,
+              "query": "satellite/000513.jpg",
+              "reference_AP": 0.005984404575953871,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/003795.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03938484621155289,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8488804768508031,
+              "query": "satellite/002644.jpg",
+              "reference_AP": 0.041666666666666664,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04380952380952381,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.860344163803081,
+              "query": "satellite/001523.jpg",
+              "reference_AP": 0.04127659574468085,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5011904761904762,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.9138371922201216,
+              "query": "satellite/008445.jpg",
+              "reference_AP": 0.47619047619047616,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.11268059855521155,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/000149.jpg",
+              "reference_AP": 0.11268059855521155,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.16666666666666666,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.9110027250999402,
+              "query": "satellite/008584.jpg",
+              "reference_AP": 0.14285714285714285,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/008962.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02702702702702703,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/009186.jpg",
+              "reference_AP": 0.02702702702702703,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/006378.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/004408.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/004988.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/008954.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.11886792452830189,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.9535087212090758,
+              "query": "satellite/005396.jpg",
+              "reference_AP": 0.07720588235294118,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.038461538461538464,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/000147.jpg",
+              "reference_AP": 0.038461538461538464,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/008020.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.026992753623188405,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8562235670599125,
+              "query": "satellite/003131.jpg",
+              "reference_AP": 0.026190476190476188,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.01683644595359366,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8526290643736236,
+              "query": "satellite/001983.jpg",
+              "reference_AP": 0.017543859649122806,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.6638371922201216,
+              "query": "satellite/008995.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/009238.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.0022727272727272726,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.853508052256517,
+              "query": "satellite/001018.jpg",
+              "reference_AP": 0.0026109660574412533,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.41666666666666663,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.6559006842836135,
+              "query": "satellite/003984.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8703753630440068,
+              "query": "satellite/009239.jpg",
+              "reference_AP": 0.2361111111111111,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/001412.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.04112903225806452,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.7835888563266244,
+              "query": "satellite/004468.jpg",
+              "reference_AP": 0.07083333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.20192307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.938257216640146,
+              "query": "satellite/006196.jpg",
+              "reference_AP": 0.16666666666666669,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005917159763313609,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.849944863122068,
+              "query": "satellite/003463.jpg",
+              "reference_AP": 0.007751937984496124,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.07142857142857142,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.7862861718119583,
+              "query": "satellite/006536.jpg",
+              "reference_AP": 0.1,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.854313382696312,
+              "query": "satellite/003125.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 4,
+              "gained": 1,
+              "lost": 1,
+              "reference": 4
+            },
+            "R@10": {
+              "candidate": 22,
+              "gained": 0,
+              "lost": 2,
+              "reference": 24
+            },
+            "R@5": {
+              "candidate": 20,
+              "gained": 1,
+              "lost": 1,
+              "reference": 20
+            }
+          }
+        },
+        "native_train_seen": {
+          "AP_improved_tied_worsened": [
+            4,
+            6,
+            1
+          ],
+          "delta_mAP_pp": 2.077453721796135,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            0.618532427309081,
+            2.3443003526306248
+          ],
+          "queries": 11,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.121422006630944,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.0649416186299585,
+              "query": "satellite/001748.jpg",
+              "reference_AP": 0.09939625909636503,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.0491063366135928,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.256394311929009,
+              "query": "satellite/007383.jpg",
+              "reference_AP": 0.046225858408918845,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02102023082632807,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3443003526306248,
+              "query": "satellite/002312.jpg",
+              "reference_AP": 0.0269303566918157,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.2851990939757485,
+              "query": "satellite/008751.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.2851990939757485,
+              "query": "satellite/006262.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.2851990939757485,
+              "query": "satellite/007051.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.2851990939757485,
+              "query": "satellite/004068.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 0.618532427309081,
+              "query": "satellite/003343.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.2851990939757485,
+              "query": "satellite/001318.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.2851990939757485,
+              "query": "satellite/008599.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.6428571428571428,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.8566276654043203,
+              "query": "satellite/001337.jpg",
+              "reference_AP": 0.6,
+              "reference_hit1": true
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 8,
+              "gained": 0,
+              "lost": 0,
+              "reference": 8
+            },
+            "R@10": {
+              "candidate": 9,
+              "gained": 0,
+              "lost": 0,
+              "reference": 9
+            },
+            "R@5": {
+              "candidate": 8,
+              "gained": 0,
+              "lost": 0,
+              "reference": 8
+            }
+          }
+        }
+      },
+      "FLY2": {
+        "best": {
+          "AP_improved_tied_worsened": [
+            5,
+            25,
+            3
+          ],
+          "delta_mAP_pp": 1.7905540583346375,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            0.2840088726575949,
+            2.627758872657595
+          ],
+          "queries": 33,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.0395679012345679,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.8504545797283019,
+              "query": "satellite/004107.jpg",
+              "reference_AP": 0.04083052749719416,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.4677826047844949,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.705932955932956,
+              "query": "satellite/003158.jpg",
+              "reference_AP": 0.42279831143261043,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.07692307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.8293385429872653,
+              "query": "satellite/003235.jpg",
+              "reference_AP": 0.07142857142857142,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/003749.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/007054.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.065258872657595,
+              "query": "satellite/002992.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/003838.jpg",
+              "reference_AP": 0.2,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/003113.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.7916666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/002357.jpg",
+              "reference_AP": 0.7916666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.26785714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.9767172059909284,
+              "query": "satellite/007095.jpg",
+              "reference_AP": 0.30952380952380953,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/007015.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/001241.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/004952.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/005963.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/002908.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/002835.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/006727.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/006622.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.9166666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/000198.jpg",
+              "reference_AP": 0.9166666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/000809.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/004474.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/008491.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/004650.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 0.2840088726575949,
+              "query": "satellite/000870.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/003166.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/004801.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.627758872657595,
+              "query": "satellite/005722.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/007724.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/003289.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.5860922059909282,
+              "query": "satellite/000496.jpg",
+              "reference_AP": 0.25,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/002913.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/005550.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.846508872657595,
+              "query": "satellite/008189.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 24,
+              "gained": 2,
+              "lost": 1,
+              "reference": 23
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 0,
+              "reference": 31
+            },
+            "R@5": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 0,
+              "reference": 31
+            }
+          }
+        },
+        "e40": {
+          "AP_improved_tied_worsened": [
+            4,
+            27,
+            2
+          ],
+          "delta_mAP_pp": 1.98990698161217,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            0.48959157478755033,
+            2.1388971303431057
+          ],
+          "queries": 33,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.039322602280348756,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.0514389014375087,
+              "query": "satellite/004107.jpg",
+              "reference_AP": 0.039113746808335396,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.4484894760122862,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.052984022556391,
+              "query": "satellite/003158.jpg",
+              "reference_AP": 0.4487750592983152,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.08333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.1388971303431057,
+              "query": "satellite/003235.jpg",
+              "reference_AP": 0.1111111111111111,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/003749.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/007054.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/002992.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/003838.jpg",
+              "reference_AP": 0.2,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/003113.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.7916666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/002357.jpg",
+              "reference_AP": 0.7916666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.996288003358979,
+              "query": "satellite/007095.jpg",
+              "reference_AP": 0.225,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/007015.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/001241.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/004952.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/005963.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/002908.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/002835.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/006727.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/006622.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.9166666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/000198.jpg",
+              "reference_AP": 0.9166666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/000809.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/004474.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/008491.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/004650.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 0.48959157478755033,
+              "query": "satellite/000870.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/003166.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/004801.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/005722.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.5312582414542169,
+              "query": "satellite/007724.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/003289.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/000496.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/002913.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/005550.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.0520915747875503,
+              "query": "satellite/008189.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 24,
+              "gained": 1,
+              "lost": 0,
+              "reference": 23
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 1,
+              "reference": 32
+            },
+            "R@5": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 0,
+              "reference": 31
+            }
+          }
+        }
+      }
+    },
+    "random_mask_minus_mask": {
+      "FLY1": {
+        "all": {
+          "AP_improved_tied_worsened": [
+            13,
+            20,
+            21
+          ],
+          "delta_mAP_pp": -1.9787072887546744,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            -2.16564218083197,
+            -1.072645162127404
+          ],
+          "queries": 54,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.121422006630944,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0341151866922402,
+              "query": "satellite/001748.jpg",
+              "reference_AP": 0.1118428936115808,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3276512838197417,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.9735454179924805,
+              "query": "satellite/008934.jpg",
+              "reference_AP": 0.3501741482112512,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.022727272727272728,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/005352.jpg",
+              "reference_AP": 0.022727272727272728,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5151927933177933,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.16564218083197,
+              "query": "satellite/002730.jpg",
+              "reference_AP": 0.4359043734043734,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.05454500129019277,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0109546122718824,
+              "query": "satellite/009286.jpg",
+              "reference_AP": 0.057240992713619376,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.0491063366135928,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0089339305585914,
+              "query": "satellite/007383.jpg",
+              "reference_AP": 0.05287328934506354,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.015264494590309985,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.011775124112066,
+              "query": "satellite/001421.jpg",
+              "reference_AP": 0.017525614738439287,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.014245548266166821,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0173597852153478,
+              "query": "satellite/000098.jpg",
+              "reference_AP": 0.013546798029556651,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02102023082632807,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0108020742853934,
+              "query": "satellite/002312.jpg",
+              "reference_AP": 0.023797067382593698,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.078934470303505,
+              "query": "satellite/003454.jpg",
+              "reference_AP": 0.16666666666666666,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.012994634473507714,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.017236165931575,
+              "query": "satellite/000063.jpg",
+              "reference_AP": 0.012361402457296973,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04360186227984894,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.9988516602013575,
+              "query": "satellite/004254.jpg",
+              "reference_AP": 0.052712418300653596,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.12681159420289856,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.7227461615364033,
+              "query": "satellite/005359.jpg",
+              "reference_AP": 0.282258064516129,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.19165337586390216,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.007465059211452,
+              "query": "satellite/008585.jpg",
+              "reference_AP": 0.1961988304093567,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02046997341114988,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.014241177076649,
+              "query": "satellite/003661.jpg",
+              "reference_AP": 0.02142408548805004,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.041909500118455345,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.01013279666603,
+              "query": "satellite/001395.jpg",
+              "reference_AP": 0.04504105381298364,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03793756880642127,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0221519430107855,
+              "query": "satellite/006592.jpg",
+              "reference_AP": 0.034698974938229,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005708890860311278,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.015166995106276,
+              "query": "satellite/000513.jpg",
+              "reference_AP": 0.0061723193815093605,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.3871105709324354,
+              "query": "satellite/003795.jpg",
+              "reference_AP": 0.8333333333333334,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.03938484621155289,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.011540989132051,
+              "query": "satellite/002644.jpg",
+              "reference_AP": 0.041770057899090156,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04380952380952381,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0218315452760516,
+              "query": "satellite/001523.jpg",
+              "reference_AP": 0.040740740740740744,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5011904761904762,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/008445.jpg",
+              "reference_AP": 0.5011904761904762,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.11268059855521155,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.027429536431026,
+              "query": "satellite/000149.jpg",
+              "reference_AP": 0.10664488017429193,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.16666666666666666,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0609650183717885,
+              "query": "satellite/008584.jpg",
+              "reference_AP": 0.14285714285714285,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/008962.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02702702702702703,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0146248776920253,
+              "query": "satellite/009186.jpg",
+              "reference_AP": 0.027777777777777776,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/006378.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/008751.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/006262.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/004408.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/007051.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/004068.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/004988.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/008954.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/003343.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.11886792452830189,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.05055688266443,
+              "query": "satellite/005396.jpg",
+              "reference_AP": 0.10057471264367815,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.038461538461538464,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/000147.jpg",
+              "reference_AP": 0.038461538461538464,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/001318.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/008020.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/008599.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.6428571428571428,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.9711177587132083,
+              "query": "satellite/001337.jpg",
+              "reference_AP": 0.6666666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.026992753623188405,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0198013010390805,
+              "query": "satellite/003131.jpg",
+              "reference_AP": 0.025,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.01683644595359366,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.01264353318579,
+              "query": "satellite/001983.jpg",
+              "reference_AP": 0.018637309292649097,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.072645162127404,
+              "query": "satellite/008995.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/009238.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.0022727272727272726,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0151317778558724,
+              "query": "satellite/001018.jpg",
+              "reference_AP": 0.0027548209366391185,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.41666666666666663,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.8588086841399825,
+              "query": "satellite/003984.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.7824385134301894,
+              "query": "satellite/009239.jpg",
+              "reference_AP": 0.3666666666666667,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/001412.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.04112903225806452,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.03176465898275,
+              "query": "satellite/004468.jpg",
+              "reference_AP": 0.03279569892473118,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.20192307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0563574665944255,
+              "query": "satellite/006196.jpg",
+              "reference_AP": 0.18055555555555555,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005917159763313609,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0145428043299334,
+              "query": "satellite/003463.jpg",
+              "reference_AP": 0.006711409395973154,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.07142857142857142,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/006536.jpg",
+              "reference_AP": 0.07142857142857142,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0160413885424986,
+              "query": "satellite/003125.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 12,
+              "gained": 1,
+              "lost": 2,
+              "reference": 13
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 0,
+              "reference": 31
+            },
+            "R@5": {
+              "candidate": 28,
+              "gained": 2,
+              "lost": 1,
+              "reference": 27
+            }
+          }
+        },
+        "native_train_absent": {
+          "AP_improved_tied_worsened": [
+            12,
+            13,
+            18
+          ],
+          "delta_mAP_pp": -2.436576129882854,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            -2.6833717994358266,
+            -1.3041136567848266
+          ],
+          "queries": 43,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.3276512838197417,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.440963979662185,
+              "query": "satellite/008934.jpg",
+              "reference_AP": 0.3501741482112512,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.022727272727272728,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/005352.jpg",
+              "reference_AP": 0.022727272727272728,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5151927933177933,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.6833717994358266,
+              "query": "satellite/002730.jpg",
+              "reference_AP": 0.4359043734043734,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.05454500129019277,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4881708200623827,
+              "query": "satellite/009286.jpg",
+              "reference_AP": 0.057240992713619376,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.015264494590309985,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.489206227860709,
+              "query": "satellite/001421.jpg",
+              "reference_AP": 0.017525614738439287,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.014245548266166821,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4962535383005653,
+              "query": "satellite/000098.jpg",
+              "reference_AP": 0.013546798029556651,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.5739549266260964,
+              "query": "satellite/003454.jpg",
+              "reference_AP": 0.16666666666666666,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.012994634473507714,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.496097542537709,
+              "query": "satellite/000063.jpg",
+              "reference_AP": 0.012361402457296973,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04360186227984894,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.472898047211482,
+              "query": "satellite/004254.jpg",
+              "reference_AP": 0.052712418300653596,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.12681159420289856,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.1244792036580873,
+              "query": "satellite/005359.jpg",
+              "reference_AP": 0.282258064516129,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.19165337586390216,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4837673364385062,
+              "query": "satellite/008585.jpg",
+              "reference_AP": 0.1961988304093567,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02046997341114988,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.492318151839826,
+              "query": "satellite/003661.jpg",
+              "reference_AP": 0.02142408548805004,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.041909500118455345,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.48713376703595,
+              "query": "satellite/001395.jpg",
+              "reference_AP": 0.04504105381298364,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03793756880642127,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.502300785042427,
+              "query": "satellite/006592.jpg",
+              "reference_AP": 0.034698974938229,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005708890860311278,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.493486446020069,
+              "query": "satellite/000513.jpg",
+              "reference_AP": 0.0061723193815093605,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.7009390536102234,
+              "query": "satellite/003795.jpg",
+              "reference_AP": 0.8333333333333334,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.03938484621155289,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4889107718145,
+              "query": "satellite/002644.jpg",
+              "reference_AP": 0.041770057899090156,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04380952380952381,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.5018964736152625,
+              "query": "satellite/001523.jpg",
+              "reference_AP": 0.040740740740740744,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5011904761904762,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/008445.jpg",
+              "reference_AP": 0.5011904761904762,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.11268059855521155,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.508960605310826,
+              "query": "satellite/000149.jpg",
+              "reference_AP": 0.10664488017429193,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.16666666666666666,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.5512791896646454,
+              "query": "satellite/008584.jpg",
+              "reference_AP": 0.14285714285714285,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/008962.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02702702702702703,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4928023454735153,
+              "query": "satellite/009186.jpg",
+              "reference_AP": 0.027777777777777776,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/006378.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/004408.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/004988.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/008954.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.11886792452830189,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.5381451136529782,
+              "query": "satellite/005396.jpg",
+              "reference_AP": 0.10057471264367815,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.038461538461538464,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/000147.jpg",
+              "reference_AP": 0.038461538461538464,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/008020.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.026992753623188405,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.499334498744799,
+              "query": "satellite/003131.jpg",
+              "reference_AP": 0.025,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.01683644595359366,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.490302077406123,
+              "query": "satellite/001983.jpg",
+              "reference_AP": 0.018637309292649097,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.3041136567848266,
+              "query": "satellite/008995.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/009238.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.0022727272727272726,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.493442005204084,
+              "query": "satellite/001018.jpg",
+              "reference_AP": 0.0027548209366391185,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.41666666666666663,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.2961771488483187,
+              "query": "satellite/003984.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.199805266762151,
+              "query": "satellite/009239.jpg",
+              "reference_AP": 0.3666666666666667,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/001412.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.04112903225806452,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.514431117102287,
+              "query": "satellite/004468.jpg",
+              "reference_AP": 0.03279569892473118,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.20192307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.545464898136068,
+              "query": "satellite/006196.jpg",
+              "reference_AP": 0.18055555555555555,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005917159763313609,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.492698776707066,
+              "query": "satellite/003463.jpg",
+              "reference_AP": 0.006711409395973154,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.07142857142857142,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/006536.jpg",
+              "reference_AP": 0.07142857142857142,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.4945898472610173,
+              "query": "satellite/003125.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 4,
+              "gained": 1,
+              "lost": 2,
+              "reference": 5
+            },
+            "R@10": {
+              "candidate": 22,
+              "gained": 0,
+              "lost": 0,
+              "reference": 22
+            },
+            "R@5": {
+              "candidate": 20,
+              "gained": 2,
+              "lost": 1,
+              "reference": 19
+            }
+          }
+        },
+        "native_train_seen": {
+          "AP_improved_tied_worsened": [
+            1,
+            7,
+            3
+          ],
+          "delta_mAP_pp": -0.18885636434451814,
+          "leave_one_query_out_crosses_zero": true,
+          "leave_one_query_out_minmax_pp": [
+            -0.30353313097260204,
+            0.0303532373162684
+          ],
+          "queries": 11,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.121422006630944,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.30353313097260204,
+              "query": "satellite/001748.jpg",
+              "reference_AP": 0.1118428936115808,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.0491063366135928,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.1700724734642626,
+              "query": "satellite/007383.jpg",
+              "reference_AP": 0.05287328934506354,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02102023082632807,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.17997363521631365,
+              "query": "satellite/002312.jpg",
+              "reference_AP": 0.023797067382593698,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.20774200077896995,
+              "query": "satellite/008751.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.20774200077896995,
+              "query": "satellite/006262.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.20774200077896995,
+              "query": "satellite/007051.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.20774200077896995,
+              "query": "satellite/004068.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.20774200077896995,
+              "query": "satellite/003343.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.20774200077896995,
+              "query": "satellite/001318.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.20774200077896995,
+              "query": "satellite/008599.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.6428571428571428,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 0.0303532373162684,
+              "query": "satellite/001337.jpg",
+              "reference_AP": 0.6666666666666666,
+              "reference_hit1": true
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 8,
+              "gained": 0,
+              "lost": 0,
+              "reference": 8
+            },
+            "R@10": {
+              "candidate": 9,
+              "gained": 0,
+              "lost": 0,
+              "reference": 9
+            },
+            "R@5": {
+              "candidate": 8,
+              "gained": 0,
+              "lost": 0,
+              "reference": 8
+            }
+          }
+        }
+      },
+      "FLY2": {
+        "best": {
+          "AP_improved_tied_worsened": [
+            5,
+            25,
+            3
+          ],
+          "delta_mAP_pp": 1.4587710047526703,
+          "leave_one_query_out_crosses_zero": true,
+          "leave_one_query_out_minmax_pp": [
+            -0.05814240134880877,
+            2.2856075986511915
+          ],
+          "queries": 33,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.0395679012345679,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.5042674463456633,
+              "query": "satellite/004107.jpg",
+              "reference_AP": 0.039539052496798975,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.4677826047844949,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.6206831010234766,
+              "query": "satellite/003158.jpg",
+              "reference_AP": 0.5050067655436262,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.07692307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.5243896499332426,
+              "query": "satellite/003235.jpg",
+              "reference_AP": 0.08333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/003749.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/007054.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/002992.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/003838.jpg",
+              "reference_AP": 0.2,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/003113.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.7916666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/002357.jpg",
+              "reference_AP": 0.7916666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.26785714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.4262325986511912,
+              "query": "satellite/007095.jpg",
+              "reference_AP": 0.24285714285714285,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/007015.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/001241.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/004952.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/005963.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/002908.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/002835.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/006727.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/006622.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.9166666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/000198.jpg",
+              "reference_AP": 0.9166666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/000809.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/004474.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/008491.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/004650.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.05814240134880877,
+              "query": "satellite/000870.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/003166.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/004801.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.2856075986511915,
+              "query": "satellite/005722.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 0.9835242653178579,
+              "query": "satellite/007724.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/003289.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.2439409319845245,
+              "query": "satellite/000496.jpg",
+              "reference_AP": 0.25,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/002913.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/005550.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.5043575986511912,
+              "query": "satellite/008189.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 24,
+              "gained": 1,
+              "lost": 2,
+              "reference": 25
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 0,
+              "reference": 31
+            },
+            "R@5": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 0,
+              "reference": 31
+            }
+          }
+        },
+        "e40": {
+          "AP_improved_tied_worsened": [
+            3,
+            27,
+            3
+          ],
+          "delta_mAP_pp": 1.3432310916733632,
+          "leave_one_query_out_crosses_zero": true,
+          "leave_one_query_out_minmax_pp": [
+            -0.17729293671184432,
+            2.1664570632881555
+          ],
+          "queries": 33,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.039322602280348756,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.3858834702145626,
+              "query": "satellite/004107.jpg",
+              "reference_AP": 0.039539052496798975,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.4484894760122862,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.561823593073593,
+              "query": "satellite/003158.jpg",
+              "reference_AP": 0.5050067655436262,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.08333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/003235.jpg",
+              "reference_AP": 0.08333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/003749.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/007054.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/002992.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/003838.jpg",
+              "reference_AP": 0.2,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/003113.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.7916666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/002357.jpg",
+              "reference_AP": 0.7916666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/007095.jpg",
+              "reference_AP": 0.24285714285714285,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/007015.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/001241.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/004952.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/005963.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/002908.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/002835.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/006727.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/006622.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.9166666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/000198.jpg",
+              "reference_AP": 0.9166666666666666,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/000809.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/004474.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/008491.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/004650.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -0.17729293671184432,
+              "query": "satellite/000870.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/003166.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/004801.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.1664570632881555,
+              "query": "satellite/005722.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 0.8643737299548223,
+              "query": "satellite/007724.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/003289.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.124790396621489,
+              "query": "satellite/000496.jpg",
+              "reference_AP": 0.25,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/002913.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/005550.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.3852070632881557,
+              "query": "satellite/008189.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 24,
+              "gained": 1,
+              "lost": 2,
+              "reference": 25
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 0,
+              "reference": 31
+            },
+            "R@5": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 0,
+              "reference": 31
+            }
+          }
+        }
+      }
+    },
+    "random_mask_minus_ordinary": {
+      "FLY1": {
+        "all": {
+          "AP_improved_tied_worsened": [
+            33,
+            8,
+            13
+          ],
+          "delta_mAP_pp": 4.549564857328913,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            3.3775440684734828,
+            5.893267338913735
+          ],
+          "queries": 54,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.121422006630944,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.543789777480284,
+              "query": "satellite/001748.jpg",
+              "reference_AP": 0.07286556573788186,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3276512838197417,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.852969459637714,
+              "query": "satellite/008934.jpg",
+              "reference_AP": 0.4429600744701175,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.022727272727272728,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.607264623076113,
+              "query": "satellite/005352.jpg",
+              "reference_AP": 0.0078125,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5151927933177933,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.164141015407125,
+              "query": "satellite/002730.jpg",
+              "reference_AP": 0.2654225085259568,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.05454500129019277,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.59906397296904,
+              "query": "satellite/009286.jpg",
+              "reference_AP": 0.035283884006170885,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.0491063366135928,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.582907746033063,
+              "query": "satellite/007383.jpg",
+              "reference_AP": 0.021282419053503393,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.015264494590309985,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.651147938991524,
+              "query": "satellite/001421.jpg",
+              "reference_AP": 0.02360787929820447,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.014245548266166821,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.62227142825628,
+              "query": "satellite/000098.jpg",
+              "reference_AP": 0.007284382284382284,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02102023082632807,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.6024665586839575,
+              "query": "satellite/002312.jpg",
+              "reference_AP": 0.003562483971212517,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.467690818997593,
+              "query": "satellite/003454.jpg",
+              "reference_AP": 0.1111111111111111,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.012994634473507714,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.618943849096411,
+              "query": "satellite/000063.jpg",
+              "reference_AP": 0.004269851536992546,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04360186227984894,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.576376615853431,
+              "query": "satellite/004254.jpg",
+              "reference_AP": 0.012316445724554731,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.12681159420289856,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.5024002076856515,
+              "query": "satellite/005359.jpg",
+              "reference_AP": 0.05631868131868132,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.19165337586390216,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.713240811320176,
+              "query": "satellite/008585.jpg",
+              "reference_AP": 0.23290598290598288,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02046997341114988,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.657147217659743,
+              "query": "satellite/003661.jpg",
+              "reference_AP": 0.031992975813200535,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.041909500118455345,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.638809008983707,
+              "query": "satellite/001395.jpg",
+              "reference_AP": 0.043713251922207146,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03793756880642127,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.592901966925504,
+              "query": "satellite/006592.jpg",
+              "reference_AP": 0.015410588319325286,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005708890860311278,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.636606616816819,
+              "query": "satellite/000513.jpg",
+              "reference_AP": 0.006345374815612807,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.869400220706994,
+              "query": "satellite/003795.jpg",
+              "reference_AP": 0.09401709401709402,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03938484621155289,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.642709416414242,
+              "query": "satellite/002644.jpg",
+              "reference_AP": 0.043255813953488376,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04380952380952381,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.573901170490963,
+              "query": "satellite/001523.jpg",
+              "reference_AP": 0.011212121212121211,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5011904761904762,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.635405703693609,
+              "query": "satellite/008445.jpg",
+              "reference_AP": 0.5011904761904762,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.11268059855521155,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.643543185763564,
+              "query": "satellite/000149.jpg",
+              "reference_AP": 0.11699346405228757,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.16666666666666666,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.359446263313684,
+              "query": "satellite/008584.jpg",
+              "reference_AP": 0.02040816326530612,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.9278585338822882,
+              "query": "satellite/008962.jpg",
+              "reference_AP": 0.125,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02702702702702703,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.6229172815016835,
+              "query": "satellite/009186.jpg",
+              "reference_AP": 0.02040816326530612,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 5.893267338913735,
+              "query": "satellite/006378.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.635405703693609,
+              "query": "satellite/008751.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.635405703693609,
+              "query": "satellite/006262.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.163707590486062,
+              "query": "satellite/004408.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.9498711124986405,
+              "query": "satellite/007051.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.3775440684734828,
+              "query": "satellite/004068.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.320940294888578,
+              "query": "satellite/004988.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 5.578801930108703,
+              "query": "satellite/008954.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.069367967844553,
+              "query": "satellite/003343.jpg",
+              "reference_AP": 0.7,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.11886792452830189,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.433635703756065,
+              "query": "satellite/005396.jpg",
+              "reference_AP": 0.011929824561403509,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.038461538461538464,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.720069467602656,
+              "query": "satellite/000147.jpg",
+              "reference_AP": 0.08333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.635405703693609,
+              "query": "satellite/001318.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.163707590486062,
+              "query": "satellite/008020.jpg",
+              "reference_AP": 0.25,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.635405703693609,
+              "query": "satellite/008599.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.6428571428571428,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.5805367468776432,
+              "query": "satellite/001337.jpg",
+              "reference_AP": 0.08377659574468085,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.026992753623188405,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.607198641673797,
+              "query": "satellite/003131.jpg",
+              "reference_AP": 0.012043010752688172,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.01683644595359366,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.617362954670339,
+              "query": "satellite/001983.jpg",
+              "reference_AP": 0.007273788971260282,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.635405703693609,
+              "query": "satellite/008995.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.635405703693609,
+              "query": "satellite/009238.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.0022727272727272726,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.633880046279668,
+              "query": "satellite/001018.jpg",
+              "reference_AP": 0.0014641288433382138,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.41666666666666663,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.5410660810521,
+              "query": "satellite/003984.jpg",
+              "reference_AP": 0.3666666666666667,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 5.120580905849944,
+              "query": "satellite/009239.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 4.635405703693609,
+              "query": "satellite/001412.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.04112903225806452,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.6102945521712595,
+              "query": "satellite/004468.jpg",
+              "reference_AP": 0.027820121951219513,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.20192307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.422216513884239,
+              "query": "satellite/006196.jpg",
+              "reference_AP": 0.08893280632411067,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005917159763313609,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.627835141696342,
+              "query": "satellite/003463.jpg",
+              "reference_AP": 0.0019047619047619048,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.07142857142857142,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.570516016162412,
+              "query": "satellite/006536.jpg",
+              "reference_AP": 0.037037037037037035,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 4.320940294888578,
+              "query": "satellite/003125.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 12,
+              "gained": 4,
+              "lost": 2,
+              "reference": 10
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 6,
+              "lost": 0,
+              "reference": 25
+            },
+            "R@5": {
+              "candidate": 28,
+              "gained": 6,
+              "lost": 0,
+              "reference": 22
+            }
+          }
+        },
+        "native_train_absent": {
+          "AP_improved_tied_worsened": [
+            27,
+            4,
+            12
+          ],
+          "delta_mAP_pp": 2.3345264431090316,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            1.4234844394142325,
+            3.9774119933417866
+          ],
+          "queries": 43,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.3276512838197417,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.664655145683951,
+              "query": "satellite/008934.jpg",
+              "reference_AP": 0.4429600744701175,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.022727272727272728,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.354599042403836,
+              "query": "satellite/005352.jpg",
+              "reference_AP": 0.0078125,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5151927933177933,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.7954192517739216,
+              "query": "satellite/002730.jpg",
+              "reference_AP": 0.2654225085259568,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.05454500129019277,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.344250602983004,
+              "query": "satellite/009286.jpg",
+              "reference_AP": 0.035283884006170885,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.015264494590309985,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.409975607725662,
+              "query": "satellite/001421.jpg",
+              "reference_AP": 0.02360787929820447,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.014245548266166821,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3735362013216648,
+              "query": "satellite/000098.jpg",
+              "reference_AP": 0.007284382284382284,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.1784701943999876,
+              "query": "satellite/003454.jpg",
+              "reference_AP": 0.1111111111111111,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.012994634473507714,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3693371133342107,
+              "query": "satellite/000063.jpg",
+              "reference_AP": 0.004269851536992546,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04360186227984894,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3156213190037844,
+              "query": "satellite/004254.jpg",
+              "reference_AP": 0.012316445724554731,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.12681159420289856,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.222270137268253,
+              "query": "satellite/005359.jpg",
+              "reference_AP": 0.05631868131868132,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.19165337586390216,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.488330898997534,
+              "query": "satellite/008585.jpg",
+              "reference_AP": 0.23290598290598288,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02046997341114988,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.4175461260450817,
+              "query": "satellite/003661.jpg",
+              "reference_AP": 0.031992975813200535,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.041909500118455345,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3944050531919894,
+              "query": "satellite/001395.jpg",
+              "reference_AP": 0.043713251922207146,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03793756880642127,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.33647473821378,
+              "query": "satellite/006592.jpg",
+              "reference_AP": 0.015410588319325286,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005708890860311278,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3916258440290123,
+              "query": "satellite/000513.jpg",
+              "reference_AP": 0.006345374815612807,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.4234844394142325,
+              "query": "satellite/003795.jpg",
+              "reference_AP": 0.09401709401709402,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.03938484621155289,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3993269959019505,
+              "query": "satellite/002644.jpg",
+              "reference_AP": 0.043255813953488376,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.04380952380952381,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.31249754271305,
+              "query": "satellite/001523.jpg",
+              "reference_AP": 0.011212121212121211,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5011904761904762,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.390110406040199,
+              "query": "satellite/008445.jpg",
+              "reference_AP": 0.5011904761904762,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.11268059855521155,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.40037913341419,
+              "query": "satellite/000149.jpg",
+              "reference_AP": 0.11699346405228757,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.16666666666666666,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.041875874132198,
+              "query": "satellite/008584.jpg",
+              "reference_AP": 0.02040816326530612,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.4972532631830564,
+              "query": "satellite/008962.jpg",
+              "reference_AP": 0.125,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02702702702702703,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3743512066075305,
+              "query": "satellite/009186.jpg",
+              "reference_AP": 0.02040816326530612,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.9774119933417866,
+              "query": "satellite/006378.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.7948723108021039,
+              "query": "satellite/004408.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.9932850092148022,
+              "query": "satellite/004988.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.58058659651639,
+              "query": "satellite/008954.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.11886792452830189,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.1354958823094887,
+              "query": "satellite/005396.jpg",
+              "reference_AP": 0.011929824561403509,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.038461538461538464,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.496948012877806,
+              "query": "satellite/000147.jpg",
+              "reference_AP": 0.08333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.7948723108021039,
+              "query": "satellite/008020.jpg",
+              "reference_AP": 0.25,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.026992753623188405,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3545157801580556,
+              "query": "satellite/003131.jpg",
+              "reference_AP": 0.012043010752688172,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.01683644595359366,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3673421751298815,
+              "query": "satellite/001983.jpg",
+              "reference_AP": 0.007273788971260282,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.390110406040199,
+              "query": "satellite/008995.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.390110406040199,
+              "query": "satellite/009238.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.0022727272727272726,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.388185171684511,
+              "query": "satellite/001018.jpg",
+              "reference_AP": 0.0014641288433382138,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.41666666666666663,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.2710627869925806,
+              "query": "satellite/003984.jpg",
+              "reference_AP": 0.3666666666666667,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.0023553039993827,
+              "query": "satellite/009239.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.390110406040199,
+              "query": "satellite/001412.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.04112903225806452,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.358422524357235,
+              "query": "satellite/004468.jpg",
+              "reference_AP": 0.027820121951219513,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.20192307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.1210859522331367,
+              "query": "satellite/006196.jpg",
+              "reference_AP": 0.08893280632411067,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.005917159763313609,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3805570778055523,
+              "query": "satellite/003463.jpg",
+              "reference_AP": 0.0019047619047619048,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.07142857142857142,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 2.3082258003460696,
+              "query": "satellite/006536.jpg",
+              "reference_AP": 0.037037037037037035,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 1.9932850092148022,
+              "query": "satellite/003125.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 4,
+              "gained": 2,
+              "lost": 2,
+              "reference": 4
+            },
+            "R@10": {
+              "candidate": 22,
+              "gained": 5,
+              "lost": 0,
+              "reference": 17
+            },
+            "R@5": {
+              "candidate": 20,
+              "gained": 5,
+              "lost": 0,
+              "reference": 15
+            }
+          }
+        },
+        "native_train_seen": {
+          "AP_improved_tied_worsened": [
+            6,
+            4,
+            1
+          ],
+          "delta_mAP_pp": 13.208351385642992,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            7.862519857540623,
+            16.195853190873958
+          ],
+          "queries": 11,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.121422006630944,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 14.043622115276667,
+              "query": "satellite/001748.jpg",
+              "reference_AP": 0.07286556573788186,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.0491063366135928,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 14.250947348606397,
+              "query": "satellite/007383.jpg",
+              "reference_AP": 0.021282419053503393,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.02102023082632807,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 14.354609055656136,
+              "query": "satellite/002312.jpg",
+              "reference_AP": 0.003562483971212517,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 14.52918652420729,
+              "query": "satellite/008751.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 14.52918652420729,
+              "query": "satellite/006262.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 16.195853190873958,
+              "query": "satellite/007051.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 7.862519857540623,
+              "query": "satellite/004068.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 11.52918652420729,
+              "query": "satellite/003343.jpg",
+              "reference_AP": 0.7,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 14.52918652420729,
+              "query": "satellite/001318.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 14.52918652420729,
+              "query": "satellite/008599.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.6428571428571428,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 8.93838105308267,
+              "query": "satellite/001337.jpg",
+              "reference_AP": 0.08377659574468085,
+              "reference_hit1": false
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 8,
+              "gained": 2,
+              "lost": 0,
+              "reference": 6
+            },
+            "R@10": {
+              "candidate": 9,
+              "gained": 1,
+              "lost": 0,
+              "reference": 8
+            },
+            "R@5": {
+              "candidate": 8,
+              "gained": 1,
+              "lost": 0,
+              "reference": 7
+            }
+          }
+        }
+      },
+      "FLY2": {
+        "best": {
+          "AP_improved_tied_worsened": [
+            8,
+            19,
+            6
+          ],
+          "delta_mAP_pp": -1.982369554216114,
+          "leave_one_query_out_crosses_zero": true,
+          "leave_one_query_out_minmax_pp": [
+            -3.346401936118701,
+            0.8402967818300171
+          ],
+          "queries": 33,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.0395679012345679,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0637379870401014,
+              "query": "satellite/004107.jpg",
+              "reference_AP": 0.033353698273053116,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.4677826047844949,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.993420206709857,
+              "query": "satellite/003158.jpg",
+              "reference_AP": 0.48407009152865826,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.07692307692307693,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 0.8402967818300171,
+              "query": "satellite/003235.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/003749.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -3.346401936118701,
+              "query": "satellite/007054.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/002992.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/003838.jpg",
+              "reference_AP": 0.2,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/003113.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.7916666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.2613324916742563,
+              "query": "satellite/002357.jpg",
+              "reference_AP": 0.7222222222222222,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.26785714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.178247174213939,
+              "query": "satellite/007095.jpg",
+              "reference_AP": 0.225,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.2630686027853675,
+              "query": "satellite/007015.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/001241.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/004952.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/005963.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/002908.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/002835.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/006727.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/006622.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.9166666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -1.7839019361187007,
+              "query": "satellite/000198.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/000809.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.565151936118701,
+              "query": "satellite/004474.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.8255686027853675,
+              "query": "satellite/008491.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/004650.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/000870.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/003166.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/004801.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.565151936118701,
+              "query": "satellite/005722.jpg",
+              "reference_AP": 0.41666666666666663,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -0.4818186027853675,
+              "query": "satellite/007724.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.8255686027853675,
+              "query": "satellite/003289.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/000496.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/002913.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": -1.2630686027853675,
+              "query": "satellite/005550.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": -2.0443186027853675,
+              "query": "satellite/008189.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 24,
+              "gained": 2,
+              "lost": 4,
+              "reference": 26
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 1,
+              "reference": 32
+            },
+            "R@5": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 1,
+              "reference": 32
+            }
+          }
+        },
+        "e40": {
+          "AP_improved_tied_worsened": [
+            8,
+            17,
+            8
+          ],
+          "delta_mAP_pp": 3.109399206787252,
+          "leave_one_query_out_crosses_zero": false,
+          "leave_one_query_out_minmax_pp": [
+            1.12323459866602,
+            3.9878179319993534
+          ],
+          "queries": 33,
+          "queries_detail": [
+            {
+              "candidate_AP": 0.039322602280348756,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.1914741545323126,
+              "query": "satellite/004107.jpg",
+              "reference_AP": 0.034492593490895694,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.4484894760122862,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.4265521108003747,
+              "query": "satellite/003158.jpg",
+              "reference_AP": 0.518884413228613,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.08333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.9878179319993534,
+              "query": "satellite/003235.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.12323459866602,
+              "query": "satellite/003749.jpg",
+              "reference_AP": 0.3333333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.68573459866602,
+              "query": "satellite/007054.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.4253179319993534,
+              "query": "satellite/002992.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.2,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/003838.jpg",
+              "reference_AP": 0.2,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/003113.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.7916666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.440942931999354,
+              "query": "satellite/002357.jpg",
+              "reference_AP": 0.8666666666666667,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.24285714285714285,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/007095.jpg",
+              "reference_AP": 0.24285714285714285,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.46698459866602,
+              "query": "satellite/007015.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/001241.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/004952.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/005963.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/002908.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 1.6440679319993534,
+              "query": "satellite/002835.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/006727.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/006622.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.9166666666666666,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.4669845986660204,
+              "query": "satellite/000198.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/000809.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.75,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.68573459866602,
+              "query": "satellite/004474.jpg",
+              "reference_AP": 0.5833333333333333,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.68573459866602,
+              "query": "satellite/008491.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/004650.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/000870.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.8333333333333333,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/003166.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/004801.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.727401265332687,
+              "query": "satellite/005722.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/007724.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 2.4253179319993534,
+              "query": "satellite/003289.jpg",
+              "reference_AP": 0.75,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.3333333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.727401265332687,
+              "query": "satellite/000496.jpg",
+              "reference_AP": 0.5,
+              "reference_hit1": false
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/002913.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 0.5833333333333333,
+              "candidate_hit1": false,
+              "leave_this_query_out_delta_mAP_pp": 3.9878179319993534,
+              "query": "satellite/005550.jpg",
+              "reference_AP": 0.8333333333333333,
+              "reference_hit1": true
+            },
+            {
+              "candidate_AP": 1.0,
+              "candidate_hit1": true,
+              "leave_this_query_out_delta_mAP_pp": 3.2065679319993534,
+              "query": "satellite/008189.jpg",
+              "reference_AP": 1.0,
+              "reference_hit1": true
+            }
+          ],
+          "rank_hits": {
+            "R@1": {
+              "candidate": 24,
+              "gained": 4,
+              "lost": 3,
+              "reference": 23
+            },
+            "R@10": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 1,
+              "reference": 32
+            },
+            "R@5": {
+              "candidate": 31,
+              "gained": 0,
+              "lost": 1,
+              "reference": 32
+            }
+          }
+        }
+      }
+    }
+  },
+  "design": {
+    "batch_size": 8,
+    "foreign_terms_removed": 166,
+    "native_terms_removed": 718,
+    "reference_sha256": "d48d6fa98d1ad3052036e8d35e283e372799329a3b963991362c9589d39337c7",
+    "scheduled_calls": 1520,
+    "seed": 43,
+    "strategy": "FastSearch-seed43-DSA-count-matched-random-mask-20261221",
+    "terms_removed": 884
+  },
+  "scope": "Paired fixed development-query sensitivity, seed 43.",
+  "source_sha256": {
+    "DSA消融评测/seed43_results/fly1_exposure/fly1_candidate_rankings.json": "b287689bc0a30cad777d469272dafe81bf4043234d6c629dde8180ba4ab12117",
+    "DSA消融评测/seed43_results/fly1_mask/fly1_candidate_inputs.json": "0aa5516f19c44706ac1fae7ff44c0c261e73ada5e10ec1d6008ad27bd8ea176c",
+    "DSA消融评测/seed43_results/fly1_mask/fly1_candidate_rankings.json": "3433bde9be4709766dfde70aaba9f789894a522ba301edb5c8e56d8dc8640c4e",
+    "DSA消融评测/seed43_results/fly1_ordinary/fly1_candidate_rankings.json": "cb698b81a24b23fa794fb7a3ae4a589bbb75eae91044bdd2a4b21a137e5ae8a6",
+    "DSA消融评测/seed43_results/fly2_rankings.json": "e313e148fb7c4a8b4604e2da16d211e88269a8b0a7ee86b1333ffff9186ba443",
+    "DSA消融评测/seed43_results/summary.json": "d48d6fa98d1ad3052036e8d35e283e372799329a3b963991362c9589d39337c7",
+    "DSA消融评测/随机掩码对照_20261221/results/archive_sha256.json": "a08adacec08976773a3cfe4a3995bb3ca6af2ecd082ee24ee5e20a98d3f1d0cc",
+    "DSA消融评测/随机掩码对照_20261221/results/postfit/fly1_random_mask/fly1_candidate_inputs.json": "0aa5516f19c44706ac1fae7ff44c0c261e73ada5e10ec1d6008ad27bd8ea176c",
+    "DSA消融评测/随机掩码对照_20261221/results/postfit/fly1_random_mask/fly1_candidate_rankings.json": "6700e13d62376fa9d472a21170e08ed411a25c725377c7a7c3f53c3bfcc953df",
+    "DSA消融评测/随机掩码对照_20261221/results/postfit/fly2_rankings.json": "7e01967832cd502336dd039b2a0c53459f051d388ccd94ed031b69ac01af4810",
+    "DSA消融评测/随机掩码对照_20261221/results/postfit/summary.json": "cc1c7fadb58c1976e0cae9ba36ab6ce803af7eb40658d9048d6e632c3b8ce3fa",
+    "本机资料_20261203/研究资料/dac-sdm-20261007/source_exposure_fly1_validation_20261024/closed_evidence_archive/frozen.json": "75846ab0a39c6021754148298b32ebe0be068c8ea36a05b405535e4f9f0b58e4"
+  }
+}

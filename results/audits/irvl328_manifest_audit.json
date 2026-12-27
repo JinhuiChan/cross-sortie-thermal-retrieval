@@ -1,0 +1,22 @@
+{
+  "dataset": "happyPHD/IR-VL328",
+  "fastsearch_counts": {
+    "gs-fly1-ir/drone": 1974,
+    "gs-fly1-ir/satellite": 9500,
+    "gs-fly2-ir/drone": 850,
+    "gs-fly2-ir/satellite": 8550
+  },
+  "fastsearch_exact_byte_matches": [],
+  "gallery": 18480,
+  "gallery_duplicate_bytes": 0,
+  "gallery_locations": 336,
+  "gallery_locations_without_query": 208,
+  "manifest_sha256": "e7abfb69c582ecb285b5ffdf9244ce8fff6b111d0b2b20834b47a2f348c9bad6",
+  "official_files_sha256": "874f4adb1db9496c4214cfa3588c506955b3cbcbd210a850210a20fb44c2d8b6",
+  "queries": 128,
+  "query_duplicate_bytes": 0,
+  "relevant_pairs": 7040,
+  "revision": "41c6011d678c8acd1d592dc1f63c148cd8a24ca5",
+  "shared_query_gallery_sha256": [],
+  "status": "manifest_created"
+}

@@ -1,0 +1,1585 @@
+{
+  "design": {
+    "scope": "seed44_full_6arm_matched_replication",
+    "seed": 44,
+    "ordinary_run": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/seed44_ordinary_20261222T114024Z_sb9ZOK",
+    "p44_ledger": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/.transfer_20261220/seed44_full_replication_20261222/P44_fda_batches.jsonl",
+    "p44_ledger_sha256": "17d2ddaa9e5d1f1f6decce35d39f21614264781c02770c5578b46442a0f8878b",
+    "alt_selection_rule": "FastSearch-seed43-alt-native-20261222",
+    "full_anchors_count": 44,
+    "expected_full_events": 880,
+    "eligible_anchors_count": 22,
+    "expected_subset22_events": 424,
+    "eligible_anchors": [
+      "satellite/000251.jpg",
+      "satellite/000644.jpg",
+      "satellite/000745.jpg",
+      "satellite/001537.jpg",
+      "satellite/002532.jpg",
+      "satellite/002569.jpg",
+      "satellite/002896.jpg",
+      "satellite/003026.jpg",
+      "satellite/003835.jpg",
+      "satellite/004070.jpg",
+      "satellite/005076.jpg",
+      "satellite/005281.jpg",
+      "satellite/005305.jpg",
+      "satellite/005645.jpg",
+      "satellite/005833.jpg",
+      "satellite/006092.jpg",
+      "satellite/006765.jpg",
+      "satellite/007034.jpg",
+      "satellite/007063.jpg",
+      "satellite/007251.jpg",
+      "satellite/007571.jpg",
+      "satellite/008092.jpg"
+    ],
+    "full_fly1_mapping": {
+      "satellite/000024.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001515.jpg",
+      "satellite/000251.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001543.jpg",
+      "satellite/000435.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001157.jpg",
+      "satellite/000644.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001402.jpg",
+      "satellite/000745.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001530.jpg",
+      "satellite/000956.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/000911.jpg",
+      "satellite/000988.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001369.jpg",
+      "satellite/001537.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001420.jpg",
+      "satellite/001769.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001613.jpg",
+      "satellite/002225.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001496.jpg",
+      "satellite/002532.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001485.jpg",
+      "satellite/002569.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001562.jpg",
+      "satellite/002896.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001411.jpg",
+      "satellite/003026.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001464.jpg",
+      "satellite/003803.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001424.jpg",
+      "satellite/003835.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001385.jpg",
+      "satellite/003892.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001478.jpg",
+      "satellite/004070.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001538.jpg",
+      "satellite/004254.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001378.jpg",
+      "satellite/004594.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001551.jpg",
+      "satellite/004753.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/000012.jpg",
+      "satellite/004799.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001520.jpg",
+      "satellite/005076.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001608.jpg",
+      "satellite/005281.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001426.jpg",
+      "satellite/005305.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001508.jpg",
+      "satellite/005334.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001160.jpg",
+      "satellite/005468.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001416.jpg",
+      "satellite/005601.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001565.jpg",
+      "satellite/005645.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001513.jpg",
+      "satellite/005833.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001521.jpg",
+      "satellite/005936.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001418.jpg",
+      "satellite/006092.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001419.jpg",
+      "satellite/006216.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001400.jpg",
+      "satellite/006377.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/000912.jpg",
+      "satellite/006639.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/000437.jpg",
+      "satellite/006765.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001395.jpg",
+      "satellite/007034.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001524.jpg",
+      "satellite/007063.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001458.jpg",
+      "satellite/007251.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001578.jpg",
+      "satellite/007571.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001574.jpg",
+      "satellite/007577.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001505.jpg",
+      "satellite/007594.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001534.jpg",
+      "satellite/008092.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001567.jpg",
+      "satellite/008471.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001539.jpg"
+    },
+    "subset22_fly1_mapping": {
+      "satellite/000251.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001543.jpg",
+      "satellite/000644.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001402.jpg",
+      "satellite/000745.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001530.jpg",
+      "satellite/001537.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001420.jpg",
+      "satellite/002532.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001485.jpg",
+      "satellite/002569.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001562.jpg",
+      "satellite/002896.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001411.jpg",
+      "satellite/003026.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001464.jpg",
+      "satellite/003835.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001385.jpg",
+      "satellite/004070.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001538.jpg",
+      "satellite/005076.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001608.jpg",
+      "satellite/005281.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001426.jpg",
+      "satellite/005305.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001508.jpg",
+      "satellite/005645.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001513.jpg",
+      "satellite/005833.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001521.jpg",
+      "satellite/006092.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001419.jpg",
+      "satellite/006765.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001395.jpg",
+      "satellite/007034.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001524.jpg",
+      "satellite/007063.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001458.jpg",
+      "satellite/007251.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001578.jpg",
+      "satellite/007571.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001574.jpg",
+      "satellite/008092.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001567.jpg"
+    },
+    "subset22_alt_native_mapping": {
+      "satellite/000251.jpg||drone/000799.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000800.jpg",
+      "satellite/000251.jpg||drone/000800.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000799.jpg",
+      "satellite/000644.jpg||drone/000658.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000659.jpg",
+      "satellite/000644.jpg||drone/000659.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000658.jpg",
+      "satellite/000745.jpg||drone/000782.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000784.jpg",
+      "satellite/000745.jpg||drone/000783.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000782.jpg",
+      "satellite/000745.jpg||drone/000784.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000782.jpg",
+      "satellite/001537.jpg||drone/000675.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000676.jpg",
+      "satellite/001537.jpg||drone/000676.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000675.jpg",
+      "satellite/002532.jpg||drone/000732.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000733.jpg",
+      "satellite/002532.jpg||drone/000733.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000732.jpg",
+      "satellite/002569.jpg||drone/000823.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000824.jpg",
+      "satellite/002569.jpg||drone/000824.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000823.jpg",
+      "satellite/002896.jpg||drone/000666.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000667.jpg",
+      "satellite/002896.jpg||drone/000667.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000666.jpg",
+      "satellite/003026.jpg||drone/000713.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000714.jpg",
+      "satellite/003026.jpg||drone/000714.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000713.jpg",
+      "satellite/003835.jpg||drone/000641.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000642.jpg",
+      "satellite/003835.jpg||drone/000642.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000641.jpg",
+      "satellite/004070.jpg||drone/000792.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000793.jpg",
+      "satellite/004070.jpg||drone/000793.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000792.jpg",
+      "satellite/005076.jpg||drone/000016.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000147.jpg",
+      "satellite/005076.jpg||drone/000017.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000145.jpg",
+      "satellite/005076.jpg||drone/000018.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000085.jpg",
+      "satellite/005076.jpg||drone/000050.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000086.jpg",
+      "satellite/005076.jpg||drone/000051.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000212.jpg",
+      "satellite/005076.jpg||drone/000052.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000146.jpg",
+      "satellite/005076.jpg||drone/000084.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000244.jpg",
+      "satellite/005076.jpg||drone/000085.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000244.jpg",
+      "satellite/005076.jpg||drone/000086.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000115.jpg",
+      "satellite/005076.jpg||drone/000114.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000018.jpg",
+      "satellite/005076.jpg||drone/000115.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000016.jpg",
+      "satellite/005076.jpg||drone/000145.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000115.jpg",
+      "satellite/005076.jpg||drone/000146.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000179.jpg",
+      "satellite/005076.jpg||drone/000147.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000051.jpg",
+      "satellite/005076.jpg||drone/000178.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000179.jpg",
+      "satellite/005076.jpg||drone/000179.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000017.jpg",
+      "satellite/005076.jpg||drone/000212.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000052.jpg",
+      "satellite/005076.jpg||drone/000244.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000016.jpg",
+      "satellite/005281.jpg||drone/000681.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000682.jpg",
+      "satellite/005281.jpg||drone/000682.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000681.jpg",
+      "satellite/005305.jpg||drone/000756.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000757.jpg",
+      "satellite/005305.jpg||drone/000757.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000756.jpg",
+      "satellite/005645.jpg||drone/000760.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000761.jpg",
+      "satellite/005645.jpg||drone/000761.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000760.jpg",
+      "satellite/005833.jpg||drone/000769.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000770.jpg",
+      "satellite/005833.jpg||drone/000770.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000769.jpg",
+      "satellite/006092.jpg||drone/000673.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000674.jpg",
+      "satellite/006092.jpg||drone/000674.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000673.jpg",
+      "satellite/006765.jpg||drone/000648.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000650.jpg",
+      "satellite/006765.jpg||drone/000649.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000648.jpg",
+      "satellite/006765.jpg||drone/000650.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000649.jpg",
+      "satellite/007034.jpg||drone/000774.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000775.jpg",
+      "satellite/007034.jpg||drone/000775.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000774.jpg",
+      "satellite/007063.jpg||drone/000708.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000709.jpg",
+      "satellite/007063.jpg||drone/000709.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000708.jpg",
+      "satellite/007251.jpg||drone/000843.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000844.jpg",
+      "satellite/007251.jpg||drone/000844.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000843.jpg",
+      "satellite/007571.jpg||drone/000837.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000838.jpg",
+      "satellite/007571.jpg||drone/000838.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000837.jpg",
+      "satellite/008092.jpg||drone/000828.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000829.jpg",
+      "satellite/008092.jpg||drone/000829.jpg": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000828.jpg"
+    },
+    "target_file_sha256": {
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001515.jpg": "97cc8938f4b88ba8ff5cd9a3de93cb2f85e931de6d0277a840fdad2e8258e556",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001543.jpg": "7f195d0b622873985b5f9d81000439806e6b26e546862e0ae65c6c0513afe2ce",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001157.jpg": "3a80ceb3034e723e1b7694bdfdc8d3f961810ee93a425b9961a0990e8625f0d4",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001402.jpg": "483260beaa9764c59ae6d5484e5fca4a45399ab4fcd8fa8b61f1b12c8e1da8de",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001530.jpg": "dad33c560cb97a59e7a7a88ba0186b28df10ad1c1265135829ea50f997b54512",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/000911.jpg": "a0e2b4b1d09b3ae2faac404693b01956596928dc8682902bc5eb6fbc6fcdd733",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001369.jpg": "58a982a57ae56aa427c5bc9109344a352b18fa548be826e30fa671dd101e2bb8",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001420.jpg": "eb7e69daefdfcc9f79357717c8aa6950557a146ee3c7e22c3428e6fe6f41d735",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001613.jpg": "e9ab7b6d2d62f37de8768aac20cd83ad5dc8493fc6b1ad409419a5285ce81585",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001496.jpg": "69a88c6e5ccbaef94891a7af52fd3f7b0a4e7b6a54275ef3cb8f7370d5375cd1",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001485.jpg": "cb2fa473c375f01822e5c2cca61a7e9ff27dbbaedf8d43702e95cfcf60351c0e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001562.jpg": "2f3195c09c6521706b0fb6734e65197e534d9fd8c4957fc7baf51919372c411d",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001411.jpg": "a4e5c471336dd6cda0eb22023ff8a748f20cda62c98be1c309b701be6fca17e8",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001464.jpg": "38334915f271d4945983f3537bad2034932b276b6f89e77483c0c11a50d2da8b",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001424.jpg": "600c5cfef8e07ceffb181cba79e665e187e36d8905756bdfbe3eaa58a7f4672e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001385.jpg": "bd166b47ff7f39148e5e22082434df79a2decc140a7c3b7d26e69b9934f8dbd6",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001478.jpg": "29cc16f979eaa140ca19eb739e594658c45817187c961f3b57f673a9341c56bb",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001538.jpg": "00749ea6c932e05dc22ee286477ec4362a73f3cd8b0101b775378b7c2d523565",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001378.jpg": "3786a6f6c94b53231b00ae32f5efef6b52d1b5e7ef1b1587500b368f67c21282",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001551.jpg": "64917dce028a6abe93342fee9167aa86e305c60367dc6cac0b3f104c2bb951a0",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/000012.jpg": "6c8e7054bb1c96158cdf1c4385422c9496e165fa118c6af4001653d8f3367531",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001520.jpg": "0c0ede4090441817e89804ce477dea7cf9a13b30dffb1cb0718bd8ebee949203",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001608.jpg": "ecceceb6016bd35a39e3cc479e9149980d51373e314a5b3754c9d342ac04934a",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001426.jpg": "45a0203a0c342169d6ffea73aec6da90cd9b5a1bd4f96baaa09c461183c64c0f",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001508.jpg": "2d6aa41e32ee7546440cf4864728d99021ba79e2b6289956953553a00dbb032e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001160.jpg": "7adf49e49548acde275ba66a490618e5fe2334303f4ab4003b69c2380eedf74a",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001416.jpg": "99c62979bd108c3883490fa24f4a01f7e74c4ac07b61c38b73a4bbc25c2a72f6",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001565.jpg": "4f4985e71de1bc1696dbbf9305900189fccd3b12d1668d231a5cf68a1de5f860",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001513.jpg": "75b34e85d40f423652d86666aa5317dfa2471711e73b84dac83fea48f0cab4ea",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001521.jpg": "be160afe0e454e60a7998dc31f834a907c08441a1be554225230ed51d31b0afc",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001418.jpg": "89f3baa8317b2dec202a9b8c83fb6b168c1829b8ed78380cac17c27ae09da933",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001419.jpg": "dc66e79ff0f8bd8ce3cb8d4dcdf0dded47fef385704720aaf01b8adf50f80c88",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001400.jpg": "bf06176327b202ae92889ea7cca121abe9142d345747bc7a99d4aeeae1a2ed85",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/000912.jpg": "802fd32ec676100440dfc58a257bc1e88bcb2a137994061df209fa6dce2a0309",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/000437.jpg": "cfd3547527010fc571e0623a4b4bd29daec84282d061f0a6f9fe2aba2c5c1413",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001395.jpg": "1d86ed91fe83216878c621a529dbf164dbf21332e246b6216435e1fe79b88a33",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001524.jpg": "058b84c3945dcd9481317a28d04600d37fe9a197b633379b9e4fe8c3eb45559e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001458.jpg": "8bf786570515512fecc30ccb0635ee233ae0e27685e3c1b19dab9694eb29c3bc",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001578.jpg": "c71452e9c63a1d719c9ab1e8d0d61e612b0444e303cc618f85e6b61d15d3fb3c",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001574.jpg": "4fd8b7201fdd6e595dc01a223a4bb3ea03ff64bdc846a02eaa3aeb51d9a120ae",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001505.jpg": "5cc15abe9155beab52d308822092adab6da3eeca5fb4d9a27a0df56f71fbb68e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001534.jpg": "d45293bc64499b4e16236a14625069821d4d38c12ee2a2ec9366d56f36156422",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001567.jpg": "cba81ea6b53c187ff403be705b7fab4545c7d6fe2d2cbbadcf7232191f7f5835",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly1-ir/drone/001539.jpg": "cdec2938d742e49ea9dcae958dd6e44529201f3fda0679ba1fa9d7ba75aa1c91",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000800.jpg": "022f29da9dbec843c1962b957f11a6d2c280be7438a1578785dca7fd81f1c2fc",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000799.jpg": "4f85e7e95186122dc26ddc3f4d20b8612092d3763fa6f0536cc3ddd738e6cdd8",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000659.jpg": "9011bc219e50fe82c9d2292b8876894d72337e5ccb60858e165c6bb3a364705e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000658.jpg": "b8484f6376a036262650a87415ea197ad71dfa6b30e63a462f0df0a9c704463f",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000784.jpg": "623c88198d7bea060c89da524d2b5deabe2370597b9516e55dc551e42250871b",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000782.jpg": "943f22075a3e72eb412a31d7549c6edfbf07b61fb5b21377ea51aebdb0b8b226",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000676.jpg": "0d1e2ae767f0ce772b8aa7b1cd34877145f0f0291d0cd455a44afbfdd7b5d146",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000675.jpg": "ae32fb84659f405be9196b67fdd41955615bdf328b21eb67680b0882397b0ada",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000733.jpg": "ddc631b254a3a5d5a39c2e6a14386fe9192e9a193f3ea84cadd0ff01fc42736b",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000732.jpg": "db71a7f3300399fa5f1780f1db31c7d98a9690a1a386c76923a1f9cc6821a7bc",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000824.jpg": "c6ed59eadbd6893530294fdff322123ffa31a68df68b22509a5211c59b00d4df",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000823.jpg": "b4d48957434ea56230d6d9305bf3a2684cb9cf3ddce8688d46ae394af2c555f4",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000667.jpg": "64f74e740bdce39e923d2729000d7b04b573c1caba17814387a3bb6fe0d31379",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000666.jpg": "5b11bc296e3cdc48b4f51ed93bfa89ba8e8b0a2a24d1d6777251cfdcf651921f",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000714.jpg": "b5b1563b79d65d02a5c03b31a6ae8ceaa9e5e42924fbcc5eaff143f1aef15fb0",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000713.jpg": "ac30a5cfb6eb18b26ed6bb46cae6dbe23cecbaa04f31f265cb95e7333821ce4a",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000642.jpg": "9564345a88044a6473969ca7c179cb68dab1b7e4fd71e9d0f08848b4d34dc1b2",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000641.jpg": "2e315f81bd2da6486d34bb3031d78d2abe13ede6d0e56531d9847e00eb4aafb4",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000793.jpg": "03510ad03d5b217830f57f638e2f9d7d4644e7951ed451626dcc5536b39fe776",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000792.jpg": "bd5c6e47a857d820a2f7fdeb9d4aacadcc381739a4503b509fc6b10d2cdad241",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000147.jpg": "1290224c00da68e5474d59ae65a492ff69707acb083721f51a3a90cb44fa3171",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000145.jpg": "5be431501eed41d4889f6c4499548e1163e2c0fc9e30d69e9e02cb34c7ff3c6d",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000085.jpg": "3d84c2ff14ec67ca5b199dd41ff8ae9988c6625516ae3399269feb66f4d54e18",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000086.jpg": "f89ba99420dca535b7532c7efd460a2f38753aa709749556d721908f95630cd4",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000212.jpg": "bd1a608ed267be872840031d1532d4edafa83e174a909c4cab3b07306797d256",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000146.jpg": "fa5cf2ad8101182bdba7d038807652c20a678d8c478b6098b7a4e1510f3d0b17",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000244.jpg": "f96712524f793f7e57a986ab3934482e74603ae06d0acc8e3f3aa3d6f1735443",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000115.jpg": "eb97aa94bd1fe541b1014804eb9a8436c894ca8ed81b86e5177f28a47518c811",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000018.jpg": "9bd9e07f7dcac13f1ff35ea18795bf0532aeb5152332792a9bd8ff49483ec7c9",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000016.jpg": "60f40679d8cbd108fe4d19f2f011bd0750f64a217db0269850b1dec22dd469da",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000179.jpg": "f70fd35c00adf560b325f159c50673e0dde055f2802fb88947df43cb788e9696",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000051.jpg": "0153e067a0e28416272f3740e0fa338a2354c5c0395c70e67d9476cbf593bb3e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000017.jpg": "ed59a45a740ce3b7afec20e7616d51a50e914fa6289f591178a0734ad668dffe",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000052.jpg": "ff14a9c7f27deef91e0c08df6f3b07d521b3ffa798096169c94913f48f53b88c",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000682.jpg": "0ec5ca354e9c2eae38c2f3cb7e198f32297091c19587d6e123c76fdb8f551032",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000681.jpg": "8127b18d82169503c5b8dfbbedcd28f2eb4e0bbc4d4b2dca619e9ba92fa54211",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000757.jpg": "9f6c58a813f3be825dc2d2319bdf1e6e0b8936bc91438136c6394aa6940def8c",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000756.jpg": "46e7230ee56948ce3fe72fdd9c9759197d0a0fb33ea0aba32a794b344f259eb1",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000761.jpg": "fe4c6431a948eb1bd2f668432319ae2c808999e9a01bbee4f7b4c7d82e89cc87",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000760.jpg": "ccae7d61e49fff52f093bb2d0a64a8cfc5a58f153dabd49de01d6f78418ec0e5",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000770.jpg": "21a0aa9d69e2d15a64ba1f89b2ac598df331274f1457c5aeccbc1d6e3df5ff0d",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000769.jpg": "b0e53c6332d8ae408003cf0b0e85d914ba9d7992c1198a418e01ae30583cb980",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000674.jpg": "063ca712a0f63cade4e7b4ca8f1caad684a9c8efad244b924167649422a028d9",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000673.jpg": "b9a21ef2a1de82ec1dfbf83b50e4fbc7b51622197f36f63f9092f5ae553e381c",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000650.jpg": "07bec4adfd5dab0be304b980ff7ff1d5bfcebfffdb5197cbaeeebc060c3bc77f",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000648.jpg": "cb10382b10046308cd6a361bba7e280e4d0c34267785f87e8c9a530d6c9cb170",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000649.jpg": "a91dd2d8d4aaf0105e5285f40b1a16236d888ed1f506d948c24232ce7c06fe54",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000775.jpg": "7dae37e514d8a2a62d77e9c298c9618793d099ed40769b4eb7698f85e1195646",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000774.jpg": "8eb79759dc5d55022c7e0a7974366723246289dd188d4b586a597dc0e898876e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000709.jpg": "304e3d387c45c838f21e70b3f7d068aed78a84f0a6e8e44f45a393586ebc670b",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000708.jpg": "4789eceadaa4077b5b0e03209bfbe169061137046e9e529f70107d54564d7f69",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000844.jpg": "7e96990d3aef9fd85177342b0e4a235039fbc8e3a749e80f3132d764765e5c1e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000843.jpg": "81cf17395a47625c6aea82656d596ff9ad07b2863038ab3156ccc10ab69b3a5e",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000838.jpg": "d3dc28339362095e952ced0b270e9e39b2ff4495db412631e643cbfd68f61239",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000837.jpg": "41737720f053d98b7ddc33d54825be9445cd11dd8212a3df2bcf60c6f5e0417c",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000829.jpg": "997fb266805d2a84a4684622b53b9cdeaefb62d1426e43dc0441e49b2728d338",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/drone/000828.jpg": "025a474a8f5dda61a166dc52d5ed27295156944cdf23a1cce765fdf5b7282ff7"
+    },
+    "pins": {
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/run_source_scope_ascend.py": "094ca9792aefa49a1e3a2bc6ae89c9ad8e4205ee9b1a00d247508dcc733145c7",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/prep/strong_dac_repeat.py": "bcccec8c1cc799d6c32c7ceeda60ec0f0f2bef2cf5772731f202f863ca16d9ae",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/prep/train_branch_balanced_dsa.py": "cd3c75b77e34e381a799b6eb26299248a1a4156de11d010e287c3b81a8c539bd",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/prep/fda_frozen_train_20261020.py": "0e61f421f7639855bf148ccbc6cb0f1ebbdfbc3744f512eacb735017afa67121",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/fda_pair_20261020/train_fda_pair.py": "9a92dafbace1daa068fb282014a72c3d5bec73cafc91b747b5c4de448d1d4edc",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/scope42_postfit.py": "f8e4c79302d7df310f83b141e323c43ab1bf86210cfee6465eab7cf0f0cd78f8",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/scope43_postfit.py": "c945a370b9860c2f80b6987e49073a488bd963b71749a4e5779b7751bb0bd8a9",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/source_spatial_scope_20261028/final_consumed_manifest.json": "876f6c1d92848ba4b30ba07f010b7a1cf4f35f2707ba3055b1076e5a9bdb2319",
+      "<USER_HOME>/.cache/torch/hub/checkpoints/convnext_base_22k_1k_224.pth": "8afbd1fa254629e6db80df9822908a83c741bfe98778f58851a15c1639a80453",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/prep/scaled_backward.py": "efd77c7e91db99ddfc7eb9e603ebf85b81eb64a880365aacfe7b4d148ec41cf7",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/prep/branch_balanced_dsa.py": "5d341a638fd75e18c381709d580849cf8f79de37963e717c8099dcbc81fdab19",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/matches.csv": "96291da0bb38eef9686bcffdec2e2e225920488a567f16dfe2b0e97d6001a8a7",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/splits/train-19zl.csv": "4b20017de99cdc92b52ad071528d7e21d209dead95c40cb4bdc502a9a8685b29",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/splits/val-19zl.csv": "fabd78ac288319203fb84da2bf13d898fa42a8b73dc596906bac8f12b4ad4d47",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/datasets/\u5feb\u641c/Search-Dataset-train/gs-fly2-ir/splits/gallery.json": "f67554a93621b3ba1d520252612c52011ecf4dbabe7dfceb19319a62ca868361",
+      "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/source_exposure_control_20261024/scope.json": "1337f6fda9660016da7b9619b8b1c5454004125601451ac716faafc264b4294d"
+    }
+  },
+  "arms": {
+    "strong_dac": {
+      "run_dir": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/seed44_strong_dac_20261222T123732Z_EKdHAz",
+      "best_epochs": [
+        25
+      ],
+      "fly2_traj": [
+        {
+          "epoch": 5,
+          "R@1": 54.55,
+          "R@5": 81.82,
+          "R@10": 87.88,
+          "mAP": 62.11
+        },
+        {
+          "epoch": 10,
+          "R@1": 54.55,
+          "R@5": 87.88,
+          "R@10": 90.91,
+          "mAP": 67.71
+        },
+        {
+          "epoch": 15,
+          "R@1": 72.73,
+          "R@5": 90.91,
+          "R@10": 90.91,
+          "mAP": 76.94
+        },
+        {
+          "epoch": 20,
+          "R@1": 66.67,
+          "R@5": 90.91,
+          "R@10": 93.94,
+          "mAP": 74.1
+        },
+        {
+          "epoch": 25,
+          "R@1": 78.79,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 82.25
+        },
+        {
+          "epoch": 30,
+          "R@1": 75.76,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 78.44
+        },
+        {
+          "epoch": 35,
+          "R@1": 78.79,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 80.0
+        },
+        {
+          "epoch": 40,
+          "R@1": 78.79,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 79.99
+        }
+      ],
+      "metrics": {
+        "fly2_best": {
+          "mAP": 82.24760890007019,
+          "R@1": 78.78787878787878,
+          "R@5": 96.96969696969697,
+          "R@10": 96.96969696969697
+        },
+        "fly2_e40": {
+          "mAP": 79.99005317687988,
+          "R@1": 78.78787878787878,
+          "R@5": 93.93939393939394,
+          "R@10": 96.96969696969697
+        },
+        "fly1_all": {
+          "mAP": 27.15269981253136,
+          "R@1": 22.22222222222222,
+          "R@5": 40.74074074074074,
+          "R@10": 53.70370370370371
+        },
+        "fly1_abs": {
+          "mAP": 23.81915527441957,
+          "R@1": 18.6046511627907,
+          "R@5": 37.2093023255814,
+          "R@10": 51.162790697674424
+        },
+        "fly3_e40": {
+          "mAP": 12.851102722019798,
+          "R@1": 8.461538461538462,
+          "R@5": 23.846153846153847,
+          "R@10": 33.07692307692308,
+          "abs115_mAP": 11.871972745150819
+        },
+        "fly3_best": {
+          "mAP": 12.212017183449122,
+          "R@1": 8.461538461538462,
+          "R@5": 23.846153846153847,
+          "R@10": 30.76923076923077,
+          "abs115_mAP": 10.923859144433
+        },
+        "irvl_e40": {
+          "mAP": 6.51526955013254,
+          "R@1": 39.84375,
+          "R@5": 66.40625,
+          "R@10": 73.4375
+        },
+        "irvl_best": {
+          "mAP": 6.519692256101556,
+          "R@1": 42.1875,
+          "R@5": 71.875,
+          "R@10": 78.90625
+        }
+      }
+    },
+    "ordinary": {
+      "run_dir": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/seed44_ordinary_20261222T114024Z_sb9ZOK",
+      "best_epochs": [
+        30
+      ],
+      "fly2_traj": [
+        {
+          "epoch": 5,
+          "R@1": 51.52,
+          "R@5": 81.82,
+          "R@10": 93.94,
+          "mAP": 62.8
+        },
+        {
+          "epoch": 10,
+          "R@1": 57.58,
+          "R@5": 90.91,
+          "R@10": 90.91,
+          "mAP": 69.47
+        },
+        {
+          "epoch": 15,
+          "R@1": 66.67,
+          "R@5": 90.91,
+          "R@10": 90.91,
+          "mAP": 73.57
+        },
+        {
+          "epoch": 20,
+          "R@1": 60.61,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 71.27
+        },
+        {
+          "epoch": 25,
+          "R@1": 72.73,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 76.89
+        },
+        {
+          "epoch": 30,
+          "R@1": 72.73,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 78.31
+        },
+        {
+          "epoch": 35,
+          "R@1": 72.73,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 76.73
+        },
+        {
+          "epoch": 40,
+          "R@1": 72.73,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 77.52
+        }
+      ],
+      "metrics": {
+        "fly2_best": {
+          "mAP": 78.30952405929565,
+          "R@1": 72.72727272727273,
+          "R@5": 93.93939393939394,
+          "R@10": 96.96969696969697
+        },
+        "fly2_e40": {
+          "mAP": 77.51675844192505,
+          "R@1": 72.72727272727273,
+          "R@5": 96.96969696969697,
+          "R@10": 96.96969696969697
+        },
+        "fly1_all": {
+          "mAP": 32.041636311508015,
+          "R@1": 25.925925925925924,
+          "R@5": 44.44444444444444,
+          "R@10": 57.407407407407405
+        },
+        "fly1_abs": {
+          "mAP": 24.778338108386254,
+          "R@1": 16.27906976744186,
+          "R@5": 37.2093023255814,
+          "R@10": 53.48837209302325
+        },
+        "fly3_e40": {
+          "mAP": 12.776060727993594,
+          "R@1": 6.923076923076923,
+          "R@5": 22.307692307692307,
+          "R@10": 34.61538461538461,
+          "abs115_mAP": 12.149383063153111
+        },
+        "fly3_best": {
+          "mAP": 13.23098616590254,
+          "R@1": 7.6923076923076925,
+          "R@5": 22.307692307692307,
+          "R@10": 35.38461538461539,
+          "abs115_mAP": 12.623101526590824
+        },
+        "irvl_e40": {
+          "mAP": 9.25066688859183,
+          "R@1": 46.09375,
+          "R@5": 71.09375,
+          "R@10": 82.03125
+        },
+        "irvl_best": {
+          "mAP": 8.844301088090777,
+          "R@1": 46.09375,
+          "R@5": 69.53125,
+          "R@10": 81.25
+        }
+      }
+    },
+    "exposure": {
+      "run_dir": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/seed44_exposure_20261222T132637Z_enAh3J",
+      "best_epochs": [
+        30
+      ],
+      "fly2_traj": [
+        {
+          "epoch": 5,
+          "R@1": 54.55,
+          "R@5": 75.76,
+          "R@10": 84.85,
+          "mAP": 62.84
+        },
+        {
+          "epoch": 10,
+          "R@1": 69.7,
+          "R@5": 87.88,
+          "R@10": 90.91,
+          "mAP": 72.17
+        },
+        {
+          "epoch": 15,
+          "R@1": 60.61,
+          "R@5": 87.88,
+          "R@10": 93.94,
+          "mAP": 69.45
+        },
+        {
+          "epoch": 20,
+          "R@1": 60.61,
+          "R@5": 90.91,
+          "R@10": 90.91,
+          "mAP": 70.19
+        },
+        {
+          "epoch": 25,
+          "R@1": 69.7,
+          "R@5": 87.88,
+          "R@10": 96.97,
+          "mAP": 74.26
+        },
+        {
+          "epoch": 30,
+          "R@1": 72.73,
+          "R@5": 90.91,
+          "R@10": 96.97,
+          "mAP": 77.46
+        },
+        {
+          "epoch": 35,
+          "R@1": 69.7,
+          "R@5": 90.91,
+          "R@10": 96.97,
+          "mAP": 74.85
+        },
+        {
+          "epoch": 40,
+          "R@1": 72.73,
+          "R@5": 90.91,
+          "R@10": 96.97,
+          "mAP": 76.58
+        }
+      ],
+      "metrics": {
+        "fly2_best": {
+          "mAP": 77.45963931083679,
+          "R@1": 72.72727272727273,
+          "R@5": 90.9090909090909,
+          "R@10": 96.96969696969697
+        },
+        "fly2_e40": {
+          "mAP": 76.5794575214386,
+          "R@1": 72.72727272727273,
+          "R@5": 90.9090909090909,
+          "R@10": 96.96969696969697
+        },
+        "fly1_all": {
+          "mAP": 38.64034039030545,
+          "R@1": 31.48148148148148,
+          "R@5": 57.407407407407405,
+          "R@10": 66.66666666666666
+        },
+        "fly1_abs": {
+          "mAP": 30.586640756242268,
+          "R@1": 20.930232558139537,
+          "R@5": 51.162790697674424,
+          "R@10": 60.46511627906976
+        },
+        "fly3_e40": {
+          "mAP": 14.589312033644235,
+          "R@1": 9.23076923076923,
+          "R@5": 26.923076923076923,
+          "R@10": 38.46153846153846,
+          "abs115_mAP": 13.527509414023447
+        },
+        "fly3_best": {
+          "mAP": 14.723069934234575,
+          "R@1": 9.23076923076923,
+          "R@5": 26.923076923076923,
+          "R@10": 37.69230769230769,
+          "abs115_mAP": 13.808997273198129
+        },
+        "irvl_e40": {
+          "mAP": 10.305630482395154,
+          "R@1": 49.21875,
+          "R@5": 74.21875,
+          "R@10": 82.8125
+        },
+        "irvl_best": {
+          "mAP": 10.026578938336753,
+          "R@1": 47.65625,
+          "R@5": 74.21875,
+          "R@10": 83.59375
+        }
+      }
+    },
+    "mask": {
+      "run_dir": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/seed44_mask_20261222T142759Z_NrEnhD",
+      "best_epochs": [
+        35
+      ],
+      "fly2_traj": [
+        {
+          "epoch": 5,
+          "R@1": 48.48,
+          "R@5": 72.73,
+          "R@10": 87.88,
+          "mAP": 60.15
+        },
+        {
+          "epoch": 10,
+          "R@1": 63.64,
+          "R@5": 84.85,
+          "R@10": 87.88,
+          "mAP": 68.81
+        },
+        {
+          "epoch": 15,
+          "R@1": 66.67,
+          "R@5": 87.88,
+          "R@10": 90.91,
+          "mAP": 71.94
+        },
+        {
+          "epoch": 20,
+          "R@1": 63.64,
+          "R@5": 90.91,
+          "R@10": 90.91,
+          "mAP": 70.79
+        },
+        {
+          "epoch": 25,
+          "R@1": 69.7,
+          "R@5": 90.91,
+          "R@10": 93.94,
+          "mAP": 74.16
+        },
+        {
+          "epoch": 30,
+          "R@1": 72.73,
+          "R@5": 90.91,
+          "R@10": 93.94,
+          "mAP": 76.53
+        },
+        {
+          "epoch": 35,
+          "R@1": 72.73,
+          "R@5": 90.91,
+          "R@10": 96.97,
+          "mAP": 76.79
+        },
+        {
+          "epoch": 40,
+          "R@1": 72.73,
+          "R@5": 90.91,
+          "R@10": 96.97,
+          "mAP": 76.72
+        }
+      ],
+      "metrics": {
+        "fly2_best": {
+          "mAP": 76.78782939910889,
+          "R@1": 72.72727272727273,
+          "R@5": 90.9090909090909,
+          "R@10": 96.96969696969697
+        },
+        "fly2_e40": {
+          "mAP": 76.71980261802673,
+          "R@1": 72.72727272727273,
+          "R@5": 90.9090909090909,
+          "R@10": 96.96969696969697
+        },
+        "fly1_all": {
+          "mAP": 37.704071082862896,
+          "R@1": 27.77777777777778,
+          "R@5": 57.407407407407405,
+          "R@10": 64.81481481481481
+        },
+        "fly1_abs": {
+          "mAP": 29.348547502435128,
+          "R@1": 16.27906976744186,
+          "R@5": 51.162790697674424,
+          "R@10": 58.139534883720934
+        },
+        "fly3_e40": {
+          "mAP": 15.41779973832624,
+          "R@1": 10.76923076923077,
+          "R@5": 31.53846153846154,
+          "R@10": 41.53846153846154,
+          "abs115_mAP": 14.257569493354016
+        },
+        "fly3_best": {
+          "mAP": 15.410663964649734,
+          "R@1": 11.538461538461538,
+          "R@5": 30.0,
+          "R@10": 41.53846153846154,
+          "abs115_mAP": 14.272364198330157
+        },
+        "irvl_e40": {
+          "mAP": 10.659455510438038,
+          "R@1": 50.0,
+          "R@5": 75.0,
+          "R@10": 84.375
+        },
+        "irvl_best": {
+          "mAP": 10.507978771193196,
+          "R@1": 51.5625,
+          "R@5": 75.0,
+          "R@10": 84.375
+        }
+      }
+    },
+    "subset22_exposure": {
+      "run_dir": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/seed44_subset22_exposure_20261222T152953Z_EE01Tk",
+      "best_epochs": [
+        40
+      ],
+      "fly2_traj": [
+        {
+          "epoch": 5,
+          "R@1": 57.58,
+          "R@5": 84.85,
+          "R@10": 87.88,
+          "mAP": 65.54
+        },
+        {
+          "epoch": 10,
+          "R@1": 63.64,
+          "R@5": 90.91,
+          "R@10": 93.94,
+          "mAP": 70.93
+        },
+        {
+          "epoch": 15,
+          "R@1": 63.64,
+          "R@5": 90.91,
+          "R@10": 93.94,
+          "mAP": 72.77
+        },
+        {
+          "epoch": 20,
+          "R@1": 63.64,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 74.19
+        },
+        {
+          "epoch": 25,
+          "R@1": 72.73,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 77.23
+        },
+        {
+          "epoch": 30,
+          "R@1": 72.73,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 77.26
+        },
+        {
+          "epoch": 35,
+          "R@1": 72.73,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 78.27
+        },
+        {
+          "epoch": 40,
+          "R@1": 75.76,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 79.85
+        }
+      ],
+      "metrics": {
+        "fly2_best": {
+          "mAP": 79.84811663627625,
+          "R@1": 75.75757575757575,
+          "R@5": 96.96969696969697,
+          "R@10": 96.96969696969697
+        },
+        "fly2_e40": {
+          "mAP": 79.84811663627625,
+          "R@1": 75.75757575757575,
+          "R@5": 96.96969696969697,
+          "R@10": 96.96969696969697
+        },
+        "fly1_all": {
+          "mAP": 33.62699111670513,
+          "R@1": 25.925925925925924,
+          "R@5": 46.2962962962963,
+          "R@10": 55.55555555555556
+        },
+        "fly1_abs": {
+          "mAP": 26.084194639269732,
+          "R@1": 16.27906976744186,
+          "R@5": 39.53488372093023,
+          "R@10": 51.162790697674424
+        },
+        "fly3_e40": {
+          "mAP": 13.157712074022243,
+          "R@1": 6.923076923076923,
+          "R@5": 26.923076923076923,
+          "R@10": 34.61538461538461,
+          "abs115_mAP": 12.46951531208919
+        },
+        "fly3_best": {
+          "mAP": 13.157712074022243,
+          "R@1": 6.923076923076923,
+          "R@5": 26.923076923076923,
+          "R@10": 34.61538461538461,
+          "abs115_mAP": 12.46951531208919
+        },
+        "irvl_e40": {
+          "mAP": 9.006950795526866,
+          "R@1": 46.09375,
+          "R@5": 71.875,
+          "R@10": 78.90625
+        },
+        "irvl_best": {
+          "mAP": 9.006950795526866,
+          "R@1": 46.09375,
+          "R@5": 71.875,
+          "R@10": 78.90625
+        }
+      }
+    },
+    "subset22_alt_native": {
+      "run_dir": "<USER_HOME>/\u7ea2\u5916\u5149\u5b66\u8de8\u6a21\u6001/cross_modal_retrieval/runs/seed44_subset22_alt_native_20261222T163117Z_Vh55u7",
+      "best_epochs": [
+        30
+      ],
+      "fly2_traj": [
+        {
+          "epoch": 5,
+          "R@1": 54.55,
+          "R@5": 81.82,
+          "R@10": 90.91,
+          "mAP": 67.41
+        },
+        {
+          "epoch": 10,
+          "R@1": 60.61,
+          "R@5": 87.88,
+          "R@10": 90.91,
+          "mAP": 69.68
+        },
+        {
+          "epoch": 15,
+          "R@1": 66.67,
+          "R@5": 90.91,
+          "R@10": 90.91,
+          "mAP": 72.44
+        },
+        {
+          "epoch": 20,
+          "R@1": 66.67,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 73.4
+        },
+        {
+          "epoch": 25,
+          "R@1": 66.67,
+          "R@5": 96.97,
+          "R@10": 96.97,
+          "mAP": 75.97
+        },
+        {
+          "epoch": 30,
+          "R@1": 72.73,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 78.06
+        },
+        {
+          "epoch": 35,
+          "R@1": 72.73,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 77.67
+        },
+        {
+          "epoch": 40,
+          "R@1": 72.73,
+          "R@5": 93.94,
+          "R@10": 96.97,
+          "mAP": 77.63
+        }
+      ],
+      "metrics": {
+        "fly2_best": {
+          "mAP": 78.05845141410828,
+          "R@1": 72.72727272727273,
+          "R@5": 93.93939393939394,
+          "R@10": 96.96969696969697
+        },
+        "fly2_e40": {
+          "mAP": 77.63103246688843,
+          "R@1": 72.72727272727273,
+          "R@5": 93.93939393939394,
+          "R@10": 96.96969696969697
+        },
+        "fly1_all": {
+          "mAP": 27.112529316849255,
+          "R@1": 20.37037037037037,
+          "R@5": 38.88888888888889,
+          "R@10": 50.0
+        },
+        "fly1_abs": {
+          "mAP": 22.68755437338117,
+          "R@1": 13.953488372093023,
+          "R@5": 32.55813953488372,
+          "R@10": 46.51162790697674
+        },
+        "fly3_e40": {
+          "mAP": 13.122472231697705,
+          "R@1": 6.153846153846154,
+          "R@5": 26.153846153846153,
+          "R@10": 35.38461538461539,
+          "abs115_mAP": 12.460993733279476
+        },
+        "fly3_best": {
+          "mAP": 13.067909183813809,
+          "R@1": 5.384615384615385,
+          "R@5": 23.846153846153847,
+          "R@10": 32.30769230769231,
+          "abs115_mAP": 12.386738484472236
+        },
+        "irvl_e40": {
+          "mAP": 9.390114667775787,
+          "R@1": 42.1875,
+          "R@5": 64.0625,
+          "R@10": 76.5625
+        },
+        "irvl_best": {
+          "mAP": 8.874604843610538,
+          "R@1": 41.40625,
+          "R@5": 62.5,
+          "R@10": 77.34375
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "ordinary_minus_strong_dac": {
+      "fly2_best": {
+        "delta_pp": -3.938079784472335,
+        "loo_min_pp": -4.581978111070429,
+        "loo_max_pp": -1.9778114444037622,
+        "n_improved": 2,
+        "n_worsened": 6,
+        "n_queries": 33
+      },
+      "fly2_e40": {
+        "delta_pp": -2.473299235573361,
+        "loo_min_pp": -3.0714231700183623,
+        "loo_max_pp": -0.46725650335169533,
+        "n_improved": 5,
+        "n_worsened": 6,
+        "n_queries": 33
+      },
+      "fly1_all": {
+        "delta_pp": 4.8889364989766495,
+        "loo_min_pp": 3.1642693329894866,
+        "loo_max_pp": 5.610111401473064,
+        "n_improved": 27,
+        "n_worsened": 16,
+        "n_queries": 54
+      },
+      "fly1_abs": {
+        "delta_pp": 0.9591828339666835,
+        "loo_min_pp": 0.2677348062039855,
+        "loo_max_pp": 1.7756713141404932,
+        "n_improved": 20,
+        "n_worsened": 15,
+        "n_queries": 43
+      },
+      "fly3_e40_all": {
+        "delta_pp": -0.07504199402620489,
+        "loo_min_pp": -0.4282138465700279,
+        "loo_max_pp": 0.28418120884828324,
+        "n_improved": 73,
+        "n_worsened": 55,
+        "n_queries": 130
+      },
+      "fly3_e40_abs": {
+        "delta_pp": 0.27741031800228716,
+        "loo_min_pp": -0.11913982819178895,
+        "loo_max_pp": 0.6869914187289315,
+        "n_improved": 68,
+        "n_worsened": 45,
+        "n_queries": 115
+      },
+      "fly3_best_all": {
+        "delta_pp": 1.0189689824534198,
+        "loo_min_pp": 0.3221463318593307,
+        "loo_max_pp": 1.390865940058765,
+        "n_improved": 75,
+        "n_worsened": 54,
+        "n_queries": 130
+      },
+      "irvl_e40": {
+        "delta_pp": 2.7353973384592893,
+        "loo_min_pp": 2.4534543600675307,
+        "loo_max_pp": 2.800419899470992,
+        "n_improved": 101,
+        "n_worsened": 27,
+        "n_queries": 128
+      },
+      "irvl_best": {
+        "delta_pp": 2.324608831989225,
+        "loo_min_pp": 2.083622228612314,
+        "loo_max_pp": 2.3951547281788454,
+        "n_improved": 90,
+        "n_worsened": 38,
+        "n_queries": 128
+      }
+    },
+    "exposure_minus_ordinary": {
+      "fly2_best": {
+        "delta_pp": -0.8498831974204979,
+        "loo_min_pp": -1.6576920473398884,
+        "loo_max_pp": 0.16522461932677834,
+        "n_improved": 5,
+        "n_worsened": 7,
+        "n_queries": 33
+      },
+      "fly2_e40": {
+        "delta_pp": -0.9372952744865601,
+        "loo_min_pp": -1.747835751814265,
+        "loo_max_pp": -0.3155440851475986,
+        "n_improved": 3,
+        "n_worsened": 9,
+        "n_queries": 33
+      },
+      "fly1_all": {
+        "delta_pp": 6.598704078797435,
+        "loo_min_pp": 4.894897505025918,
+        "loo_max_pp": 7.666604155755877,
+        "n_improved": 34,
+        "n_worsened": 14,
+        "n_queries": 54
+      },
+      "fly1_abs": {
+        "delta_pp": 5.808302647856005,
+        "loo_min_pp": 3.8925185766227024,
+        "loo_max_pp": 7.137071758519243,
+        "n_improved": 28,
+        "n_worsened": 12,
+        "n_queries": 43
+      },
+      "fly3_e40_all": {
+        "delta_pp": 1.8132513056506456,
+        "loo_min_pp": 1.4397106180975499,
+        "loo_max_pp": 2.2636200268222804,
+        "n_improved": 83,
+        "n_worsened": 45,
+        "n_queries": 130
+      },
+      "fly3_e40_abs": {
+        "delta_pp": 1.378126350870339,
+        "loo_min_pp": 0.9516186872814824,
+        "loo_max_pp": 1.8839372287331506,
+        "n_improved": 74,
+        "n_worsened": 39,
+        "n_queries": 115
+      },
+      "fly3_best_all": {
+        "delta_pp": 1.4920837683320334,
+        "loo_min_pp": 1.111012170959225,
+        "loo_max_pp": 1.821038246258796,
+        "n_improved": 73,
+        "n_worsened": 55,
+        "n_queries": 130
+      },
+      "irvl_e40": {
+        "delta_pp": 1.0549635938033248,
+        "loo_min_pp": 0.8246950642908802,
+        "loo_max_pp": 1.332572179187017,
+        "n_improved": 77,
+        "n_worsened": 51,
+        "n_queries": 128
+      },
+      "irvl_best": {
+        "delta_pp": 1.1822778502459717,
+        "loo_min_pp": 0.9710076912345899,
+        "loo_max_pp": 1.4636566003168638,
+        "n_improved": 78,
+        "n_worsened": 50,
+        "n_queries": 128
+      }
+    },
+    "mask_minus_ordinary": {
+      "fly2_best": {
+        "delta_pp": -1.5216977010226644,
+        "loo_min_pp": -2.350500754179623,
+        "loo_max_pp": -0.3192507541796228,
+        "n_improved": 4,
+        "n_worsened": 9,
+        "n_queries": 33
+      },
+      "fly2_e40": {
+        "delta_pp": -0.7969480577915518,
+        "loo_min_pp": -1.6031026845975378,
+        "loo_max_pp": -0.09268601793087128,
+        "n_improved": 3,
+        "n_worsened": 7,
+        "n_queries": 33
+      },
+      "fly1_all": {
+        "delta_pp": 5.6624347713548895,
+        "loo_min_pp": 3.940962738952382,
+        "loo_max_pp": 7.0271347984873715,
+        "n_improved": 33,
+        "n_worsened": 15,
+        "n_queries": 54
+      },
+      "fly1_abs": {
+        "delta_pp": 4.570209394048875,
+        "loo_min_pp": 2.6249469120106403,
+        "loo_max_pp": 6.266325490732578,
+        "n_improved": 27,
+        "n_worsened": 13,
+        "n_queries": 43
+      },
+      "fly3_e40_all": {
+        "delta_pp": 2.64173901033265,
+        "loo_min_pp": 2.2746207080871668,
+        "loo_max_pp": 3.0978949790358565,
+        "n_improved": 82,
+        "n_worsened": 46,
+        "n_queries": 130
+      },
+      "fly3_e40_abs": {
+        "delta_pp": 2.1081864302009006,
+        "loo_min_pp": 1.6880828023956451,
+        "loo_max_pp": 2.619682635311267,
+        "n_improved": 73,
+        "n_worsened": 40,
+        "n_queries": 115
+      },
+      "fly3_best_all": {
+        "delta_pp": 2.1796777987471945,
+        "loo_min_pp": 1.8240712915125086,
+        "loo_max_pp": 2.5310460405733384,
+        "n_improved": 80,
+        "n_worsened": 48,
+        "n_queries": 130
+      },
+      "irvl_e40": {
+        "delta_pp": 1.408788621846211,
+        "loo_min_pp": 1.1932305023076686,
+        "loo_max_pp": 1.6942822592937372,
+        "n_improved": 80,
+        "n_worsened": 48,
+        "n_queries": 128
+      },
+      "irvl_best": {
+        "delta_pp": 1.6636776831024145,
+        "loo_min_pp": 1.4468388794992468,
+        "loo_max_pp": 1.9465769335175376,
+        "n_improved": 81,
+        "n_worsened": 47,
+        "n_queries": 128
+      }
+    },
+    "mask_minus_exposure": {
+      "fly2_best": {
+        "delta_pp": -0.6718145036021669,
+        "loo_min_pp": -1.144197595728624,
+        "loo_max_pp": -0.17197537350640113,
+        "n_improved": 2,
+        "n_worsened": 6,
+        "n_queries": 33
+      },
+      "fly2_e40": {
+        "delta_pp": 0.14034721669500835,
+        "loo_min_pp": -0.011516932783272205,
+        "loo_max_pp": 0.22285806721672735,
+        "n_improved": 3,
+        "n_worsened": 3,
+        "n_queries": 33
+      },
+      "fly1_all": {
+        "delta_pp": -0.9362693074425467,
+        "loo_min_pp": -1.1111674704760537,
+        "loo_max_pp": -0.6394693572685066,
+        "n_improved": 12,
+        "n_worsened": 20,
+        "n_queries": 54
+      },
+      "fly1_abs": {
+        "delta_pp": -1.238093253807131,
+        "loo_min_pp": -1.465984363024761,
+        "loo_max_pp": -0.8707462677866658,
+        "n_improved": 11,
+        "n_worsened": 18,
+        "n_queries": 43
+      },
+      "fly3_e40_all": {
+        "delta_pp": 0.8284877046820035,
+        "loo_min_pp": 0.7094025226215834,
+        "loo_max_pp": 0.8701461717373256,
+        "n_improved": 78,
+        "n_worsened": 46,
+        "n_queries": 130
+      },
+      "fly3_e40_abs": {
+        "delta_pp": 0.7300600793305598,
+        "loo_min_pp": 0.5944423941450718,
+        "loo_max_pp": 0.7719695453564335,
+        "n_improved": 69,
+        "n_worsened": 40,
+        "n_queries": 115
+      },
+      "fly3_best_all": {
+        "delta_pp": 0.6875940304151629,
+        "loo_min_pp": 0.5464987214347463,
+        "loo_max_pp": 0.7460945605654693,
+        "n_improved": 70,
+        "n_worsened": 56,
+        "n_queries": 130
+      },
+      "irvl_e40": {
+        "delta_pp": 0.35382502804288507,
+        "loo_min_pp": 0.29827964168086846,
+        "loo_max_pp": 0.3776529065578756,
+        "n_improved": 75,
+        "n_worsened": 53,
+        "n_queries": 128
+      },
+      "irvl_best": {
+        "delta_pp": 0.4813998328564433,
+        "loo_min_pp": 0.4238966280056584,
+        "loo_max_pp": 0.5040614169786959,
+        "n_improved": 81,
+        "n_worsened": 47,
+        "n_queries": 128
+      }
+    },
+    "subset22_alt_minus_ordinary": {
+      "fly2_best": {
+        "delta_pp": -0.25107519584348814,
+        "loo_min_pp": -2.3422546290469306,
+        "loo_max_pp": 1.3035787042864029,
+        "n_improved": 5,
+        "n_worsened": 5,
+        "n_queries": 33
+      },
+      "fly2_e40": {
+        "delta_pp": 0.11426909029116952,
+        "loo_min_pp": -1.965493333970565,
+        "loo_max_pp": 1.6803399993627686,
+        "n_improved": 6,
+        "n_worsened": 5,
+        "n_queries": 33
+      },
+      "fly1_all": {
+        "delta_pp": -4.929106994658761,
+        "loo_min_pp": -5.33657442223094,
+        "loo_max_pp": -3.240138363530729,
+        "n_improved": 19,
+        "n_worsened": 26,
+        "n_queries": 54
+      },
+      "fly1_abs": {
+        "delta_pp": -2.090783735005085,
+        "loo_min_pp": -2.5373896969496506,
+        "loo_max_pp": -0.950088109648063,
+        "n_improved": 15,
+        "n_worsened": 21,
+        "n_queries": 43
+      },
+      "fly3_e40_all": {
+        "delta_pp": 0.34641150370411294,
+        "loo_min_pp": -0.038500035026862896,
+        "loo_max_pp": 0.6085880190379351,
+        "n_improved": 68,
+        "n_worsened": 60,
+        "n_queries": 130
+      },
+      "fly3_e40_abs": {
+        "delta_pp": 0.3116106701263647,
+        "loo_min_pp": -0.1242523941707725,
+        "loo_max_pp": 0.6079788249025516,
+        "n_improved": 62,
+        "n_worsened": 51,
+        "n_queries": 115
+      },
+      "fly3_best_all": {
+        "delta_pp": -0.1630769820887343,
+        "loo_min_pp": -0.33652072916128933,
+        "loo_max_pp": 0.09260518197318346,
+        "n_improved": 61,
+        "n_worsened": 64,
+        "n_queries": 130
+      },
+      "irvl_e40": {
+        "delta_pp": 0.13944777918395795,
+        "loo_min_pp": 0.005151965525322552,
+        "loo_max_pp": 0.2332317641790387,
+        "n_improved": 53,
+        "n_worsened": 75,
+        "n_queries": 128
+      },
+      "irvl_best": {
+        "delta_pp": 0.030303755519757912,
+        "loo_min_pp": -0.08272159838518968,
+        "loo_max_pp": 0.11906893567416726,
+        "n_improved": 54,
+        "n_worsened": 74,
+        "n_queries": 128
+      }
+    },
+    "subset22_exp_minus_ordinary": {
+      "fly2_best": {
+        "delta_pp": 1.5386003997227051,
+        "loo_min_pp": 0.024181662214039612,
+        "loo_max_pp": 2.107514995547373,
+        "n_improved": 4,
+        "n_worsened": 2,
+        "n_queries": 33
+      },
+      "fly2_e40": {
+        "delta_pp": 2.331366267924475,
+        "loo_min_pp": 0.3208881304637816,
+        "loo_max_pp": 2.9250547971304486,
+        "n_improved": 3,
+        "n_worsened": 3,
+        "n_queries": 33
+      },
+      "fly1_all": {
+        "delta_pp": 1.585354805197112,
+        "loo_min_pp": 0.35438434500818516,
+        "loo_max_pp": 2.5586633864272463,
+        "n_improved": 28,
+        "n_worsened": 17,
+        "n_queries": 54
+      },
+      "fly1_abs": {
+        "delta_pp": 1.305856530883478,
+        "loo_min_pp": -0.25416567541001645,
+        "loo_max_pp": 2.5274245435235607,
+        "n_improved": 24,
+        "n_worsened": 16,
+        "n_queries": 43
+      },
+      "fly3_e40_all": {
+        "delta_pp": 0.3816513460286524,
+        "loo_min_pp": -0.0029870156300402257,
+        "loo_max_pp": 0.8492130758601368,
+        "n_improved": 66,
+        "n_worsened": 62,
+        "n_queries": 130
+      },
+      "fly3_e40_abs": {
+        "delta_pp": 0.32013224893608105,
+        "loo_min_pp": -0.11565606466974282,
+        "loo_max_pp": 0.8486756178059839,
+        "n_improved": 59,
+        "n_worsened": 55,
+        "n_queries": 115
+      },
+      "fly3_best_all": {
+        "delta_pp": -0.073274091880298,
+        "loo_min_pp": -0.24404163172926255,
+        "loo_max_pp": 0.28955522714913595,
+        "n_improved": 70,
+        "n_worsened": 58,
+        "n_queries": 130
+      },
+      "irvl_e40": {
+        "delta_pp": -0.24371609306496292,
+        "loo_min_pp": -0.34584154489747976,
+        "loo_max_pp": -0.11103323291879644,
+        "n_improved": 57,
+        "n_worsened": 71,
+        "n_queries": 128
+      },
+      "irvl_best": {
+        "delta_pp": 0.16264970743608712,
+        "loo_min_pp": 0.05619499308461187,
+        "loo_max_pp": 0.2724858179491624,
+        "n_improved": 63,
+        "n_worsened": 65,
+        "n_queries": 128
+      }
+    },
+    "subset22_exp_minus_alt": {
+      "fly2_best": {
+        "delta_pp": 1.7896755955661923,
+        "loo_min_pp": -0.6543970420723642,
+        "loo_max_pp": 3.9289362912609693,
+        "n_improved": 5,
+        "n_worsened": 7,
+        "n_queries": 33
+      },
+      "fly2_e40": {
+        "delta_pp": 2.217097177633307,
+        "loo_min_pp": -0.3177852022323191,
+        "loo_max_pp": 4.369714797767681,
+        "n_improved": 5,
+        "n_worsened": 7,
+        "n_queries": 33
+      },
+      "fly1_all": {
+        "delta_pp": 6.514461799855871,
+        "loo_min_pp": 4.855405523542879,
+        "loo_max_pp": 7.580772399853152,
+        "n_improved": 32,
+        "n_worsened": 15,
+        "n_queries": 54
+      },
+      "fly1_abs": {
+        "delta_pp": 3.3966402658885637,
+        "loo_min_pp": 1.8350005758769392,
+        "loo_max_pp": 4.667988843647815,
+        "n_improved": 25,
+        "n_worsened": 13,
+        "n_queries": 43
+      },
+      "fly3_e40_all": {
+        "delta_pp": 0.03523984232453947,
+        "loo_min_pp": -0.10452650326665783,
+        "loo_max_pp": 0.2742509281654467,
+        "n_improved": 66,
+        "n_worsened": 62,
+        "n_queries": 130
+      },
+      "fly3_e40_abs": {
+        "delta_pp": 0.008521578809716393,
+        "loo_min_pp": -0.1498694461444878,
+        "loo_max_pp": 0.2787471210023673,
+        "n_improved": 60,
+        "n_worsened": 53,
+        "n_queries": 115
+      },
+      "fly3_best_all": {
+        "delta_pp": 0.08980289020843585,
+        "loo_min_pp": -0.057743594997623146,
+        "loo_max_pp": 0.33661974349325663,
+        "n_improved": 66,
+        "n_worsened": 61,
+        "n_queries": 130
+      },
+      "irvl_e40": {
+        "delta_pp": -0.3831638722489207,
+        "loo_min_pp": -0.5207678449187383,
+        "loo_max_pp": -0.18215760604044542,
+        "n_improved": 60,
+        "n_worsened": 68,
+        "n_queries": 128
+      },
+      "irvl_best": {
+        "delta_pp": 0.1323459519163291,
+        "loo_min_pp": -0.012277670985922267,
+        "loo_max_pp": 0.3151253177188399,
+        "n_improved": 74,
+        "n_worsened": 54,
+        "n_queries": 128
+      }
+    },
+    "exposure_minus_subset22_exp": {
+      "fly2_best": {
+        "delta_pp": -2.388483597143203,
+        "loo_min_pp": -3.244373709553928,
+        "loo_max_pp": 0.14104295711273895,
+        "n_improved": 7,
+        "n_worsened": 7,
+        "n_queries": 33
+      },
+      "fly2_e40": {
+        "delta_pp": -3.268661542411036,
+        "loo_min_pp": -4.15205721561138,
+        "loo_max_pp": -0.6364322156113809,
+        "n_improved": 4,
+        "n_worsened": 8,
+        "n_queries": 33
+      },
+      "fly1_all": {
+        "delta_pp": 5.013349273600323,
+        "loo_min_pp": 3.308867614744056,
+        "loo_max_pp": 6.051336995743725,
+        "n_improved": 31,
+        "n_worsened": 12,
+        "n_queries": 54
+      },
+      "fly1_abs": {
+        "delta_pp": 4.502446116972529,
+        "loo_min_pp": 3.567980548329018,
+        "loo_max_pp": 5.20488531023378,
+        "n_improved": 26,
+        "n_worsened": 10,
+        "n_queries": 43
+      },
+      "fly3_e40_all": {
+        "delta_pp": 1.431599959621994,
+        "loo_min_pp": 1.1562282891187112,
+        "loo_max_pp": 1.5686666259756528,
+        "n_improved": 76,
+        "n_worsened": 52,
+        "n_queries": 130
+      },
+      "fly3_e40_abs": {
+        "delta_pp": 1.0579941019342585,
+        "loo_min_pp": 0.7431120725253882,
+        "loo_max_pp": 1.2098186116003484,
+        "n_improved": 68,
+        "n_worsened": 45,
+        "n_queries": 115
+      },
+      "fly3_best_all": {
+        "delta_pp": 1.5653578602123304,
+        "loo_min_pp": 1.2883267464038834,
+        "loo_max_pp": 1.7034614095163019,
+        "n_improved": 72,
+        "n_worsened": 55,
+        "n_queries": 130
+      },
+      "irvl_e40": {
+        "delta_pp": 1.2986796868682868,
+        "loo_min_pp": 1.0885049757186387,
+        "loo_max_pp": 1.5492580147898423,
+        "n_improved": 87,
+        "n_worsened": 41,
+        "n_queries": 128
+      },
+      "irvl_best": {
+        "delta_pp": 1.0196281428098848,
+        "loo_min_pp": 0.8339616477627054,
+        "loo_max_pp": 1.2712884764864716,
+        "n_improved": 79,
+        "n_worsened": 49,
+        "n_queries": 128
+      }
+    }
+  }
+}
