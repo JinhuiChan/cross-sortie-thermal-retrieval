@@ -61,5 +61,38 @@
     "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
     "pages": "7721-7735",
     "year": 2021
+  },
+  "10.1109/TGRS.2024.3352418": {
+    "doi": "10.1109/tgrs.2024.3352418",
+    "title": "TransFG: A Cross-View Geo-Localization of Satellite and UAVs Imagery Pipeline Using Transformer-Based Feature Aggregation and Gradient Guidance",
+    "authors": [
+      "Hu Zhao",
+      "Keyan Ren",
+      "Tianyi Yue",
+      "Chun Zhang",
+      "Shuai Yuan"
+    ],
+    "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+    "volume": "62",
+    "page": "1-12",
+    "year": 2024,
+    "month": null
+  },
+  "10.1109/TGRS.2024.3491757": {
+    "doi": "10.1109/tgrs.2024.3491757",
+    "title": "Learning Cross-View Geo-Localization Embeddings via Dynamic Weighted Decorrelation Regularization",
+    "authors": [
+      "Tingyu Wang",
+      "Zhedong Zheng",
+      "Zunjie Zhu",
+      "Yaoqi Sun",
+      "Chenggang Yan",
+      "Yi Yang"
+    ],
+    "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+    "volume": "62",
+    "page": "1-12",
+    "year": 2024,
+    "month": null
   }
 }

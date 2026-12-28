@@ -2,7 +2,7 @@
 
 Code, evaluation adapters, offline quantitative verification scripts, and audited numerical ledgers for:
 
-> **Cross-Sortie Exposure and Auxiliary Supervision in Satellite-to-Thermal Infrared Retrieval: A Controlled Multi-Seed Study**  
+> **Cross-Sortie Exposure and Auxiliary Supervision in Satellite-to-Thermal Infrared Retrieval**  
 > *Prepared for IEEE Transactions on Geoscience and Remote Sensing (IEEE TGRS)*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -56,11 +56,11 @@ python scripts/verify_release.py
 # 2. Strictly recompute and assert Tables IV-XII numbers + per-query LOO spans (optional CSV export)
 python scripts/reproduce_tables.py --export-dir build/tables
 
-# 3. Regenerate all 5 quantitative vector figures (Figs. 1 and 3-6) without touching tracked files
+# 3. Regenerate all 5 quantitative vector figures (Figs. 2 and 4-7) without touching tracked files
 python scripts/reproduce_figures.py --output-dir build/figures
 ```
 
-*Note on Figs. 2 and 7:* Both photographic figures display raw FastSearch satellite/thermal image tiles, which are not redistributed in this repository pending dataset redistribution clearance; quantitative metadata for Fig. 7 are provided in `results/audits/qualitative_cases_meta.json`.
+*Note on Figs. 1, 3, and 8:* These photographic figures display raw FastSearch satellite/thermal image tiles, which are not redistributed in this repository pending dataset redistribution clearance; quantitative metadata for Fig. 8 are provided in `results/audits/qualitative_cases_meta.json`.
 
 ---
 

@@ -144,9 +144,9 @@
       "sanitized_paths": true
     },
     "results/references/verified_thermal_refs.json": {
-      "release_sha256": "1a28f537630199fcb0270f9fd76b0823f97ed520db45ee7fc8e8ea6f54b1062d",
-      "original_provenance_sha256": "0baafa78407f198113840b90e8d19dfc1a2c089966d88a7b0f66c484aba0ff4c",
-      "sanitized_paths": true
+      "release_sha256": "e6aec91f8a6f6b17af58f606aa938f20515559e8e85ab7df72ef68037ed696cf",
+      "original_provenance_sha256": "e6aec91f8a6f6b17af58f606aa938f20515559e8e85ab7df72ef68037ed696cf",
+      "sanitized_paths": false
     }
   }
 }
